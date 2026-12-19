@@ -1,0 +1,2264 @@
+{
+  "version": 2,
+  "stages": [
+    {
+      "id": "junior_new",
+      "name": "初中 · 译林2024新版",
+      "short": "初中新版",
+      "desc": "江苏省 2024 义务教育新课标译林版（优先精编初一 7A/7B）"
+    },
+    {
+      "id": "junior_old",
+      "name": "初中 · 译林牛津旧版",
+      "short": "初中旧版",
+      "desc": "译林牛津旧版 7A–9B 并存支持，兼容过渡期年级"
+    },
+    {
+      "id": "senior",
+      "name": "高中 · 译林新教材",
+      "short": "高中全套",
+      "desc": "江苏高中必修 1–3 + 选择性必修 1–4 全套（优先精编高一必修一/二）"
+    },
+    {
+      "id": "exam",
+      "name": "大学考试 · 原版保留",
+      "short": "四六级/考研",
+      "desc": "保留原有四级、六级、考研词书"
+    }
+  ],
+  "books": [
+    {
+      "id": "yl_2024_7a",
+      "name": "七年级上册（2024新版）",
+      "code": "YL-2024 / 7A",
+      "stage": "junior_new",
+      "grade": "七年级",
+      "term": "上册",
+      "status": "curated",
+      "badge": "一期精编",
+      "description": "完整覆盖 Unit 1–8：核心词汇 + 重点短语 + 教材句型 + 江苏初一必考语法精讲。",
+      "path": "books/yilin/yl_2024_7a.json",
+      "count": 77,
+      "units": [
+        {
+          "unit": "Unit 1",
+          "title": "This is me!",
+          "total": 12,
+          "words": 6,
+          "phrases": 4,
+          "patterns": 1,
+          "grammar": 1
+        },
+        {
+          "unit": "Unit 2",
+          "title": "Hobbies",
+          "total": 11,
+          "words": 5,
+          "phrases": 4,
+          "patterns": 1,
+          "grammar": 1
+        },
+        {
+          "unit": "Unit 3",
+          "title": "Welcome to our school!",
+          "total": 9,
+          "words": 4,
+          "phrases": 3,
+          "patterns": 1,
+          "grammar": 1
+        },
+        {
+          "unit": "Unit 4",
+          "title": "School days",
+          "total": 9,
+          "words": 4,
+          "phrases": 3,
+          "patterns": 1,
+          "grammar": 1
+        },
+        {
+          "unit": "Unit 5",
+          "title": "A healthy lifestyle",
+          "total": 9,
+          "words": 4,
+          "phrases": 3,
+          "patterns": 1,
+          "grammar": 1
+        },
+        {
+          "unit": "Unit 6",
+          "title": "My clothes, my style",
+          "total": 9,
+          "words": 4,
+          "phrases": 3,
+          "patterns": 1,
+          "grammar": 1
+        },
+        {
+          "unit": "Unit 7",
+          "title": "Be wise with money",
+          "total": 9,
+          "words": 4,
+          "phrases": 3,
+          "patterns": 1,
+          "grammar": 1
+        },
+        {
+          "unit": "Unit 8",
+          "title": "Let's celebrate!",
+          "total": 9,
+          "words": 4,
+          "phrases": 3,
+          "patterns": 1,
+          "grammar": 1
+        }
+      ],
+      "godotCompatible": false
+    },
+    {
+      "id": "yl_2024_7b",
+      "name": "七年级下册（2024新版）",
+      "code": "YL-2024 / 7B",
+      "stage": "junior_new",
+      "grade": "七年级",
+      "term": "下册",
+      "status": "curated",
+      "badge": "一期精编",
+      "description": "完整覆盖 Unit 1–8（Home ~ Wonderland）：含序数词、将来时、冠词、过去时精讲。",
+      "path": "books/yilin/yl_2024_7b.json",
+      "count": 39,
+      "units": [
+        {
+          "unit": "Unit 1",
+          "title": "Home",
+          "total": 6,
+          "words": 2,
+          "phrases": 2,
+          "patterns": 1,
+          "grammar": 1
+        },
+        {
+          "unit": "Unit 2",
+          "title": "Neighbourhood",
+          "total": 6,
+          "words": 2,
+          "phrases": 2,
+          "patterns": 1,
+          "grammar": 1
+        },
+        {
+          "unit": "Unit 3",
+          "title": "My hometown",
+          "total": 5,
+          "words": 2,
+          "phrases": 2,
+          "patterns": 0,
+          "grammar": 1
+        },
+        {
+          "unit": "Unit 4",
+          "title": "Chinese folk art",
+          "total": 4,
+          "words": 2,
+          "phrases": 1,
+          "patterns": 0,
+          "grammar": 1
+        },
+        {
+          "unit": "Unit 5",
+          "title": "Animal friends",
+          "total": 5,
+          "words": 2,
+          "phrases": 2,
+          "patterns": 0,
+          "grammar": 1
+        },
+        {
+          "unit": "Unit 6",
+          "title": "Beautiful landscapes",
+          "total": 4,
+          "words": 2,
+          "phrases": 1,
+          "patterns": 0,
+          "grammar": 1
+        },
+        {
+          "unit": "Unit 7",
+          "title": "Outdoor fun",
+          "total": 4,
+          "words": 2,
+          "phrases": 1,
+          "patterns": 0,
+          "grammar": 1
+        },
+        {
+          "unit": "Unit 8",
+          "title": "Wonderland",
+          "total": 5,
+          "words": 2,
+          "phrases": 2,
+          "patterns": 0,
+          "grammar": 1
+        }
+      ],
+      "godotCompatible": false
+    },
+    {
+      "id": "yl_2024_8a",
+      "name": "八年级上册（2024新版）",
+      "code": "YL-2024 / 8A",
+      "stage": "junior_new",
+      "grade": "八年级",
+      "term": "上册",
+      "status": "starter",
+      "badge": "目录就绪",
+      "description": "已建立 Unit 1–4 同步骨架与核心词，可按数据管线持续扩充。",
+      "path": "books/yilin/yl_2024_8a.json",
+      "count": 4,
+      "units": [
+        {
+          "unit": "Unit 1",
+          "title": "Friendship",
+          "total": 1,
+          "words": 1,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Unit 2",
+          "title": "School life",
+          "total": 1,
+          "words": 1,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Unit 3",
+          "title": "A day out",
+          "total": 1,
+          "words": 1,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Unit 4",
+          "title": "Do it yourself",
+          "total": 1,
+          "words": 1,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        }
+      ],
+      "godotCompatible": false
+    },
+    {
+      "id": "yl_2024_8b",
+      "name": "八年级下册（2024新版）",
+      "code": "YL-2024 / 8B",
+      "stage": "junior_new",
+      "grade": "八年级",
+      "term": "下册",
+      "status": "starter",
+      "badge": "目录就绪",
+      "description": "已建立同步单元骨架与核心词，可按需持续扩充。",
+      "path": "books/yilin/yl_2024_8b.json",
+      "count": 2,
+      "units": [
+        {
+          "unit": "Unit 1",
+          "title": "Past and present",
+          "total": 1,
+          "words": 1,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Unit 2",
+          "title": "Travelling",
+          "total": 1,
+          "words": 1,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        }
+      ],
+      "godotCompatible": false
+    },
+    {
+      "id": "yl_2024_9a",
+      "name": "九年级上册（2024新版）",
+      "code": "YL-2024 / 9A",
+      "stage": "junior_new",
+      "grade": "九年级",
+      "term": "上册",
+      "status": "starter",
+      "badge": "目录就绪",
+      "description": "已建立同步单元骨架与核心词，衔接江苏中考冲刺。",
+      "path": "books/yilin/yl_2024_9a.json",
+      "count": 2,
+      "units": [
+        {
+          "unit": "Unit 1",
+          "title": "Know yourself",
+          "total": 1,
+          "words": 1,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Unit 2",
+          "title": "Colours",
+          "total": 1,
+          "words": 1,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        }
+      ],
+      "godotCompatible": false
+    },
+    {
+      "id": "yl_2024_9b",
+      "name": "九年级下册（2024新版）",
+      "code": "YL-2024 / 9B",
+      "stage": "junior_new",
+      "grade": "九年级",
+      "term": "下册",
+      "status": "starter",
+      "badge": "目录就绪",
+      "description": "已建立同步单元骨架与核心词，中考总复习扩展预留。",
+      "path": "books/yilin/yl_2024_9b.json",
+      "count": 2,
+      "units": [
+        {
+          "unit": "Unit 1",
+          "title": "Asia",
+          "total": 1,
+          "words": 1,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Unit 2",
+          "title": "Great people",
+          "total": 1,
+          "words": 1,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        }
+      ],
+      "godotCompatible": false
+    },
+    {
+      "id": "yl_old_7a",
+      "name": "七年级上册（译林旧版）",
+      "code": "YL-OLD / 7A",
+      "stage": "junior_old",
+      "grade": "七年级",
+      "term": "上册",
+      "status": "curated",
+      "badge": "经典并存",
+      "description": "保留经典 Eddie & Hobo 体系 Unit 1–6 核心词与高频短语。",
+      "path": "books/yilin/yl_old_7a.json",
+      "count": 8,
+      "units": [
+        {
+          "unit": "Unit 1",
+          "title": "This is me!",
+          "total": 2,
+          "words": 1,
+          "phrases": 1,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Unit 2",
+          "title": "Let's play sports!",
+          "total": 2,
+          "words": 1,
+          "phrases": 1,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Unit 3",
+          "title": "Welcome to our school!",
+          "total": 1,
+          "words": 1,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Unit 4",
+          "title": "My day",
+          "total": 1,
+          "words": 0,
+          "phrases": 1,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Unit 5",
+          "title": "Let's celebrate!",
+          "total": 1,
+          "words": 0,
+          "phrases": 1,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Unit 6",
+          "title": "Food and lifestyle",
+          "total": 1,
+          "words": 0,
+          "phrases": 1,
+          "patterns": 0,
+          "grammar": 0
+        }
+      ],
+      "godotCompatible": false
+    },
+    {
+      "id": "yl_old_7b",
+      "name": "七年级下册（译林旧版）",
+      "code": "YL-OLD / 7B",
+      "stage": "junior_old",
+      "grade": "七年级",
+      "term": "下册",
+      "status": "starter",
+      "badge": "目录就绪",
+      "description": "译林牛津旧版 7B 同步骨架与核心词。",
+      "path": "books/yilin/yl_old_7b.json",
+      "count": 2,
+      "units": [
+        {
+          "unit": "Unit 1",
+          "title": "Dream homes",
+          "total": 1,
+          "words": 1,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Unit 2",
+          "title": "Neighbours",
+          "total": 1,
+          "words": 1,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        }
+      ],
+      "godotCompatible": false
+    },
+    {
+      "id": "yl_old_8a",
+      "name": "八年级上册（译林旧版）",
+      "code": "YL-OLD / 8A",
+      "stage": "junior_old",
+      "grade": "八年级",
+      "term": "上册",
+      "status": "starter",
+      "badge": "目录就绪",
+      "description": "译林牛津旧版 8A 同步骨架与核心词。",
+      "path": "books/yilin/yl_old_8a.json",
+      "count": 2,
+      "units": [
+        {
+          "unit": "Unit 1",
+          "title": "Friends",
+          "total": 1,
+          "words": 1,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Unit 2",
+          "title": "School life",
+          "total": 1,
+          "words": 1,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        }
+      ],
+      "godotCompatible": false
+    },
+    {
+      "id": "yl_old_8b",
+      "name": "八年级下册（译林旧版）",
+      "code": "YL-OLD / 8B",
+      "stage": "junior_old",
+      "grade": "八年级",
+      "term": "下册",
+      "status": "starter",
+      "badge": "目录就绪",
+      "description": "译林牛津旧版 8B 同步骨架与核心词。",
+      "path": "books/yilin/yl_old_8b.json",
+      "count": 1,
+      "units": [
+        {
+          "unit": "Unit 1",
+          "title": "Past and present",
+          "total": 1,
+          "words": 1,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        }
+      ],
+      "godotCompatible": false
+    },
+    {
+      "id": "yl_old_9a",
+      "name": "九年级上册（译林旧版）",
+      "code": "YL-OLD / 9A",
+      "stage": "junior_old",
+      "grade": "九年级",
+      "term": "上册",
+      "status": "starter",
+      "badge": "目录就绪",
+      "description": "译林牛津旧版 9A 同步骨架与核心词。",
+      "path": "books/yilin/yl_old_9a.json",
+      "count": 1,
+      "units": [
+        {
+          "unit": "Unit 1",
+          "title": "Know yourself",
+          "total": 1,
+          "words": 1,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        }
+      ],
+      "godotCompatible": false
+    },
+    {
+      "id": "yl_old_9b",
+      "name": "九年级下册（译林旧版）",
+      "code": "YL-OLD / 9B",
+      "stage": "junior_old",
+      "grade": "九年级",
+      "term": "下册",
+      "status": "starter",
+      "badge": "目录就绪",
+      "description": "译林牛津旧版 9B 同步骨架与核心词。",
+      "path": "books/yilin/yl_old_9b.json",
+      "count": 1,
+      "units": [
+        {
+          "unit": "Unit 1",
+          "title": "Asia",
+          "total": 1,
+          "words": 1,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        }
+      ],
+      "godotCompatible": false
+    },
+    {
+      "id": "yl_hs_b1",
+      "name": "高中必修第一册（译林）",
+      "code": "YL-HS / B1",
+      "stage": "senior",
+      "grade": "高一",
+      "term": "必修一",
+      "status": "curated",
+      "badge": "一期精编",
+      "description": "完整覆盖 Unit 1–4：含高考高频词族、地道短语、倒装句型与定语从句精讲。",
+      "path": "books/yilin/yl_hs_b1.json",
+      "count": 36,
+      "units": [
+        {
+          "unit": "Unit 1",
+          "title": "Back to school",
+          "total": 12,
+          "words": 6,
+          "phrases": 4,
+          "patterns": 1,
+          "grammar": 1
+        },
+        {
+          "unit": "Unit 2",
+          "title": "Let's talk teens",
+          "total": 9,
+          "words": 4,
+          "phrases": 3,
+          "patterns": 1,
+          "grammar": 1
+        },
+        {
+          "unit": "Unit 3",
+          "title": "Getting along with others",
+          "total": 8,
+          "words": 4,
+          "phrases": 3,
+          "patterns": 0,
+          "grammar": 1
+        },
+        {
+          "unit": "Unit 4",
+          "title": "Looking good, feeling good",
+          "total": 7,
+          "words": 3,
+          "phrases": 3,
+          "patterns": 0,
+          "grammar": 1
+        }
+      ],
+      "godotCompatible": false
+    },
+    {
+      "id": "yl_hs_b2",
+      "name": "高中必修第二册（译林）",
+      "code": "YL-HS / B2",
+      "stage": "senior",
+      "grade": "高一",
+      "term": "必修二",
+      "status": "curated",
+      "badge": "一期精编",
+      "description": "完整覆盖 Unit 1–4：含主谓一致、进行/完成被动语态、分词与情态动词进阶。",
+      "path": "books/yilin/yl_hs_b2.json",
+      "count": 25,
+      "units": [
+        {
+          "unit": "Unit 1",
+          "title": "Lights, camera, action!",
+          "total": 6,
+          "words": 3,
+          "phrases": 2,
+          "patterns": 0,
+          "grammar": 1
+        },
+        {
+          "unit": "Unit 2",
+          "title": "Be sporty, be healthy",
+          "total": 6,
+          "words": 3,
+          "phrases": 2,
+          "patterns": 0,
+          "grammar": 1
+        },
+        {
+          "unit": "Unit 3",
+          "title": "Festivals and customs",
+          "total": 6,
+          "words": 3,
+          "phrases": 2,
+          "patterns": 0,
+          "grammar": 1
+        },
+        {
+          "unit": "Unit 4",
+          "title": "Exploring literature",
+          "total": 7,
+          "words": 3,
+          "phrases": 2,
+          "patterns": 1,
+          "grammar": 1
+        }
+      ],
+      "godotCompatible": false
+    },
+    {
+      "id": "yl_hs_b3",
+      "name": "高中必修第三册（译林）",
+      "code": "YL-HS / B3",
+      "stage": "senior",
+      "grade": "高一",
+      "term": "必修三",
+      "status": "starter",
+      "badge": "目录就绪",
+      "description": "涵盖 Unit 1–4 主题单元与高考核心词汇，支持持续扩充。",
+      "path": "books/yilin/yl_hs_b3.json",
+      "count": 4,
+      "units": [
+        {
+          "unit": "Unit 1",
+          "title": "Nature in the balance",
+          "total": 1,
+          "words": 1,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Unit 2",
+          "title": "Natural disasters",
+          "total": 1,
+          "words": 1,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Unit 3",
+          "title": "The world online",
+          "total": 1,
+          "words": 1,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Unit 4",
+          "title": "Scientists who changed the world",
+          "total": 1,
+          "words": 1,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        }
+      ],
+      "godotCompatible": false
+    },
+    {
+      "id": "yl_hs_xb1",
+      "name": "选择性必修第一册（译林）",
+      "code": "YL-HS / XB1",
+      "stage": "senior",
+      "grade": "高二",
+      "term": "选必一",
+      "status": "starter",
+      "badge": "目录就绪",
+      "description": "Food matters / Universal Language / Art of Painting / Exploring Poetry。",
+      "path": "books/yilin/yl_hs_xb1.json",
+      "count": 4,
+      "units": [
+        {
+          "unit": "Unit 1",
+          "title": "Food matters",
+          "total": 1,
+          "words": 1,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Unit 2",
+          "title": "The universal language",
+          "total": 1,
+          "words": 1,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Unit 3",
+          "title": "The art of painting",
+          "total": 1,
+          "words": 1,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Unit 4",
+          "title": "Exploring poetry",
+          "total": 1,
+          "words": 1,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        }
+      ],
+      "godotCompatible": false
+    },
+    {
+      "id": "yl_hs_xb2",
+      "name": "选择性必修第二册（译林）",
+      "code": "YL-HS / XB2",
+      "stage": "senior",
+      "grade": "高二",
+      "term": "选必二",
+      "status": "starter",
+      "badge": "目录就绪",
+      "description": "Mass media / Sports culture / Fit for life / Living with technology。",
+      "path": "books/yilin/yl_hs_xb2.json",
+      "count": 4,
+      "units": [
+        {
+          "unit": "Unit 1",
+          "title": "The mass media",
+          "total": 1,
+          "words": 1,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Unit 2",
+          "title": "Sports culture",
+          "total": 1,
+          "words": 1,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Unit 3",
+          "title": "Fit for life",
+          "total": 1,
+          "words": 1,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Unit 4",
+          "title": "Living with technology",
+          "total": 1,
+          "words": 1,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        }
+      ],
+      "godotCompatible": false
+    },
+    {
+      "id": "yl_hs_xb3",
+      "name": "选择性必修第三册（译林）",
+      "code": "YL-HS / XB3",
+      "stage": "senior",
+      "grade": "高二/高三",
+      "term": "选必三",
+      "status": "starter",
+      "badge": "目录就绪",
+      "description": "Wish you were here / Out of this world / Back to the past / Heritage sites。",
+      "path": "books/yilin/yl_hs_xb3.json",
+      "count": 4,
+      "units": [
+        {
+          "unit": "Unit 1",
+          "title": "Wish you were here",
+          "total": 1,
+          "words": 1,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Unit 2",
+          "title": "Out of this world",
+          "total": 1,
+          "words": 1,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Unit 3",
+          "title": "Back to the past",
+          "total": 1,
+          "words": 1,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Unit 4",
+          "title": "Protecting our heritage sites",
+          "total": 1,
+          "words": 1,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        }
+      ],
+      "godotCompatible": false
+    },
+    {
+      "id": "yl_hs_xb4",
+      "name": "选择性必修第四册（译林）",
+      "code": "YL-HS / XB4",
+      "stage": "senior",
+      "grade": "高三",
+      "term": "选必四",
+      "status": "starter",
+      "badge": "目录就绪",
+      "description": "Honesty / Understanding each other / Careers / Never too old to learn。",
+      "path": "books/yilin/yl_hs_xb4.json",
+      "count": 4,
+      "units": [
+        {
+          "unit": "Unit 1",
+          "title": "Honesty and responsibility",
+          "total": 1,
+          "words": 1,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Unit 2",
+          "title": "Understanding each other",
+          "total": 1,
+          "words": 1,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Unit 3",
+          "title": "Careers and skills",
+          "total": 1,
+          "words": 1,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Unit 4",
+          "title": "Never too old to learn",
+          "total": 1,
+          "words": 1,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        }
+      ],
+      "godotCompatible": false
+    },
+    {
+      "id": "cet4",
+      "name": "大学英语四级",
+      "code": "CET4",
+      "stage": "exam",
+      "grade": "大学考试",
+      "term": "全册",
+      "status": "complete",
+      "badge": "原版保留",
+      "description": "保留原版词库，支持同步学堂（艾宾浩斯+费曼）及原版 Godot 战斗。",
+      "path": "books/cet4.json",
+      "count": 3837,
+      "units": [
+        {
+          "unit": "Group 1",
+          "title": "第 1 组（词频 1–100）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 2",
+          "title": "第 2 组（词频 101–200）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 3",
+          "title": "第 3 组（词频 201–300）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 4",
+          "title": "第 4 组（词频 301–400）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 5",
+          "title": "第 5 组（词频 401–500）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 6",
+          "title": "第 6 组（词频 501–600）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 7",
+          "title": "第 7 组（词频 601–700）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 8",
+          "title": "第 8 组（词频 701–800）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 9",
+          "title": "第 9 组（词频 801–900）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 10",
+          "title": "第 10 组（词频 901–1000）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 11",
+          "title": "第 11 组（词频 1001–1100）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 12",
+          "title": "第 12 组（词频 1101–1200）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 13",
+          "title": "第 13 组（词频 1201–1300）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 14",
+          "title": "第 14 组（词频 1301–1400）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 15",
+          "title": "第 15 组（词频 1401–1500）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 16",
+          "title": "第 16 组（词频 1501–1600）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 17",
+          "title": "第 17 组（词频 1601–1700）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 18",
+          "title": "第 18 组（词频 1701–1800）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 19",
+          "title": "第 19 组（词频 1801–1900）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 20",
+          "title": "第 20 组（词频 1901–2000）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 21",
+          "title": "第 21 组（词频 2001–2100）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 22",
+          "title": "第 22 组（词频 2101–2200）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 23",
+          "title": "第 23 组（词频 2201–2300）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 24",
+          "title": "第 24 组（词频 2301–2400）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 25",
+          "title": "第 25 组（词频 2401–2500）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 26",
+          "title": "第 26 组（词频 2501–2600）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 27",
+          "title": "第 27 组（词频 2601–2700）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 28",
+          "title": "第 28 组（词频 2701–2800）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 29",
+          "title": "第 29 组（词频 2801–2900）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 30",
+          "title": "第 30 组（词频 2901–3000）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 31",
+          "title": "第 31 组（词频 3001–3100）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 32",
+          "title": "第 32 组（词频 3101–3200）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 33",
+          "title": "第 33 组（词频 3201–3300）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 34",
+          "title": "第 34 组（词频 3301–3400）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 35",
+          "title": "第 35 组（词频 3401–3500）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 36",
+          "title": "第 36 组（词频 3501–3600）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 37",
+          "title": "第 37 组（词频 3601–3700）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 38",
+          "title": "第 38 组（词频 3701–3800）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 39",
+          "title": "第 39 组（词频 3801–3837）",
+          "total": 37,
+          "words": 37,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        }
+      ],
+      "godotCompatible": true
+    },
+    {
+      "id": "cet6",
+      "name": "大学英语六级",
+      "code": "CET6",
+      "stage": "exam",
+      "grade": "大学考试",
+      "term": "全册",
+      "status": "complete",
+      "badge": "原版保留",
+      "description": "保留原版词库，支持同步学堂（艾宾浩斯+费曼）及原版 Godot 战斗。",
+      "path": "books/cet6.json",
+      "count": 5396,
+      "units": [
+        {
+          "unit": "Group 1",
+          "title": "第 1 组（词频 1–100）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 2",
+          "title": "第 2 组（词频 101–200）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 3",
+          "title": "第 3 组（词频 201–300）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 4",
+          "title": "第 4 组（词频 301–400）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 5",
+          "title": "第 5 组（词频 401–500）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 6",
+          "title": "第 6 组（词频 501–600）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 7",
+          "title": "第 7 组（词频 601–700）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 8",
+          "title": "第 8 组（词频 701–800）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 9",
+          "title": "第 9 组（词频 801–900）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 10",
+          "title": "第 10 组（词频 901–1000）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 11",
+          "title": "第 11 组（词频 1001–1100）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 12",
+          "title": "第 12 组（词频 1101–1200）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 13",
+          "title": "第 13 组（词频 1201–1300）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 14",
+          "title": "第 14 组（词频 1301–1400）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 15",
+          "title": "第 15 组（词频 1401–1500）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 16",
+          "title": "第 16 组（词频 1501–1600）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 17",
+          "title": "第 17 组（词频 1601–1700）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 18",
+          "title": "第 18 组（词频 1701–1800）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 19",
+          "title": "第 19 组（词频 1801–1900）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 20",
+          "title": "第 20 组（词频 1901–2000）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 21",
+          "title": "第 21 组（词频 2001–2100）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 22",
+          "title": "第 22 组（词频 2101–2200）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 23",
+          "title": "第 23 组（词频 2201–2300）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 24",
+          "title": "第 24 组（词频 2301–2400）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 25",
+          "title": "第 25 组（词频 2401–2500）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 26",
+          "title": "第 26 组（词频 2501–2600）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 27",
+          "title": "第 27 组（词频 2601–2700）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 28",
+          "title": "第 28 组（词频 2701–2800）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 29",
+          "title": "第 29 组（词频 2801–2900）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 30",
+          "title": "第 30 组（词频 2901–3000）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 31",
+          "title": "第 31 组（词频 3001–3100）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 32",
+          "title": "第 32 组（词频 3101–3200）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 33",
+          "title": "第 33 组（词频 3201–3300）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 34",
+          "title": "第 34 组（词频 3301–3400）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 35",
+          "title": "第 35 组（词频 3401–3500）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 36",
+          "title": "第 36 组（词频 3501–3600）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 37",
+          "title": "第 37 组（词频 3601–3700）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 38",
+          "title": "第 38 组（词频 3701–3800）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 39",
+          "title": "第 39 组（词频 3801–3900）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 40",
+          "title": "第 40 组（词频 3901–4000）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 41",
+          "title": "第 41 组（词频 4001–4100）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 42",
+          "title": "第 42 组（词频 4101–4200）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 43",
+          "title": "第 43 组（词频 4201–4300）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 44",
+          "title": "第 44 组（词频 4301–4400）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 45",
+          "title": "第 45 组（词频 4401–4500）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 46",
+          "title": "第 46 组（词频 4501–4600）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 47",
+          "title": "第 47 组（词频 4601–4700）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 48",
+          "title": "第 48 组（词频 4701–4800）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 49",
+          "title": "第 49 组（词频 4801–4900）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 50",
+          "title": "第 50 组（词频 4901–5000）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 51",
+          "title": "第 51 组（词频 5001–5100）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 52",
+          "title": "第 52 组（词频 5101–5200）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 53",
+          "title": "第 53 组（词频 5201–5300）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 54",
+          "title": "第 54 组（词频 5301–5396）",
+          "total": 96,
+          "words": 96,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        }
+      ],
+      "godotCompatible": true
+    },
+    {
+      "id": "ky",
+      "name": "考研英语",
+      "code": "KY",
+      "stage": "exam",
+      "grade": "大学考试",
+      "term": "全册",
+      "status": "complete",
+      "badge": "原版保留",
+      "description": "保留原版词库，支持同步学堂（艾宾浩斯+费曼）及原版 Godot 战斗。",
+      "path": "books/ky.json",
+      "count": 4801,
+      "units": [
+        {
+          "unit": "Group 1",
+          "title": "第 1 组（词频 1–100）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 2",
+          "title": "第 2 组（词频 101–200）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 3",
+          "title": "第 3 组（词频 201–300）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 4",
+          "title": "第 4 组（词频 301–400）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 5",
+          "title": "第 5 组（词频 401–500）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 6",
+          "title": "第 6 组（词频 501–600）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 7",
+          "title": "第 7 组（词频 601–700）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 8",
+          "title": "第 8 组（词频 701–800）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 9",
+          "title": "第 9 组（词频 801–900）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 10",
+          "title": "第 10 组（词频 901–1000）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 11",
+          "title": "第 11 组（词频 1001–1100）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 12",
+          "title": "第 12 组（词频 1101–1200）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 13",
+          "title": "第 13 组（词频 1201–1300）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 14",
+          "title": "第 14 组（词频 1301–1400）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 15",
+          "title": "第 15 组（词频 1401–1500）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 16",
+          "title": "第 16 组（词频 1501–1600）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 17",
+          "title": "第 17 组（词频 1601–1700）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 18",
+          "title": "第 18 组（词频 1701–1800）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 19",
+          "title": "第 19 组（词频 1801–1900）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 20",
+          "title": "第 20 组（词频 1901–2000）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 21",
+          "title": "第 21 组（词频 2001–2100）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 22",
+          "title": "第 22 组（词频 2101–2200）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 23",
+          "title": "第 23 组（词频 2201–2300）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 24",
+          "title": "第 24 组（词频 2301–2400）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 25",
+          "title": "第 25 组（词频 2401–2500）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 26",
+          "title": "第 26 组（词频 2501–2600）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 27",
+          "title": "第 27 组（词频 2601–2700）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 28",
+          "title": "第 28 组（词频 2701–2800）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 29",
+          "title": "第 29 组（词频 2801–2900）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 30",
+          "title": "第 30 组（词频 2901–3000）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 31",
+          "title": "第 31 组（词频 3001–3100）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 32",
+          "title": "第 32 组（词频 3101–3200）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 33",
+          "title": "第 33 组（词频 3201–3300）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 34",
+          "title": "第 34 组（词频 3301–3400）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 35",
+          "title": "第 35 组（词频 3401–3500）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 36",
+          "title": "第 36 组（词频 3501–3600）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 37",
+          "title": "第 37 组（词频 3601–3700）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 38",
+          "title": "第 38 组（词频 3701–3800）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 39",
+          "title": "第 39 组（词频 3801–3900）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 40",
+          "title": "第 40 组（词频 3901–4000）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 41",
+          "title": "第 41 组（词频 4001–4100）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 42",
+          "title": "第 42 组（词频 4101–4200）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 43",
+          "title": "第 43 组（词频 4201–4300）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 44",
+          "title": "第 44 组（词频 4301–4400）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 45",
+          "title": "第 45 组（词频 4401–4500）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 46",
+          "title": "第 46 组（词频 4501–4600）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 47",
+          "title": "第 47 组（词频 4601–4700）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 48",
+          "title": "第 48 组（词频 4701–4800）",
+          "total": 100,
+          "words": 100,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        },
+        {
+          "unit": "Group 49",
+          "title": "第 49 组（词频 4801–4801）",
+          "total": 1,
+          "words": 1,
+          "phrases": 0,
+          "patterns": 0,
+          "grammar": 0
+        }
+      ],
+      "godotCompatible": true
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+[
+  {
+    "id": "yl_hs_xb4_unit1_word_integrity",
+    "pack": "yl_hs_xb4",
+    "unit": "Unit 1",
+    "unitTitle": "Honesty and responsibility",
+    "entryType": "word",
+    "word": "integrity",
+    "phonetic": "/ɪnˈteɡrəti/",
+    "pos": "n./v./adj.",
+    "meaning": "n. 诚实正直，完整",
+    "example": "Key Gaokao vocabulary from Unit 1: Honesty and responsibility.",
+    "translation": "Unit 1（Honesty and responsibility）高考核心同步词汇。",
+    "collocations": [
+      "personal integrity 个人诚信"
+    ],
+    "wordForms": [],
+    "confusables": [],
+    "grammarNote": "译林高中 Unit 1 核心高频词汇与搭配。",
+    "examTip": "可通过数据导入管线继续扩充本册完整词表。",
+    "cloze": {
+      "sentence": "Honesty and ___ are the foundation of lasting trust.",
+      "answer": "integrity",
+      "distractors": [
+        "identity",
+        "intensity",
+        "priority"
+      ]
+    }
+  },
+  {
+    "id": "yl_hs_xb4_unit2_word_empathy",
+    "pack": "yl_hs_xb4",
+    "unit": "Unit 2",
+    "unitTitle": "Understanding each other",
+    "entryType": "word",
+    "word": "empathy",
+    "phonetic": "/ˈempəθi/",
+    "pos": "n./v./adj.",
+    "meaning": "n. 共情，同理心",
+    "example": "Key Gaokao vocabulary from Unit 2: Understanding each other.",
+    "translation": "Unit 2（Understanding each other）高考核心同步词汇。",
+    "collocations": [
+      "show empathy for 展现同理心"
+    ],
+    "wordForms": [],
+    "confusables": [],
+    "grammarNote": "译林高中 Unit 2 核心高频词汇与搭配。",
+    "examTip": "可通过数据导入管线继续扩充本册完整词表。",
+    "cloze": {
+      "sentence": "Effective communication starts with listening with ___.",
+      "answer": "empathy",
+      "distractors": [
+        "sympathy",
+        "harmony",
+        "courtesy"
+      ]
+    }
+  },
+  {
+    "id": "yl_hs_xb4_unit3_word_passion",
+    "pack": "yl_hs_xb4",
+    "unit": "Unit 3",
+    "unitTitle": "Careers and skills",
+    "entryType": "word",
+    "word": "passion",
+    "phonetic": "/ˈpæʃn/",
+    "pos": "n./v./adj.",
+    "meaning": "n. 酷爱，强烈情感",
+    "example": "Key Gaokao vocabulary from Unit 3: Careers and skills.",
+    "translation": "Unit 3（Careers and skills）高考核心同步词汇。",
+    "collocations": [
+      "have a passion for 对……充满热情"
+    ],
+    "wordForms": [],
+    "confusables": [],
+    "grammarNote": "译林高中 Unit 3 核心高频词汇与搭配。",
+    "examTip": "可通过数据导入管线继续扩充本册完整词表。",
+    "cloze": {
+      "sentence": "Choosing a career that matches your ___ brings lifelong joy.",
+      "answer": "passion",
+      "distractors": [
+        "patience",
+        "pattern",
+        "position"
+      ]
+    }
+  },
+  {
+    "id": "yl_hs_xb4_unit4_word_lifelong",
+    "pack": "yl_hs_xb4",
+    "unit": "Unit 4",
+    "unitTitle": "Never too old to learn",
+    "entryType": "word",
+    "word": "lifelong",
+    "phonetic": "/ˈlaɪflɒŋ/",
+    "pos": "n./v./adj.",
+    "meaning": "adj. 终身的，毕生的",
+    "example": "Key Gaokao vocabulary from Unit 4: Never too old to learn.",
+    "translation": "Unit 4（Never too old to learn）高考核心同步词汇。",
+    "collocations": [
+      "lifelong learning 终身学习"
+    ],
+    "wordForms": [],
+    "confusables": [],
+    "grammarNote": "译林高中 Unit 4 核心高频词汇与搭配。",
+    "examTip": "可通过数据导入管线继续扩充本册完整词表。",
+    "cloze": {
+      "sentence": "In a fast-changing world, ___ learning is essential for everyone.",
+      "answer": "lifelong",
+      "distractors": [
+        "long-term",
+        "lively",
+        "lasting"
+      ]
+    }
+  }
+]

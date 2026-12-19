@@ -1,24 +1,67 @@
 <!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>刘晓艳行动</title>
+<title>刘晓艳行动 · 江苏译林初高中同步版</title>
 <link id="-gd-engine-icon" rel="icon" type="image/png" href="index.icon.png" />
 <link rel="apple-touch-icon" href="index.apple-touch-icon.png"/>
-
+<link rel="stylesheet" href="app/style.css"/>
 <style>
-:root{color-scheme:dark;font-family:system-ui,"Microsoft YaHei",sans-serif;background:#0d1512;color:#edf7ef}*{box-sizing:border-box}body{margin:0;overflow:hidden}main{position:fixed;inset:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);display:flex;flex-direction:column}header{display:flex;align-items:center;gap:12px;padding:3px 12px;color:#bdd6c5;font-size:13px}header span{flex:1}button{cursor:pointer;font:inherit;color:inherit;border:1px solid #4c6455;background:#17251e;padding:.35em .8em}section{position:relative;flex:1}canvas{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);outline:0;touch-action:none}aside{position:fixed;inset:0;background:radial-gradient(ellipse at center,#213d2c,#090e0d 72%);display:grid;place-content:center;text-align:center;padding:16px}aside img{width:min(280px,62vw);height:60px;object-fit:cover;object-position:50% 49.5%;margin:auto}progress{width:min(360px,75vw);accent-color:#82ffaa}aside button{color:#102218;background:#93f9ad;padding:.65em 2em;font-weight:700}aside button:disabled{opacity:.45}#status{min-height:1.5em}#rotate{display:none}@media(orientation:portrait) and (pointer:coarse){#rotate{display:inline}}[hidden]{display:none!important}
+#godot-shell main{position:relative;flex:1;display:flex;flex-direction:column;width:100%;height:100%}
+#godot-shell header{display:flex;align-items:center;gap:12px;padding:4px 12px;color:#bdd6c5;font-size:13px;background:#0d1512;border-bottom:1px solid #243c2f}
+#godot-shell header span{flex:1}
+#godot-shell header button{cursor:pointer;font:inherit;color:inherit;border:1px solid #4c6455;background:#17251e;padding:.3em .75em;border-radius:6px}
+#godot-shell section{position:relative;flex:1;overflow:hidden}
+#godot-shell canvas{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);outline:0;touch-action:none}
+#godot-shell aside{position:absolute;inset:0;background:radial-gradient(ellipse at center,#213d2c,#090e0d 72%);display:grid;place-content:center;text-align:center;padding:16px;z-index:10}
+#godot-shell aside img{width:min(280px,62vw);height:60px;object-fit:cover;object-position:50% 49.5%;margin:auto}
+#godot-shell progress{width:min(360px,75vw);accent-color:#82ffaa}
+#godot-shell aside button{color:#102218;background:#93f9ad;padding:.65em 2em;font-weight:700;border:0;border-radius:8px;cursor:pointer}
+#godot-shell aside button:disabled{opacity:.45}
+#status{min-height:1.5em}#rotate{display:none}@media(orientation:portrait) and (pointer:coarse){#rotate{display:inline}}[hidden]{display:none!important}
 </style></head><body>
-<main><header><span>本机存档 <b id="rotate">· 请横置手机</b></span><button id="backup">导出进度</button><button id="full">全屏</button></header>
-<section id="stage"><canvas id="canvas" width="1280" height="720" tabindex="0" aria-label="游戏画面"></canvas></section></main>
-<aside id="loading"><img src="wordmark.png" alt="刘晓艳行动"><p>四级 · 六级 · 考研</p><progress id="progress" max="1"></progress><p id="status" role="status">正在整备游戏资源</p><button disabled id="start">开始行动</button></aside>
-<script src="learning.js"></script><script src="index.js"></script><script>
+
+<nav id="app-topbar" class="app-topbar"></nav>
+
+<div id="console-root" class="console-root">
+  <div class="panel" style="text-align:center;padding:40px 20px">
+    <p style="color:#82ffaa;font-weight:700">正在载入江苏译林同步学堂与学习者档案...</p>
+  </div>
+</div>
+
+<div id="godot-shell" class="godot-shell" hidden>
+  <main>
+    <header>
+      <span>原版刘晓艳行动战场（当前身份独立存档）<b id="rotate">· 请横置手机</b></span>
+      <button id="backup">导出原版进度</button>
+      <button id="full">全屏</button>
+    </header>
+    <section id="stage"><canvas id="canvas" width="1280" height="720" tabindex="0" aria-label="游戏画面"></canvas></section>
+  </main>
+  <aside id="loading">
+    <img src="wordmark.png" alt="刘晓艳行动">
+    <p>原版四级 · 六级 · 考研 · 远征与干员战场</p>
+    <progress id="progress" max="1"></progress>
+    <p id="status" role="status">正在整备游戏资源</p>
+    <button disabled id="start">开始原版行动</button>
+  </aside>
+</div>
+
+<div id="modal-root"></div>
+<div id="toast-box" class="toast" hidden></div>
+
+<script src="learning.js"></script>
+<script src="index.js"></script>
+<script>
 const cfg={"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":true,"fileSizes":{"index.pck":48579196,"index.wasm":38034280},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
 const $=selector=>document.querySelector(selector);
 cfg.canvasResizePolicy=0;
 cfg.onProgress=(n,total)=>{if(total)$('#progress').value=n/total};
 const engine=new Engine(cfg),canvas=$('#canvas'),start=$('#start');
 function resize(){
-  const {width,height}=$('#stage').getBoundingClientRect();
+  const stage=$('#stage');
+  if(!stage)return;
+  const {width,height}=stage.getBoundingClientRect();
+  if(!width||!height)return;
   window.WordToyMobile=WordGame.isMobileLayout(width,height,matchMedia('(pointer:coarse)').matches);
   const m=WordGame.stageMetrics(width,height,devicePixelRatio,window.WordToyMobile);
   canvas.style.width=m.width+'px';canvas.style.height=m.height+'px';
@@ -27,7 +70,7 @@ function resize(){
 }
 function fail(err){$('#status').textContent=err.message||String(err);start.disabled=false;start.textContent='重新加载';start.onclick=()=>location.reload()}
 new ResizeObserver(resize).observe($('#stage'));resize();
-$('#backup').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([WordGame.backup()],{type:'application/json'}));a.download='刘晓艳行动_学习存档.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};
+$('#backup').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([WordGame.backup()],{type:'application/json'}));a.download='刘晓艳行动_原版学习存档.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};
 $('#full').onclick=async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else{await document.documentElement.requestFullscreen();if(window.WordToyMobile)await screen.orientation?.lock?.('landscape')}}catch{}};
 (async()=>{
   const missing=Engine.getMissingFeatures({threads:false});
@@ -36,5 +79,6 @@ $('#full').onclick=async()=>{try{if(document.fullscreenElement)await document.ex
   $('#progress').value=1;$('#status').textContent='整备完成';start.disabled=false;
   start.onclick=async()=>{try{start.disabled=true;await engine.start({canvas,args:['--main-pack',cfg.executable+'.pck']});$('#loading').hidden=true;canvas.focus()}catch(err){fail(err)}};
 })().catch(fail);
-</script></body></html>
-
+</script>
+<script type="module" src="app/ui-app.js"></script>
+</body></html>

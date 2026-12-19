@@ -1,0 +1,118 @@
+[
+  {
+    "id": "yl_2024_8a_unit1_word_humorous",
+    "pack": "yl_2024_8a",
+    "unit": "Unit 1",
+    "unitTitle": "Friendship",
+    "entryType": "word",
+    "word": "humorous",
+    "phonetic": "/ˈhjuːmərəs/",
+    "pos": "adj./v./n.",
+    "meaning": "adj. 幽默的",
+    "example": "Textbook key word in Unit 1 (Friendship).",
+    "translation": "Unit 1（Friendship）核心同步词条。",
+    "collocations": [
+      "a sense of humour 幽默感"
+    ],
+    "wordForms": [],
+    "confusables": [],
+    "grammarNote": "Unit 1 重点掌握词汇与固定搭配。",
+    "examTip": "可通过数据导入管线继续扩充本册完整词表。",
+    "cloze": {
+      "sentence": "A true friend with a good sense of ___ makes you laugh.",
+      "answer": "humour",
+      "distractors": [
+        "honest",
+        "secret",
+        "trust"
+      ]
+    }
+  },
+  {
+    "id": "yl_2024_8a_unit2_word_offer",
+    "pack": "yl_2024_8a",
+    "unit": "Unit 2",
+    "unitTitle": "School life",
+    "entryType": "word",
+    "word": "offer",
+    "phonetic": "/ˈɒfə(r)/",
+    "pos": "adj./v./n.",
+    "meaning": "vt. 主动提出，给予",
+    "example": "Textbook key word in Unit 2 (School life).",
+    "translation": "Unit 2（School life）核心同步词条。",
+    "collocations": [
+      "offer sb. help / offer to do sth."
+    ],
+    "wordForms": [],
+    "confusables": [],
+    "grammarNote": "Unit 2 重点掌握词汇与固定搭配。",
+    "examTip": "可通过数据导入管线继续扩充本册完整词表。",
+    "cloze": {
+      "sentence": "He always ___ to help me with my English homework.",
+      "answer": "offers",
+      "distractors": [
+        "refuses",
+        "borrows",
+        "forgets"
+      ]
+    }
+  },
+  {
+    "id": "yl_2024_8a_unit3_word_cheer",
+    "pack": "yl_2024_8a",
+    "unit": "Unit 3",
+    "unitTitle": "A day out",
+    "entryType": "word",
+    "word": "cheer",
+    "phonetic": "/tʃɪə(r)/",
+    "pos": "adj./v./n.",
+    "meaning": "v. 欢呼，加油",
+    "example": "Textbook key word in Unit 3 (A day out).",
+    "translation": "Unit 3（A day out）核心同步词条。",
+    "collocations": [
+      "cheer for 为……加油"
+    ],
+    "wordForms": [],
+    "confusables": [],
+    "grammarNote": "Unit 3 重点掌握词汇与固定搭配。",
+    "examTip": "可通过数据导入管线继续扩充本册完整词表。",
+    "cloze": {
+      "sentence": "Come and ___ for our school basketball team!",
+      "answer": "cheer",
+      "distractors": [
+        "check",
+        "choose",
+        "change"
+      ]
+    }
+  },
+  {
+    "id": "yl_2024_8a_unit4_word_instead",
+    "pack": "yl_2024_8a",
+    "unit": "Unit 4",
+    "unitTitle": "Do it yourself",
+    "entryType": "word",
+    "word": "instead",
+    "phonetic": "/ɪnˈsted/",
+    "pos": "adj./v./n.",
+    "meaning": "adv. 反而，却",
+    "example": "Textbook key word in Unit 4 (Do it yourself).",
+    "translation": "Unit 4（Do it yourself）核心同步词条。",
+    "collocations": [
+      "instead of doing sth. 代替……"
+    ],
+    "wordForms": [],
+    "confusables": [],
+    "grammarNote": "Unit 4 重点掌握词汇与固定搭配。",
+    "examTip": "可通过数据导入管线继续扩充本册完整词表。",
+    "cloze": {
+      "sentence": "Let's walk to school ___ of taking a bus.",
+      "answer": "instead",
+      "distractors": [
+        "inside",
+        "indeed",
+        "into"
+      ]
+    }
+  }
+]

@@ -1,0 +1,118 @@
+[
+  {
+    "id": "yl_hs_xb3_unit1_word_breathtaking",
+    "pack": "yl_hs_xb3",
+    "unit": "Unit 1",
+    "unitTitle": "Wish you were here",
+    "entryType": "word",
+    "word": "breathtaking",
+    "phonetic": "/ˈbreθteɪkɪŋ/",
+    "pos": "n./v./adj.",
+    "meaning": "adj. 令人惊叹的",
+    "example": "Key Gaokao vocabulary from Unit 1: Wish you were here.",
+    "translation": "Unit 1（Wish you were here）高考核心同步词汇。",
+    "collocations": [
+      "breathtaking scenery 壮丽景色"
+    ],
+    "wordForms": [],
+    "confusables": [],
+    "grammarNote": "译林高中 Unit 1 核心高频词汇与搭配。",
+    "examTip": "可通过数据导入管线继续扩充本册完整词表。",
+    "cloze": {
+      "sentence": "Standing on top of the mountain, we enjoyed the ___ view.",
+      "answer": "breathtaking",
+      "distractors": [
+        "heartbreaking",
+        "groundbreaking",
+        "painstaking"
+      ]
+    }
+  },
+  {
+    "id": "yl_hs_xb3_unit2_word_explore",
+    "pack": "yl_hs_xb3",
+    "unit": "Unit 2",
+    "unitTitle": "Out of this world",
+    "entryType": "word",
+    "word": "explore",
+    "phonetic": "/ɪkˈsplɔː(r)/",
+    "pos": "n./v./adj.",
+    "meaning": "vt. & vi. 探索，勘探",
+    "example": "Key Gaokao vocabulary from Unit 2: Out of this world.",
+    "translation": "Unit 2（Out of this world）高考核心同步词汇。",
+    "collocations": [
+      "space exploration 太空探索"
+    ],
+    "wordForms": [],
+    "confusables": [],
+    "grammarNote": "译林高中 Unit 2 核心高频词汇与搭配。",
+    "examTip": "可通过数据导入管线继续扩充本册完整词表。",
+    "cloze": {
+      "sentence": "Human curiosity drives us to ___ the unknown universe.",
+      "answer": "explore",
+      "distractors": [
+        "explode",
+        "expose",
+        "export"
+      ]
+    }
+  },
+  {
+    "id": "yl_hs_xb3_unit3_word_voyage",
+    "pack": "yl_hs_xb3",
+    "unit": "Unit 3",
+    "unitTitle": "Back to the past",
+    "entryType": "word",
+    "word": "voyage",
+    "phonetic": "/ˈvɔɪɪdʒ/",
+    "pos": "n./v./adj.",
+    "meaning": "n. 航行，航海",
+    "example": "Key Gaokao vocabulary from Unit 3: Back to the past.",
+    "translation": "Unit 3（Back to the past）高考核心同步词汇。",
+    "collocations": [
+      "Zheng He's seven voyages 郑和七下西洋"
+    ],
+    "wordForms": [],
+    "confusables": [],
+    "grammarNote": "译林高中 Unit 3 核心高频词汇与搭配。",
+    "examTip": "可通过数据导入管线继续扩充本册完整词表。",
+    "cloze": {
+      "sentence": "Zheng He led seven historic ocean ___ in the Ming Dynasty.",
+      "answer": "voyages",
+      "distractors": [
+        "journeys",
+        "routes",
+        "harbours"
+      ]
+    }
+  },
+  {
+    "id": "yl_hs_xb3_unit4_word_preserve",
+    "pack": "yl_hs_xb3",
+    "unit": "Unit 4",
+    "unitTitle": "Protecting our heritage sites",
+    "entryType": "word",
+    "word": "preserve",
+    "phonetic": "/prɪˈzɜːv/",
+    "pos": "n./v./adj.",
+    "meaning": "vt. 保护，保存，维护",
+    "example": "Key Gaokao vocabulary from Unit 4: Protecting our heritage sites.",
+    "translation": "Unit 4（Protecting our heritage sites）高考核心同步词汇。",
+    "collocations": [
+      "preserve cultural heritage 保护文化遗产"
+    ],
+    "wordForms": [],
+    "confusables": [],
+    "grammarNote": "译林高中 Unit 4 核心高频词汇与搭配。",
+    "examTip": "可通过数据导入管线继续扩充本册完整词表。",
+    "cloze": {
+      "sentence": "We have a duty to ___ historic heritage sites for future generations.",
+      "answer": "preserve",
+      "distractors": [
+        "observe",
+        "deserve",
+        "reserve"
+      ]
+    }
+  }
+]

@@ -1,0 +1,60 @@
+[
+  {
+    "id": "yl_2024_8b_unit1_word_environment",
+    "pack": "yl_2024_8b",
+    "unit": "Unit 1",
+    "unitTitle": "Past and present",
+    "entryType": "word",
+    "word": "environment",
+    "phonetic": "/ɪnˈvaɪrənmənt/",
+    "pos": "adj./v./n.",
+    "meaning": "n. 环境",
+    "example": "Textbook key word in Unit 1 (Past and present).",
+    "translation": "Unit 1（Past and present）核心同步词条。",
+    "collocations": [
+      "protect the environment 保护环境"
+    ],
+    "wordForms": [],
+    "confusables": [],
+    "grammarNote": "Unit 1 重点掌握词汇与固定搭配。",
+    "examTip": "可通过数据导入管线继续扩充本册完整词表。",
+    "cloze": {
+      "sentence": "The ___ in our hometown has improved a lot.",
+      "answer": "environment",
+      "distractors": [
+        "condition",
+        "situation",
+        "pollution"
+      ]
+    }
+  },
+  {
+    "id": "yl_2024_8b_unit2_word_except",
+    "pack": "yl_2024_8b",
+    "unit": "Unit 2",
+    "unitTitle": "Travelling",
+    "entryType": "word",
+    "word": "except",
+    "phonetic": "/ɪkˈsept/",
+    "pos": "adj./v./n.",
+    "meaning": "prep. 除……之外",
+    "example": "Textbook key word in Unit 2 (Travelling).",
+    "translation": "Unit 2（Travelling）核心同步词条。",
+    "collocations": [
+      "except for / besides 辨析"
+    ],
+    "wordForms": [],
+    "confusables": [],
+    "grammarNote": "Unit 2 重点掌握词汇与固定搭配。",
+    "examTip": "可通过数据导入管线继续扩充本册完整词表。",
+    "cloze": {
+      "sentence": "Everyone went on the trip ___ Tom because he was ill.",
+      "answer": "except",
+      "distractors": [
+        "besides",
+        "expect",
+        "without"
+      ]
+    }
+  }
+]

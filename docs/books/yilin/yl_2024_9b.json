@@ -1,0 +1,60 @@
+[
+  {
+    "id": "yl_2024_9b_unit1_word_attraction",
+    "pack": "yl_2024_9b",
+    "unit": "Unit 1",
+    "unitTitle": "Asia",
+    "entryType": "word",
+    "word": "attraction",
+    "phonetic": "/əˈtrækʃn/",
+    "pos": "adj./v./n.",
+    "meaning": "n. 吸引人的地方，景点",
+    "example": "Textbook key word in Unit 1 (Asia).",
+    "translation": "Unit 1（Asia）核心同步词条。",
+    "collocations": [
+      "tourist attraction 旅游景点"
+    ],
+    "wordForms": [],
+    "confusables": [],
+    "grammarNote": "Unit 1 重点掌握词汇与固定搭配。",
+    "examTip": "可通过数据导入管线继续扩充本册完整词表。",
+    "cloze": {
+      "sentence": "The Great Wall is a world-famous tourist ___.",
+      "answer": "attraction",
+      "distractors": [
+        "invention",
+        "direction",
+        "population"
+      ]
+    }
+  },
+  {
+    "id": "yl_2024_9b_unit2_word_achievement",
+    "pack": "yl_2024_9b",
+    "unit": "Unit 2",
+    "unitTitle": "Great people",
+    "entryType": "word",
+    "word": "achievement",
+    "phonetic": "/əˈtʃiːvmənt/",
+    "pos": "adj./v./n.",
+    "meaning": "n. 成就，成绩",
+    "example": "Textbook key word in Unit 2 (Great people).",
+    "translation": "Unit 2（Great people）核心同步词条。",
+    "collocations": [
+      "make great achievements 取得巨大成就"
+    ],
+    "wordForms": [],
+    "confusables": [],
+    "grammarNote": "Unit 2 重点掌握词汇与固定搭配。",
+    "examTip": "可通过数据导入管线继续扩充本册完整词表。",
+    "cloze": {
+      "sentence": "Yuan Longping made great ___ in hybrid rice.",
+      "answer": "achievements",
+      "distractors": [
+        "advantages",
+        "experiments",
+        "adventures"
+      ]
+    }
+  }
+]

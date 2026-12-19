@@ -1,0 +1,31 @@
+[
+  {
+    "id": "yl_old_9b_unit1_word_tiring",
+    "pack": "yl_old_9b",
+    "unit": "Unit 1",
+    "unitTitle": "Asia",
+    "entryType": "word",
+    "word": "tiring",
+    "phonetic": "/ˈtaɪərɪŋ/",
+    "pos": "n./adj.",
+    "meaning": "adj. 令人疲劳的",
+    "example": "Yilin Oxford Old Edition Unit 1 key word.",
+    "translation": "译林牛津旧版 Unit 1（Asia）核心词条。",
+    "collocations": [
+      "tiring(饰物) vs tired(饰人)"
+    ],
+    "wordForms": [],
+    "confusables": [],
+    "grammarNote": "译林旧版 Unit 1 重点词条与搭配。",
+    "examTip": "可按数据管线继续扩充旧版完整词表。",
+    "cloze": {
+      "sentence": "Climbing the Great Wall is ___ but exciting.",
+      "answer": "tiring",
+      "distractors": [
+        "tired",
+        "amazing",
+        "eastern"
+      ]
+    }
+  }
+]

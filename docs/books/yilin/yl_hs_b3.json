@@ -1,0 +1,118 @@
+[
+  {
+    "id": "yl_hs_b3_unit1_word_biodiversity",
+    "pack": "yl_hs_b3",
+    "unit": "Unit 1",
+    "unitTitle": "Nature in the balance",
+    "entryType": "word",
+    "word": "biodiversity",
+    "phonetic": "/ˌbaɪəʊdaɪˈvɜːsəti/",
+    "pos": "n./v./adj.",
+    "meaning": "n. 生物多样性",
+    "example": "Key Gaokao vocabulary from Unit 1: Nature in the balance.",
+    "translation": "Unit 1（Nature in the balance）高考核心同步词汇。",
+    "collocations": [
+      "protect biodiversity 保护生物多样性"
+    ],
+    "wordForms": [],
+    "confusables": [],
+    "grammarNote": "译林高中 Unit 1 核心高频词汇与搭配。",
+    "examTip": "可通过数据导入管线继续扩充本册完整词表。",
+    "cloze": {
+      "sentence": "The Amazon rainforest plays a vital role in maintaining ___.",
+      "answer": "biodiversity",
+      "distractors": [
+        "atmosphere",
+        "agriculture",
+        "ecosystem"
+      ]
+    }
+  },
+  {
+    "id": "yl_hs_b3_unit2_word_occur",
+    "pack": "yl_hs_b3",
+    "unit": "Unit 2",
+    "unitTitle": "Natural disasters",
+    "entryType": "word",
+    "word": "occur",
+    "phonetic": "/əˈkɜː(r)/",
+    "pos": "n./v./adj.",
+    "meaning": "vi. 发生，出现，突然想到",
+    "example": "Key Gaokao vocabulary from Unit 2: Natural disasters.",
+    "translation": "Unit 2（Natural disasters）高考核心同步词汇。",
+    "collocations": [
+      "It occurs to sb. that... 某人突然想到"
+    ],
+    "wordForms": [],
+    "confusables": [],
+    "grammarNote": "译林高中 Unit 2 核心高频词汇与搭配。",
+    "examTip": "可通过数据导入管线继续扩充本册完整词表。",
+    "cloze": {
+      "sentence": "It suddenly ___ to her that she had left the key inside.",
+      "answer": "occurred",
+      "distractors": [
+        "happened",
+        "appeared",
+        "struck"
+      ]
+    }
+  },
+  {
+    "id": "yl_hs_b3_unit3_word_access",
+    "pack": "yl_hs_b3",
+    "unit": "Unit 3",
+    "unitTitle": "The world online",
+    "entryType": "word",
+    "word": "access",
+    "phonetic": "/ˈækses/",
+    "pos": "n./v./adj.",
+    "meaning": "n. 机会，通道 vt. 访问，获取",
+    "example": "Key Gaokao vocabulary from Unit 3: The world online.",
+    "translation": "Unit 3（The world online）高考核心同步词汇。",
+    "collocations": [
+      "have access to 能够使用/接触到"
+    ],
+    "wordForms": [],
+    "confusables": [],
+    "grammarNote": "译林高中 Unit 3 核心高频词汇与搭配。",
+    "examTip": "可通过数据导入管线继续扩充本册完整词表。",
+    "cloze": {
+      "sentence": "Students now have easy ___ to vast online learning resources.",
+      "answer": "access",
+      "distractors": [
+        "approach",
+        "account",
+        "aspect"
+      ]
+    }
+  },
+  {
+    "id": "yl_hs_b3_unit4_word_breakthrough",
+    "pack": "yl_hs_b3",
+    "unit": "Unit 4",
+    "unitTitle": "Scientists who changed the world",
+    "entryType": "word",
+    "word": "breakthrough",
+    "phonetic": "/ˈbreɪkθruː/",
+    "pos": "n./v./adj.",
+    "meaning": "n. 重大进展，突破",
+    "example": "Key Gaokao vocabulary from Unit 4: Scientists who changed the world.",
+    "translation": "Unit 4（Scientists who changed the world）高考核心同步词汇。",
+    "collocations": [
+      "make a breakthrough 取得突破"
+    ],
+    "wordForms": [],
+    "confusables": [],
+    "grammarNote": "译林高中 Unit 4 核心高频词汇与搭配。",
+    "examTip": "可通过数据导入管线继续扩充本册完整词表。",
+    "cloze": {
+      "sentence": "Tu Youyou's team made a major medical ___ in fighting malaria.",
+      "answer": "breakthrough",
+      "distractors": [
+        "background",
+        "broadcast",
+        "boundary"
+      ]
+    }
+  }
+]

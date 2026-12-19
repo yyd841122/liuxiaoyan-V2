@@ -1,0 +1,247 @@
+[
+  {
+    "id": "yl_old_7a_unit1_word_master",
+    "pack": "yl_old_7a",
+    "unit": "Unit 1",
+    "unitTitle": "This is me!",
+    "entryType": "word",
+    "word": "master",
+    "phonetic": "/ˈmɑːstə(r)/",
+    "pos": "n.",
+    "meaning": "n. 主人；大师",
+    "example": "Hobo is an e-dog and Eddie is his master.",
+    "translation": "霍波是一只电子狗，埃迪是他的主人。",
+    "collocations": [
+      "look after one's master 照顾主人"
+    ],
+    "wordForms": [
+      "masters (复数)"
+    ],
+    "confusables": [],
+    "grammarNote": "旧版译林牛津 7A 开篇经典角色 Eddie & Hobo 核心词。",
+    "examTip": "旧版七上 Unit 1 必背首词。",
+    "cloze": {
+      "sentence": "Eddie asks Hobo to read the book about how to look after his ___.",
+      "answer": "master",
+      "distractors": [
+        "grade",
+        "hobby",
+        "player"
+      ]
+    }
+  },
+  {
+    "id": "yl_old_7a_unit1_phrase_look_after",
+    "pack": "yl_old_7a",
+    "unit": "Unit 1",
+    "unitTitle": "This is me!",
+    "entryType": "phrase",
+    "word": "look after",
+    "phonetic": "",
+    "pos": "phrase",
+    "meaning": "照顾，照看",
+    "example": "Can you help me look after my little e-dog?",
+    "translation": "你能帮我照顾一下我的小电子狗吗？",
+    "collocations": [
+      "look after = take care of"
+    ],
+    "wordForms": [],
+    "confusables": [
+      "look for 寻找 / look at 看 / look up 查阅"
+    ],
+    "grammarNote": "旧版 7A Unit 1 Comic Strip 原文核心短语。",
+    "examTip": "必考同义转换：look after well = take good care of。",
+    "cloze": {
+      "sentence": "Please look ___ my cat while I am away.",
+      "answer": "after",
+      "distractors": [
+        "for",
+        "at",
+        "up"
+      ]
+    }
+  },
+  {
+    "id": "yl_old_7a_unit2_word_player",
+    "pack": "yl_old_7a",
+    "unit": "Unit 2",
+    "unitTitle": "Let's play sports!",
+    "entryType": "word",
+    "word": "player",
+    "phonetic": "/ˈpleɪə(r)/",
+    "pos": "n.",
+    "meaning": "n. 运动员，选手",
+    "example": "Li Hua is my favourite football player.",
+    "translation": "李华是我最喜欢的足球运动员。",
+    "collocations": [
+      "a member of ...的一员",
+      "football player 足球运动员"
+    ],
+    "wordForms": [
+      "play v. + er -> player n."
+    ],
+    "confusables": [],
+    "grammarNote": "旧版 7A Unit 2 Reading 核心人物主题词。",
+    "examTip": "常考短语：a member of Huanghe Football Club。",
+    "cloze": {
+      "sentence": "He plays football very well and wants to be a great ___.",
+      "answer": "player",
+      "distractors": [
+        "play",
+        "match",
+        "club"
+      ]
+    }
+  },
+  {
+    "id": "yl_old_7a_unit2_phrase_in_one_s_free_time",
+    "pack": "yl_old_7a",
+    "unit": "Unit 2",
+    "unitTitle": "Let's play sports!",
+    "entryType": "phrase",
+    "word": "in one's free time",
+    "phonetic": "",
+    "pos": "phrase",
+    "meaning": "在某人的空闲时间",
+    "example": "In his free time, Li Hua studies English and enjoys listening to music.",
+    "translation": "在空闲时间里，李华学习英语并喜欢听音乐。",
+    "collocations": [
+      "in one's free time = when sb. is free"
+    ],
+    "wordForms": [],
+    "confusables": [],
+    "grammarNote": "注意 one's 必须换成对应的形容词性物主代词（my/his/her/their）。",
+    "examTip": "旧版 7A Unit 2 高频写作短语。",
+    "cloze": {
+      "sentence": "What do you usually do in ___ free time?",
+      "answer": "your",
+      "distractors": [
+        "you",
+        "yours",
+        "yourself"
+      ]
+    }
+  },
+  {
+    "id": "yl_old_7a_unit3_word_diary",
+    "pack": "yl_old_7a",
+    "unit": "Unit 3",
+    "unitTitle": "Welcome to our school!",
+    "entryType": "word",
+    "word": "diary",
+    "phonetic": "/ˈdaɪəri/",
+    "pos": "n.",
+    "meaning": "n. 日记",
+    "example": "Millie keeps a diary about her school open day.",
+    "translation": "米莉写了一篇关于学校开放日的日记。",
+    "collocations": [
+      "keep a diary 写日记"
+    ],
+    "wordForms": [
+      "diaries (复数：变 y 为 i 加 es)"
+    ],
+    "confusables": [
+      "dairy n. 乳制品（拼写极易混！）"
+    ],
+    "grammarNote": "注意 diary（日记，i 在前）与 dairy（奶制品，a 在前）的拼写区别！",
+    "examTip": "旧版 7A Unit 3 拼写易错高频词。",
+    "cloze": {
+      "sentence": "Writing ___ in English helps improve your writing skills.",
+      "answer": "diaries",
+      "distractors": [
+        "diarys",
+        "dairies",
+        "diary"
+      ]
+    }
+  },
+  {
+    "id": "yl_old_7a_unit4_phrase_wake_up",
+    "pack": "yl_old_7a",
+    "unit": "Unit 4",
+    "unitTitle": "My day",
+    "entryType": "phrase",
+    "word": "wake up",
+    "phonetic": "",
+    "pos": "phrase",
+    "meaning": "醒来，叫醒",
+    "example": "Wake up, Eddie! It's time for breakfast.",
+    "translation": "醒醒吧，埃迪！该吃早饭了。",
+    "collocations": [
+      "wake sb. up 叫醒某人（代词放中间）"
+    ],
+    "wordForms": [
+      "woke up (过去式)"
+    ],
+    "confusables": [],
+    "grammarNote": "旧版 7A Unit 4 经典开篇句。",
+    "examTip": "动副短语必考：wake him up（不能写 wake up him）。",
+    "cloze": {
+      "sentence": "Mum wakes ___ up at 6:30 every morning.",
+      "answer": "me",
+      "distractors": [
+        "I",
+        "my",
+        "mine"
+      ]
+    }
+  },
+  {
+    "id": "yl_old_7a_unit5_phrase_play_a_trick_on",
+    "pack": "yl_old_7a",
+    "unit": "Unit 5",
+    "unitTitle": "Let's celebrate!",
+    "entryType": "phrase",
+    "word": "play a trick on",
+    "phonetic": "",
+    "pos": "phrase",
+    "meaning": "捉弄某人",
+    "example": "Children often play a trick on their neighbours on Halloween.",
+    "translation": "孩子们常在万圣节捉弄邻居。",
+    "collocations": [
+      "play a trick on sb. = play tricks on sb."
+    ],
+    "wordForms": [],
+    "confusables": [],
+    "grammarNote": "注意介词用 on，不能用 to 或 with。",
+    "examTip": "旧版 7A Unit 5 核心固定搭配。",
+    "cloze": {
+      "sentence": "Don't play a trick ___ your little sister!",
+      "answer": "on",
+      "distractors": [
+        "to",
+        "with",
+        "at"
+      ]
+    }
+  },
+  {
+    "id": "yl_old_7a_unit6_phrase_keep_fit",
+    "pack": "yl_old_7a",
+    "unit": "Unit 6",
+    "unitTitle": "Food and lifestyle",
+    "entryType": "phrase",
+    "word": "keep fit",
+    "phonetic": "",
+    "pos": "phrase",
+    "meaning": "保持健康",
+    "example": "Kitty dances for half an hour every day to keep fit.",
+    "translation": "基蒂每天跳舞半小时以保持健康。",
+    "collocations": [
+      "keep fit = keep healthy = stay healthy"
+    ],
+    "wordForms": [],
+    "confusables": [],
+    "grammarNote": "keep + 形容词表示“保持某种状态”。",
+    "examTip": "旧版 7A Unit 6 Reading 核心短语。",
+    "cloze": {
+      "sentence": "Doing sports every day helps us keep ___.",
+      "answer": "fit",
+      "distractors": [
+        "fat",
+        "full",
+        "free"
+      ]
+    }
+  }
+]

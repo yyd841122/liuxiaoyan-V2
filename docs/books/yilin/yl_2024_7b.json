@@ -1,0 +1,1267 @@
+[
+  {
+    "id": "yl_2024_7b_unit1_word_balcony",
+    "pack": "yl_2024_7b",
+    "unit": "Unit 1",
+    "unitTitle": "Home",
+    "entryType": "word",
+    "word": "balcony",
+    "phonetic": "/ˈbælkəni/",
+    "pos": "n.",
+    "meaning": "n. 阳台",
+    "example": "I love sitting on the balcony and looking out at the sea.",
+    "translation": "我喜欢坐在阳台上眺望大海。",
+    "collocations": [
+      "on the balcony 在阳台上（介词用 on！）",
+      "look out at 向外眺望"
+    ],
+    "wordForms": [
+      "balconies (辅音+y 变 i 加 es)"
+    ],
+    "confusables": [],
+    "grammarNote": "注意介词：在阳台上用 on the balcony；复数变 y 为 i 加 es。",
+    "examTip": "2024 译林七下 Unit 1 核心词汇。",
+    "cloze": {
+      "sentence": "My cat loves sleeping ___ the warm balcony.",
+      "answer": "on",
+      "distractors": [
+        "in",
+        "at",
+        "under"
+      ]
+    }
+  },
+  {
+    "id": "yl_2024_7b_unit1_word_invite",
+    "pack": "yl_2024_7b",
+    "unit": "Unit 1",
+    "unitTitle": "Home",
+    "entryType": "word",
+    "word": "invite",
+    "phonetic": "/ɪnˈvaɪt/",
+    "pos": "v.",
+    "meaning": "vt. 邀请",
+    "example": "I would like to invite my friends to my new flat.",
+    "translation": "我想邀请朋友们来我的新公寓。",
+    "collocations": [
+      "invite sb. to do sth. 邀请某人做某事",
+      "invite sb. to + 地点"
+    ],
+    "wordForms": [
+      "invitation n. 邀请，请柬",
+      "invited (过去式)"
+    ],
+    "confusables": [],
+    "grammarNote": "常考搭配 invite sb. to do sth.，注意名词形式 invitation。",
+    "examTip": "江苏七下高频词形转换与搭配考点。",
+    "cloze": {
+      "sentence": "Thank you for ___ me to your birthday party.",
+      "answer": "inviting",
+      "distractors": [
+        "invite",
+        "invitation",
+        "invites"
+      ]
+    }
+  },
+  {
+    "id": "yl_2024_7b_unit1_phrase_share_____with",
+    "pack": "yl_2024_7b",
+    "unit": "Unit 1",
+    "unitTitle": "Home",
+    "entryType": "phrase",
+    "word": "share ... with ...",
+    "phonetic": "",
+    "pos": "phrase",
+    "meaning": "与……分享/合用……",
+    "example": "I share a bedroom with my younger sister.",
+    "translation": "我和妹妹合住一间卧室。",
+    "collocations": [
+      "share sth. with sb. 与某人分享/合用某物"
+    ],
+    "wordForms": [
+      "shared (过去式)"
+    ],
+    "confusables": [],
+    "grammarNote": "分享的对象前必须用介词 with，不能用 to。",
+    "examTip": "七下 Unit 1 居家介绍必考短语。",
+    "cloze": {
+      "sentence": "Good friends always share their happiness ___ each other.",
+      "answer": "with",
+      "distractors": [
+        "to",
+        "for",
+        "at"
+      ]
+    }
+  },
+  {
+    "id": "yl_2024_7b_unit1_phrase_around_the_world",
+    "pack": "yl_2024_7b",
+    "unit": "Unit 1",
+    "unitTitle": "Home",
+    "entryType": "phrase",
+    "word": "around the world",
+    "phonetic": "",
+    "pos": "phrase",
+    "meaning": "全世界，世界各地",
+    "example": "People live in different types of homes around the world.",
+    "translation": "世界各地的人们住在不同类型的房子里。",
+    "collocations": [
+      "around the world = all over the world"
+    ],
+    "wordForms": [],
+    "confusables": [],
+    "grammarNote": "常作地点状语或后置定语。",
+    "examTip": "高频同义替换：around the world = all over the world。",
+    "cloze": {
+      "sentence": "Homes ___ the world have many different styles.",
+      "answer": "around",
+      "distractors": [
+        "above",
+        "across",
+        "along"
+      ]
+    }
+  },
+  {
+    "id": "yl_2024_7b_unit1_pattern_my_dream_home_is_on_the_ninth_floor_with",
+    "pack": "yl_2024_7b",
+    "unit": "Unit 1",
+    "unitTitle": "Home",
+    "entryType": "pattern",
+    "word": "My dream home is on the ninth floor with a big balcony.",
+    "phonetic": "",
+    "pos": "pattern",
+    "meaning": "我梦想的家在九楼，带一个大阳台。",
+    "example": "I live on the twelfth floor of a tall building.",
+    "translation": "我住在一栋高楼的第十二层。",
+    "collocations": [
+      "on the + 序数词 + floor"
+    ],
+    "wordForms": [],
+    "confusables": [],
+    "grammarNote": "表示“在第几层”介词用 on，且序数词前必须加定冠词 the！",
+    "examTip": "七下 Unit 1 核心表达，常连考序数词拼写。",
+    "chunks": [
+      "My",
+      "dream",
+      "home",
+      "is",
+      "on",
+      "the",
+      "ninth",
+      "floor."
+    ]
+  },
+  {
+    "id": "yl_2024_7b_unit1_grammar_基数词与序数词__cardinal___ordinal_numbers",
+    "pack": "yl_2024_7b",
+    "unit": "Unit 1",
+    "unitTitle": "Home",
+    "entryType": "grammar",
+    "word": "基数词与序数词 (Cardinal & Ordinal Numbers)",
+    "phonetic": "",
+    "pos": "grammar",
+    "meaning": "大数读法（hundred/thousand/million）与特殊序数词拼写",
+    "example": "Today is my grandma's ninetieth birthday, and millions of people celebrate online.",
+    "translation": "今天是我奶奶的九十大寿，数百万人在线庆祝。",
+    "collocations": [
+      "确切数字不加 s/of：two thousand",
+      "概数加 s 加 of：thousands of"
+    ],
+    "wordForms": [
+      "five->fifth, eight->eighth, nine->ninth, twelve->twelfth, twenty->twentieth"
+    ],
+    "confusables": [
+      "高频拼写雷区：ninth（去e！）、twelfth（ve变f！）、fortieth（forty无u！）"
+    ],
+    "grammarNote": "口诀：一二三特殊记，八去t九去e，ve要用f替，整十y变ie再加th！",
+    "examTip": "江苏七下第一次月考绝对必考题！",
+    "quiz": {
+      "question": "My uncle lives on the ___ floor, and there are ___ of books in his study.",
+      "options": [
+        "twelfth; hundreds",
+        "twelve; hundred",
+        "twelveth; hundreds",
+        "twelfth; hundred"
+      ],
+      "answer": "twelfth; hundreds",
+      "explanation": "表示“第十二层”用序数词 twelfth（twelve 去 ve 变 f 加 th）；hundreds of 表示概数“成百上千的”。"
+    }
+  },
+  {
+    "id": "yl_2024_7b_unit2_word_volunteer",
+    "pack": "yl_2024_7b",
+    "unit": "Unit 2",
+    "unitTitle": "Neighbourhood",
+    "entryType": "word",
+    "word": "volunteer",
+    "phonetic": "/ˌvɒlənˈtɪə(r)/",
+    "pos": "n./v.",
+    "meaning": "n. 志愿者 v. 自愿做",
+    "example": "Many college students work as volunteers in our community.",
+    "translation": "许多大学生在我们社区做志愿者。",
+    "collocations": [
+      "volunteer to do sth. 自愿做某事",
+      "community volunteer 社区志愿者"
+    ],
+    "wordForms": [
+      "volunteers (复数)"
+    ],
+    "confusables": [],
+    "grammarNote": "既可作名词“志愿者”，也可作动词“自愿做某事（volunteer to do）”。",
+    "examTip": "2024 译林七下 Unit 2 社区互助核心词。",
+    "cloze": {
+      "sentence": "She is kind and often ___ to help old neighbours.",
+      "answer": "volunteers",
+      "distractors": [
+        "volunteer",
+        "engineers",
+        "neighbours"
+      ]
+    }
+  },
+  {
+    "id": "yl_2024_7b_unit2_word_broken",
+    "pack": "yl_2024_7b",
+    "unit": "Unit 2",
+    "unitTitle": "Neighbourhood",
+    "entryType": "word",
+    "word": "broken",
+    "phonetic": "/ˈbrəʊkən/",
+    "pos": "adj.",
+    "meaning": "adj. 坏了的，破损的",
+    "example": "There is something wrong with my broken bicycle.",
+    "translation": "我那辆坏掉的自行车出毛病了。",
+    "collocations": [
+      "a broken bike 坏自行车",
+      "be broken 坏了"
+    ],
+    "wordForms": [
+      "break (原形) -> broke (过去式) -> broken (过去分词/形容词)"
+    ],
+    "confusables": [],
+    "grammarNote": "注意句型：My bike is broken = There is something wrong with my bike.",
+    "examTip": "七下 Unit 2 高频同义句转换！",
+    "cloze": {
+      "sentence": "Can you help me fix my ___ computer?",
+      "answer": "broken",
+      "distractors": [
+        "break",
+        "broke",
+        "breaking"
+      ]
+    }
+  },
+  {
+    "id": "yl_2024_7b_unit2_phrase_in_a_hurry",
+    "pack": "yl_2024_7b",
+    "unit": "Unit 2",
+    "unitTitle": "Neighbourhood",
+    "entryType": "phrase",
+    "word": "in a hurry",
+    "phonetic": "",
+    "pos": "phrase",
+    "meaning": "匆忙，急忙",
+    "example": "He left home in a hurry without taking his umbrella.",
+    "translation": "他没带伞就匆忙离开了家。",
+    "collocations": [
+      "in a hurry 匆忙地",
+      "hurry up 快点"
+    ],
+    "wordForms": [
+      "hurried (过去式)"
+    ],
+    "confusables": [],
+    "grammarNote": "in a hurry 作状语修饰动词，相当于 hurriedly。",
+    "examTip": "2024 新版七下 Unit 2 高频短语。",
+    "cloze": {
+      "sentence": "Don't be ___ a hurry; we still have twenty minutes.",
+      "answer": "in",
+      "distractors": [
+        "on",
+        "at",
+        "for"
+      ]
+    }
+  },
+  {
+    "id": "yl_2024_7b_unit2_phrase_pick_up",
+    "pack": "yl_2024_7b",
+    "unit": "Unit 2",
+    "unitTitle": "Neighbourhood",
+    "entryType": "phrase",
+    "word": "pick up",
+    "phonetic": "",
+    "pos": "phrase",
+    "meaning": "捡起；搭载，接某人；学会",
+    "example": "My dad will pick me up at the school gate at 5:30.",
+    "translation": "我爸爸五点半会来校门口接我。",
+    "collocations": [
+      "pick up rubbish 捡垃圾",
+      "pick sb. up 开车接某人"
+    ],
+    "wordForms": [
+      "动副短语：代词放中间 pick it/me up"
+    ],
+    "confusables": [],
+    "grammarNote": "一词多义高频短语，初高中阅读和完形极常考“接人”和“捡起”。",
+    "examTip": "注意代词放中间：pick me up！",
+    "cloze": {
+      "sentence": "Please pick ___ the paper on the floor and put it in the bin.",
+      "answer": "up",
+      "distractors": [
+        "out",
+        "off",
+        "down"
+      ]
+    }
+  },
+  {
+    "id": "yl_2024_7b_unit2_pattern_there_is_something_wrong_with_my_compute",
+    "pack": "yl_2024_7b",
+    "unit": "Unit 2",
+    "unitTitle": "Neighbourhood",
+    "entryType": "pattern",
+    "word": "There is something wrong with my computer.",
+    "phonetic": "",
+    "pos": "pattern",
+    "meaning": "我的电脑出毛病了。",
+    "example": "Is there anything wrong with your washing machine?",
+    "translation": "你的洗衣机出什么故障了吗？",
+    "collocations": [
+      "something wrong（形容词修饰不定代词必须后置！）"
+    ],
+    "wordForms": [],
+    "confusables": [],
+    "grammarNote": "否定句和疑问句中 something 要换成 anything，且 wrong 永远放在后面！",
+    "examTip": "江苏七下必考句型：形容词后置修饰复合不定代词。",
+    "chunks": [
+      "There",
+      "is",
+      "something",
+      "wrong",
+      "with",
+      "my",
+      "computer."
+    ]
+  },
+  {
+    "id": "yl_2024_7b_unit2_grammar_一般将来时__will___shall___be_going_to",
+    "pack": "yl_2024_7b",
+    "unit": "Unit 2",
+    "unitTitle": "Neighbourhood",
+    "entryType": "grammar",
+    "word": "一般将来时 (will / shall / be going to)",
+    "phonetic": "",
+    "pos": "grammar",
+    "meaning": "表示将来发生的动作或计划打算",
+    "example": "There is going to be a helping-hands meeting this weekend.",
+    "translation": "本周末将有一场“伸出援手”社区会议。",
+    "collocations": [
+      "will + 动词原形",
+      "be going to + 动词原形",
+      "There will be / There is going to be"
+    ],
+    "wordForms": [],
+    "confusables": [
+      "绝不能说 There will have! 必须是 There will be 或 There is/are going to be！"
+    ],
+    "grammarNote": "will 表示客观将来或临时决定；be going to 表示事先计划或有明显迹象即将发生（如 Look at the dark clouds, it's going to rain.）。",
+    "examTip": "江苏七下期中 100% 必考：There will be 句型！",
+    "quiz": {
+      "question": "There ___ a football match in our neighbourhood next Sunday.",
+      "options": [
+        "is going to be",
+        "is going to have",
+        "will have",
+        "are going to be"
+      ],
+      "answer": "is going to be",
+      "explanation": "There be 句型的将来时是 There will be 或 There is/are going to be，绝不能用 have；主语 a football match 为单数，故用 is going to be。"
+    }
+  },
+  {
+    "id": "yl_2024_7b_unit3_word_local",
+    "pack": "yl_2024_7b",
+    "unit": "Unit 3",
+    "unitTitle": "My hometown",
+    "entryType": "word",
+    "word": "local",
+    "phonetic": "/ˈləʊkl/",
+    "pos": "adj.",
+    "meaning": "adj. 当地的，本地的",
+    "example": "You must try the local snacks when you visit Nanjing.",
+    "translation": "你来南京玩一定要尝尝当地小吃。",
+    "collocations": [
+      "local food 当地美食",
+      "local opera 地方戏曲",
+      "local people 当地人"
+    ],
+    "wordForms": [
+      "locally adv. 在本地"
+    ],
+    "confusables": [],
+    "grammarNote": "描述家乡特色（如南京盐水鸭、苏州评弹、扬州早茶）的核心形容词。",
+    "examTip": "江苏本土文化写作极高频词。",
+    "cloze": {
+      "sentence": "Tourists love tasting ___ snacks in Confucius Temple.",
+      "answer": "local",
+      "distractors": [
+        "modern",
+        "famous",
+        "quiet"
+      ]
+    }
+  },
+  {
+    "id": "yl_2024_7b_unit3_word_recommend",
+    "pack": "yl_2024_7b",
+    "unit": "Unit 3",
+    "unitTitle": "My hometown",
+    "entryType": "word",
+    "word": "recommend",
+    "phonetic": "/ˌrekəˈmend/",
+    "pos": "v.",
+    "meaning": "vt. 推荐，建议",
+    "example": "I strongly recommend visiting the Humble Administrator's Garden.",
+    "translation": "我强烈推荐游览拙政园。",
+    "collocations": [
+      "recommend doing sth. 推荐做某事",
+      "recommend sth. to sb. 向某人推荐某物"
+    ],
+    "wordForms": [
+      "recommendation n. 推荐"
+    ],
+    "confusables": [],
+    "grammarNote": "recommend 后直接接动词要用 -ing 形式。",
+    "examTip": "2024 译林七下 Unit 3 旅游攻略核心高分动词！",
+    "cloze": {
+      "sentence": "Which place of interest would you ___ to foreign visitors?",
+      "answer": "recommend",
+      "distractors": [
+        "invite",
+        "borrow",
+        "manage"
+      ]
+    }
+  },
+  {
+    "id": "yl_2024_7b_unit3_phrase_be_famous_for",
+    "pack": "yl_2024_7b",
+    "unit": "Unit 3",
+    "unitTitle": "My hometown",
+    "entryType": "phrase",
+    "word": "be famous for",
+    "phonetic": "",
+    "pos": "phrase",
+    "meaning": "因……而闻名",
+    "example": "Suzhou is famous for its classical Chinese gardens.",
+    "translation": "苏州以其古典中国园林而闻名。",
+    "collocations": [
+      "be famous for（因特产/特色闻名）",
+      "be famous as（作为某种身份闻名）"
+    ],
+    "wordForms": [
+      "be well-known for (同义)"
+    ],
+    "confusables": [
+      "for 后接原因/特色（如 gardens, silk）；as 后接身份/称号（如 a writer, a historical city）！"
+    ],
+    "grammarNote": "区分口诀：for 因特点，as 作身份！",
+    "examTip": "江苏初高中高频必考辨析！",
+    "cloze": {
+      "sentence": "Nanjing is famous ___ its rich history and salted duck.",
+      "answer": "for",
+      "distractors": [
+        "as",
+        "with",
+        "to"
+      ]
+    }
+  },
+  {
+    "id": "yl_2024_7b_unit3_phrase_places_of_interest",
+    "pack": "yl_2024_7b",
+    "unit": "Unit 3",
+    "unitTitle": "My hometown",
+    "entryType": "phrase",
+    "word": "places of interest",
+    "phonetic": "",
+    "pos": "phrase",
+    "meaning": "名胜古迹",
+    "example": "There are many places of interest in Jiangsu Province.",
+    "translation": "江苏省有许多名胜古迹。",
+    "collocations": [
+      "a place of interest 一处名胜古迹",
+      "places of interest（复数变 place！）"
+    ],
+    "wordForms": [],
+    "confusables": [],
+    "grammarNote": "注意变复数时是 places of interest，interest 不加 s！",
+    "examTip": "家乡旅游类作文核心短语。",
+    "cloze": {
+      "sentence": "Visitors from all over China come to see the ___ of interest here.",
+      "answer": "places",
+      "distractors": [
+        "place",
+        "interests",
+        "sights"
+      ]
+    }
+  },
+  {
+    "id": "yl_2024_7b_unit3_grammar_冠词__a___an___the___零冠词__与方位介词",
+    "pack": "yl_2024_7b",
+    "unit": "Unit 3",
+    "unitTitle": "My hometown",
+    "entryType": "grammar",
+    "word": "冠词 (a / an / the / 零冠词) 与方位介词",
+    "phonetic": "",
+    "pos": "grammar",
+    "meaning": "元音音素前用 an；特指/独一无二/序数词/最高级用 the",
+    "example": "It takes an hour to reach the museum across the bridge.",
+    "translation": "过桥到达那座博物馆需要一个小时。",
+    "collocations": [
+      "an hour / an honest boy / a useful book / a university"
+    ],
+    "wordForms": [],
+    "confusables": [
+      "看音素不看字母！hour 以元音音素开头用 an；useful/university 以辅音音素 /j/ 开头用 a！"
+    ],
+    "grammarNote": "三餐、球类、棋类、学科前不用冠词（play football）；西洋乐器前必加 the（play the piano）。",
+    "examTip": "江苏中考每年必考第一道单选题！",
+    "quiz": {
+      "question": "It is ___ useful travel guide, and it takes ___ hour to read it.",
+      "options": [
+        "a; an",
+        "an; an",
+        "a; a",
+        "an; a"
+      ],
+      "answer": "a; an",
+      "explanation": "useful 以辅音音素 /j/ 开头用 a；hour 字母 h 不发音、以元音音素 /aʊ/ 开头用 an！"
+    }
+  },
+  {
+    "id": "yl_2024_7b_unit4_word_folk",
+    "pack": "yl_2024_7b",
+    "unit": "Unit 4",
+    "unitTitle": "Chinese folk art",
+    "entryType": "word",
+    "word": "folk",
+    "phonetic": "/fəʊk/",
+    "pos": "adj./n.",
+    "meaning": "adj. 民间的，民俗的 n. 人们",
+    "example": "Paper-cutting is one of the most popular Chinese folk arts.",
+    "translation": "剪纸是最受欢迎的中国民间艺术之一。",
+    "collocations": [
+      "Chinese folk art 中国民间艺术",
+      "folk music 民间音乐"
+    ],
+    "wordForms": [],
+    "confusables": [],
+    "grammarNote": "2024 新版七下 Unit 4 传统文化核心单元词。",
+    "examTip": "常考“one of the + 最高级 + 复数名词”句型搭配。",
+    "cloze": {
+      "sentence": "Zisha teapots from Yixing are a treasure of Chinese ___ art.",
+      "answer": "folk",
+      "distractors": [
+        "local",
+        "daily",
+        "smart"
+      ]
+    }
+  },
+  {
+    "id": "yl_2024_7b_unit4_word_craft",
+    "pack": "yl_2024_7b",
+    "unit": "Unit 4",
+    "unitTitle": "Chinese folk art",
+    "entryType": "word",
+    "word": "craft",
+    "phonetic": "/krɑːft/",
+    "pos": "n.",
+    "meaning": "n. 手艺，工艺",
+    "example": "It takes years of practice to master this traditional craft.",
+    "translation": "掌握这门传统手艺需要多年的练习。",
+    "collocations": [
+      "traditional craft 传统工艺",
+      "craftsperson / craftsman 工匠"
+    ],
+    "wordForms": [
+      "crafts (复数)"
+    ],
+    "confusables": [],
+    "grammarNote": "注意派生词 craftsperson（手艺人/工匠），体现工匠精神。",
+    "examTip": "2024 新版七下 Unit 4 重点非遗主题词。",
+    "cloze": {
+      "sentence": "The old man spent his whole life passing on the traditional ___.",
+      "answer": "craft",
+      "distractors": [
+        "habit",
+        "budget",
+        "skill"
+      ]
+    }
+  },
+  {
+    "id": "yl_2024_7b_unit4_phrase_cut_out",
+    "pack": "yl_2024_7b",
+    "unit": "Unit 4",
+    "unitTitle": "Chinese folk art",
+    "entryType": "phrase",
+    "word": "cut out",
+    "phonetic": "",
+    "pos": "phrase",
+    "meaning": "剪出，裁剪",
+    "example": "With a pair of scissors, she can cut out lovely animals from red paper.",
+    "translation": "用一把剪刀，她能从红纸上剪出可爱的动物。",
+    "collocations": [
+      "cut out 剪出",
+      "paper-cutting 剪纸"
+    ],
+    "wordForms": [
+      "cutting (双写 t)",
+      "cut (过去式不变)"
+    ],
+    "confusables": [],
+    "grammarNote": "介绍剪纸工艺最精准的动词短语。",
+    "examTip": "注意 scissors（剪刀）通常以复数形式出现，配 a pair of。",
+    "cloze": {
+      "sentence": "She uses scissors to cut ___ beautiful flowers on red paper.",
+      "answer": "out",
+      "distractors": [
+        "off",
+        "down",
+        "up"
+      ]
+    }
+  },
+  {
+    "id": "yl_2024_7b_unit4_grammar_名词所有格与物主代词",
+    "pack": "yl_2024_7b",
+    "unit": "Unit 4",
+    "unitTitle": "Chinese folk art",
+    "entryType": "grammar",
+    "word": "名词所有格与物主代词",
+    "phonetic": "",
+    "pos": "grammar",
+    "meaning": "形容词性物主代词+名词 = 名词性物主代词；共有与各有所有格",
+    "example": "This clay figurine is mine, and that one is Lily and Lucy's.",
+    "translation": "这个泥人是我的，那个是莉莉和露西共有的。",
+    "collocations": [
+      "my+n.=mine / your+n.=yours / her+n.=hers / their+n.=theirs"
+    ],
+    "wordForms": [
+      "A and B's（两人共有，后单数）vs A's and B's（两人各自拥有，后复数）"
+    ],
+    "confusables": [
+      "以 s 结尾的复数名词所有格直接加 '，如 Teachers' Day, students' works！"
+    ],
+    "grammarNote": "判断用形物代还是名物代：后面有名词就用形物代（my book），后面没名词就用名物代（mine）。",
+    "examTip": "江苏七下期中期末高频考题！",
+    "quiz": {
+      "question": "— Is this woodcarving ___?\n— No, it isn't ___. Maybe it belongs to the twins. It's ___.",
+      "options": [
+        "yours; mine; theirs",
+        "your; my; their",
+        "yours; my; theirs",
+        "your; mine; their"
+      ],
+      "answer": "yours; mine; theirs",
+      "explanation": "三空后面都没有接名词，全部都需要使用名词性物主代词：yours, mine, theirs。"
+    }
+  },
+  {
+    "id": "yl_2024_7b_unit5_word_gentle",
+    "pack": "yl_2024_7b",
+    "unit": "Unit 5",
+    "unitTitle": "Animal friends",
+    "entryType": "word",
+    "word": "gentle",
+    "phonetic": "/ˈdʒentl/",
+    "pos": "adj.",
+    "meaning": "adj. 温和的，温顺的",
+    "example": "Goldfish are quiet and gentle pets.",
+    "translation": "金鱼是安静又温顺的宠物。",
+    "collocations": [
+      "a gentle animal 温顺的动物",
+      "gentle wind 微风"
+    ],
+    "wordForms": [
+      "gently adv. 温柔地，轻轻地（去 e 加 y）"
+    ],
+    "confusables": [],
+    "grammarNote": "注意副词拼写：gentle -> gently（不是 gentlely）。",
+    "examTip": "七下 Unit 5 动物性格描写核心词。",
+    "cloze": {
+      "sentence": "She touched the little rabbit very ___.",
+      "answer": "gently",
+      "distractors": [
+        "gentle",
+        "gentlely",
+        "quiet"
+      ]
+    }
+  },
+  {
+    "id": "yl_2024_7b_unit5_word_awake",
+    "pack": "yl_2024_7b",
+    "unit": "Unit 5",
+    "unitTitle": "Animal friends",
+    "entryType": "word",
+    "word": "awake",
+    "phonetic": "/əˈweɪk/",
+    "pos": "adj.",
+    "meaning": "adj. 醒着的",
+    "example": "Owls stay awake at night and sleep during the day.",
+    "translation": "猫头鹰晚上保持清醒，白天睡觉。",
+    "collocations": [
+      "stay awake 保持清醒",
+      "wide awake 完全清醒"
+    ],
+    "wordForms": [
+      "wake v. 醒来",
+      "asleep adj. 睡着的（反义词）"
+    ],
+    "confusables": [
+      "awake 是表语形容词，不能说 an awake owl！"
+    ],
+    "grammarNote": "常与系动词 stay/keep/be 连用。",
+    "examTip": "高频搭配：stay awake / fall asleep。",
+    "cloze": {
+      "sentence": "I drank too much tea and stayed ___ all night.",
+      "answer": "awake",
+      "distractors": [
+        "wake",
+        "woke",
+        "asleep"
+      ]
+    }
+  },
+  {
+    "id": "yl_2024_7b_unit5_phrase_take_care_of",
+    "pack": "yl_2024_7b",
+    "unit": "Unit 5",
+    "unitTitle": "Animal friends",
+    "entryType": "phrase",
+    "word": "take care of",
+    "phonetic": "",
+    "pos": "phrase",
+    "meaning": "照顾，照料",
+    "example": "We should learn how to take good care of our pets.",
+    "translation": "我们应该学会如何好好照顾宠物。",
+    "collocations": [
+      "take (good) care of = look after (... well)"
+    ],
+    "wordForms": [],
+    "confusables": [],
+    "grammarNote": "同义替换：take good care of = look after ... well（注意 good 变副词 well！）。",
+    "examTip": "江苏初一必考同义句转换。",
+    "cloze": {
+      "sentence": "My sister helps take good ___ of our pet dog.",
+      "answer": "care",
+      "distractors": [
+        "look",
+        "mind",
+        "time"
+      ]
+    }
+  },
+  {
+    "id": "yl_2024_7b_unit5_phrase_in_danger",
+    "pack": "yl_2024_7b",
+    "unit": "Unit 5",
+    "unitTitle": "Animal friends",
+    "entryType": "phrase",
+    "word": "in danger",
+    "phonetic": "",
+    "pos": "phrase",
+    "meaning": "处于危险之中",
+    "example": "Many wild animals are in danger because of pollution.",
+    "translation": "由于污染，许多野生动物处于危险之中。",
+    "collocations": [
+      "in danger 处于危险中",
+      "out of danger 脱离危险"
+    ],
+    "wordForms": [
+      "dangerous adj. 危险的"
+    ],
+    "confusables": [],
+    "grammarNote": "be in danger 表示“处于险境”，be dangerous 表示“（自身）很危险的”。",
+    "examTip": "动物保护主题阅读与写作核心词组。",
+    "cloze": {
+      "sentence": "Giant pandas were once ___ great danger in the wild.",
+      "answer": "in",
+      "distractors": [
+        "on",
+        "at",
+        "of"
+      ]
+    }
+  },
+  {
+    "id": "yl_2024_7b_unit5_grammar_情态动词_can___could___may_的用法",
+    "pack": "yl_2024_7b",
+    "unit": "Unit 5",
+    "unitTitle": "Animal friends",
+    "entryType": "grammar",
+    "word": "情态动词 can / could / may 的用法",
+    "phonetic": "",
+    "pos": "grammar",
+    "meaning": "表示能力（can/could）与委婉请求许可（can/could/may）",
+    "example": "Could I feed the goldfish? — Yes, you can.",
+    "translation": "我可以喂金鱼吗？—— 可以。",
+    "collocations": [
+      "情态动词 + 动词原形（无人称和数的变化）"
+    ],
+    "wordForms": [
+      "could 表过去能力，也表现在委婉请求（回答用 can，不用 could！）"
+    ],
+    "confusables": [
+      "超级易错：Could I...? 表委婉请求时，肯定回答用 Yes, you can.（不是 Yes, you could!）"
+    ],
+    "grammarNote": "can 表现在能力，could 表过去能力；表请求许可时 could 比 can 更委婉，may 最正式。",
+    "examTip": "江苏七下高频拉分单选题！",
+    "quiz": {
+      "question": "— Could I keep a parrot as a pet at home, Mum?\n— Yes, you ___, if you promise to look after it.",
+      "options": [
+        "can",
+        "could",
+        "must",
+        "should"
+      ],
+      "answer": "can",
+      "explanation": "Could I...? 此处表示礼貌委婉的请求，而非过去时，因此肯定回答必须用 can（不用 could）！"
+    }
+  },
+  {
+    "id": "yl_2024_7b_unit6_word_landscape",
+    "pack": "yl_2024_7b",
+    "unit": "Unit 6",
+    "unitTitle": "Beautiful landscapes",
+    "entryType": "word",
+    "word": "landscape",
+    "phonetic": "/ˈlændskeɪp/",
+    "pos": "n.",
+    "meaning": "n. 风景，地貌，景观",
+    "example": "China is famous for its amazing natural landscapes.",
+    "translation": "中国以其令人惊叹的自然景观而闻名。",
+    "collocations": [
+      "natural landscape 自然景观",
+      "beautiful landscapes 壮丽风景"
+    ],
+    "wordForms": [
+      "landscapes (复数)"
+    ],
+    "confusables": [],
+    "grammarNote": "2024 译林七下 Unit 6 单元标题核心词。",
+    "examTip": "地理与自然主题阅读高频词。",
+    "cloze": {
+      "sentence": "Guilin is well-known for its wonderful mountain ___.",
+      "answer": "landscape",
+      "distractors": [
+        "culture",
+        "weather",
+        "history"
+      ]
+    }
+  },
+  {
+    "id": "yl_2024_7b_unit6_word_cover",
+    "pack": "yl_2024_7b",
+    "unit": "Unit 6",
+    "unitTitle": "Beautiful landscapes",
+    "entryType": "word",
+    "word": "cover",
+    "phonetic": "/ˈkʌvə(r)/",
+    "pos": "v./n.",
+    "meaning": "vt. 覆盖，占（面积） n. 封面",
+    "example": "Oceans cover about 71 per cent of the Earth's surface.",
+    "translation": "海洋覆盖了地球表面约 71% 的面积。",
+    "collocations": [
+      "be covered with 被……覆盖",
+      "cover an area of 占地面积为……"
+    ],
+    "wordForms": [
+      "covered (过去式/过去分词)"
+    ],
+    "confusables": [],
+    "grammarNote": "描述地理数据必用动词：cover an area of ... square kilometres。",
+    "examTip": "江苏中考地理说明文高频搭配：be covered with / cover an area of。",
+    "cloze": {
+      "sentence": "In winter, the high mountains are ___ with thick white snow.",
+      "answer": "covered",
+      "distractors": [
+        "cover",
+        "covering",
+        "covers"
+      ]
+    }
+  },
+  {
+    "id": "yl_2024_7b_unit6_phrase_run_through",
+    "pack": "yl_2024_7b",
+    "unit": "Unit 6",
+    "unitTitle": "Beautiful landscapes",
+    "entryType": "phrase",
+    "word": "run through",
+    "phonetic": "",
+    "pos": "phrase",
+    "meaning": "穿流而过，贯穿",
+    "example": "The Yangtze River runs through Jiangsu Province into the sea.",
+    "translation": "长江穿流江苏省汇入大海。",
+    "collocations": [
+      "run through 贯穿，流经"
+    ],
+    "wordForms": [
+      "ran through (过去式)"
+    ],
+    "confusables": [],
+    "grammarNote": "描述河流穿城而过或铁路贯穿地区最地道的表达。",
+    "examTip": "江苏地理题材完形填空高频短语。",
+    "cloze": {
+      "sentence": "A clear river runs ___ the small village.",
+      "answer": "through",
+      "distractors": [
+        "across",
+        "over",
+        "into"
+      ]
+    }
+  },
+  {
+    "id": "yl_2024_7b_unit6_grammar_不定代词与感叹句__what___how",
+    "pack": "yl_2024_7b",
+    "unit": "Unit 6",
+    "unitTitle": "Beautiful landscapes",
+    "entryType": "grammar",
+    "word": "不定代词与感叹句 (What / How)",
+    "phonetic": "",
+    "pos": "grammar",
+    "meaning": "What + (a/an) + adj. + n. (+ 主谓)! vs How + adj./adv. (+ 主谓)!",
+    "example": "What amazing landscapes they are! = How amazing the landscapes are!",
+    "translation": "多么令人惊叹的风景啊！",
+    "collocations": [
+      "What + a/an + adj. + 可数单数!",
+      "What + adj. + 复数/不可数!",
+      "How + adj./adv. + 主语 + 谓语!"
+    ],
+    "wordForms": [],
+    "confusables": [
+      "去主谓秒杀法：划掉末尾主谓，剩名词短语用 What，只剩形容词/副词用 How！"
+    ],
+    "grammarNote": "注意不可数名词（weather, news, music, information, fun）前绝不能加 a/an！",
+    "examTip": "江苏初一到中考每年必考的送分/拉分题！",
+    "quiz": {
+      "question": "___ wonderful weather it is! Let's go hiking in Purple Mountain.",
+      "options": [
+        "What",
+        "What a",
+        "How",
+        "How a"
+      ],
+      "answer": "What",
+      "explanation": "划掉主谓 it is 后剩 wonderful weather，中心词 weather 是不可数名词，不能加 a，故直接用 What！"
+    }
+  },
+  {
+    "id": "yl_2024_7b_unit7_word_experience",
+    "pack": "yl_2024_7b",
+    "unit": "Unit 7",
+    "unitTitle": "Outdoor fun",
+    "entryType": "word",
+    "word": "experience",
+    "phonetic": "/ɪkˈspɪəriəns/",
+    "pos": "n./v.",
+    "meaning": "n. 经历（可数）；经验（不可数） v. 体验",
+    "example": "Going camping by the lake was an unforgettable experience.",
+    "translation": "在湖边露营是一次难忘的经历。",
+    "collocations": [
+      "an unforgettable experience 一次难忘的经历",
+      "rich experience 丰富经验"
+    ],
+    "wordForms": [
+      "experienced adj. 有经验的"
+    ],
+    "confusables": [
+      "作“经历”可数（an experience）；作“经验”不可数（much experience）！"
+    ],
+    "grammarNote": "2024 七下 Unit 7 户外经历叙事核心高分词。",
+    "examTip": "中高考高频熟词辨析：可数“经历”vs 不可数“经验”。",
+    "cloze": {
+      "sentence": "Our cycling trip in the countryside was a wonderful ___.",
+      "answer": "experience",
+      "distractors": [
+        "exercise",
+        "energy",
+        "example"
+      ]
+    }
+  },
+  {
+    "id": "yl_2024_7b_unit7_word_follow",
+    "pack": "yl_2024_7b",
+    "unit": "Unit 7",
+    "unitTitle": "Outdoor fun",
+    "entryType": "word",
+    "word": "follow",
+    "phonetic": "/ˈfɒləʊ/",
+    "pos": "v.",
+    "meaning": "vt. 跟随；听懂；遵守",
+    "example": "We followed the map and found the campsite easily.",
+    "translation": "我们跟着地图轻松找到了露营地。",
+    "collocations": [
+      "follow the rules 遵守规则",
+      "follow sb. 跟随某人"
+    ],
+    "wordForms": [
+      "following adj. 接下来的",
+      "followed (过去式)"
+    ],
+    "confusables": [],
+    "grammarNote": "一词多义：跟随 / 遵守 / 听明白（Sorry, I can't follow you.）。",
+    "examTip": "常考短语：follow the safety rules。",
+    "cloze": {
+      "sentence": "Always ___ the guide closely when you hike in the forest.",
+      "answer": "follow",
+      "distractors": [
+        "forget",
+        "fall",
+        "finish"
+      ]
+    }
+  },
+  {
+    "id": "yl_2024_7b_unit7_phrase_fall_off",
+    "pack": "yl_2024_7b",
+    "unit": "Unit 7",
+    "unitTitle": "Outdoor fun",
+    "entryType": "phrase",
+    "word": "fall off",
+    "phonetic": "",
+    "pos": "phrase",
+    "meaning": "从……跌落，掉下来",
+    "example": "Be careful not to fall off your bike on the wet road.",
+    "translation": "小心别在湿滑的路上从自行车上摔下来。",
+    "collocations": [
+      "fall off sth. = fall down from sth."
+    ],
+    "wordForms": [
+      "fell off (过去式！注意不是 falled)",
+      "fallen (过去分词)"
+    ],
+    "confusables": [
+      "fall 的过去式是 fell（区别于 feel -> felt！）"
+    ],
+    "grammarNote": "fall off 直接接掉落的物体，不用再加 from。",
+    "examTip": "不规则动词过去式超级易混对：fall-fell vs feel-felt！",
+    "cloze": {
+      "sentence": "Yesterday he ___ off his bike, but luckily he didn't hurt himself.",
+      "answer": "fell",
+      "distractors": [
+        "felt",
+        "fall",
+        "falled"
+      ]
+    }
+  },
+  {
+    "id": "yl_2024_7b_unit7_grammar_一般过去时_一__动词过去式变化与肯定_否定句",
+    "pack": "yl_2024_7b",
+    "unit": "Unit 7",
+    "unitTitle": "Outdoor fun",
+    "entryType": "grammar",
+    "word": "一般过去时（一）：动词过去式变化与肯定/否定句",
+    "phonetic": "",
+    "pos": "grammar",
+    "meaning": "规则变化与不规则过去式；didn't + 动词原形",
+    "example": "We set up the tent, cooked noodles, and didn't go to bed until 10 p.m.",
+    "translation": "我们搭好帐篷、煮了面条，直到晚上十点才睡觉。",
+    "collocations": [
+      "过去时间标志：yesterday, last week, two days ago, in 2024"
+    ],
+    "wordForms": [
+      "否定用 didn't + 动词原形（不是 didn't went!）"
+    ],
+    "confusables": [
+      "不规则高频雷区：put->put, read->read, cost->cost, buy->bought, bring->brought, teach->taught"
+    ],
+    "grammarNote": "看到 didn't，后面的实义动词立刻打回原形！",
+    "examTip": "江苏七下期末绝对核心时态！",
+    "quiz": {
+      "question": "— What did you do last Saturday?\n— I ___ cycling with my friends, but I ___ take any photos.",
+      "options": [
+        "went; didn't",
+        "go; didn't",
+        "went; wasn't",
+        "goes; don't"
+      ],
+      "answer": "went; didn't",
+      "explanation": "last Saturday 提示一般过去时，go 的过去式是 went；实义动词 take 的过去否定用助动词 didn't。"
+    }
+  },
+  {
+    "id": "yl_2024_7b_unit8_word_magical",
+    "pack": "yl_2024_7b",
+    "unit": "Unit 8",
+    "unitTitle": "Wonderland",
+    "entryType": "word",
+    "word": "magical",
+    "phonetic": "/ˈmædʒɪkl/",
+    "pos": "adj.",
+    "meaning": "adj. 神奇的，魔幻的",
+    "example": "Alice stepped into a magical world full of surprises.",
+    "translation": "爱丽丝踏进了一个充满惊喜的魔幻世界。",
+    "collocations": [
+      "a magical world 魔幻世界",
+      "magic trick 魔术"
+    ],
+    "wordForms": [
+      "magic n. 魔法",
+      "magician n. 魔术师"
+    ],
+    "confusables": [],
+    "grammarNote": "由名词 magic 加 -al 构成形容词。",
+    "examTip": "2024 七下 Unit 8 奇幻故事阅读核心词。",
+    "cloze": {
+      "sentence": "The storybook takes young readers on a ___ journey.",
+      "answer": "magical",
+      "distractors": [
+        "magic",
+        "magician",
+        "local"
+      ]
+    }
+  },
+  {
+    "id": "yl_2024_7b_unit8_word_notice",
+    "pack": "yl_2024_7b",
+    "unit": "Unit 8",
+    "unitTitle": "Wonderland",
+    "entryType": "word",
+    "word": "notice",
+    "phonetic": "/ˈnəʊtɪs/",
+    "pos": "v./n.",
+    "meaning": "vt. 注意到 n. 通知",
+    "example": "Alice noticed a white rabbit passing by in a coat.",
+    "translation": "爱丽丝注意到一只穿着外套的白兔经过。",
+    "collocations": [
+      "notice sb. doing sth. 注意到某人正在做某事",
+      "notice sb. do sth. 注意到全过程"
+    ],
+    "wordForms": [
+      "noticed (过去式)"
+    ],
+    "confusables": [],
+    "grammarNote": "感官动词（see/hear/watch/notice）+ sb. + doing（正在做）/ do（全过程）。",
+    "examTip": "七下 Unit 8 爱丽丝梦游仙境经典考点！",
+    "cloze": {
+      "sentence": "She suddenly ___ a small key lying on the glass table.",
+      "answer": "noticed",
+      "distractors": [
+        "looked",
+        "listened",
+        "decided"
+      ]
+    }
+  },
+  {
+    "id": "yl_2024_7b_unit8_phrase_once_upon_a_time",
+    "pack": "yl_2024_7b",
+    "unit": "Unit 8",
+    "unitTitle": "Wonderland",
+    "entryType": "phrase",
+    "word": "once upon a time",
+    "phonetic": "",
+    "pos": "phrase",
+    "meaning": "从前，很久以前",
+    "example": "Once upon a time, there lived a kind girl in a small village.",
+    "translation": "从前，一个小村庄里住着一位善良的女孩。",
+    "collocations": [
+      "once upon a time 从前（童话标准开头）"
+    ],
+    "wordForms": [],
+    "confusables": [],
+    "grammarNote": "后面主句通常使用一般过去时。",
+    "examTip": "写英语故事/童话续写必备黄金开头。",
+    "cloze": {
+      "sentence": "___ upon a time, a clever rabbit lived in the forest.",
+      "answer": "Once",
+      "distractors": [
+        "One",
+        "First",
+        "Long"
+      ]
+    }
+  },
+  {
+    "id": "yl_2024_7b_unit8_phrase_find_out",
+    "pack": "yl_2024_7b",
+    "unit": "Unit 8",
+    "unitTitle": "Wonderland",
+    "entryType": "phrase",
+    "word": "find out",
+    "phonetic": "",
+    "pos": "phrase",
+    "meaning": "查明，弄清楚，发现（真相）",
+    "example": "Alice wanted to find out where the rabbit was going.",
+    "translation": "爱丽丝想弄清楚那只兔子要去哪里。",
+    "collocations": [
+      "find out the truth 查明真相"
+    ],
+    "wordForms": [
+      "found out (过去式)"
+    ],
+    "confusables": [
+      "find（偶然找到具体物品）vs find out（经过调查/思考查明真相信息）vs look for（强调寻找过程）"
+    ],
+    "grammarNote": "江苏初中高频三兄弟：look for / find / find out！",
+    "examTip": "完形填空与单选常考辨析。",
+    "cloze": {
+      "sentence": "Let's read the map carefully to ___ out the way to the castle.",
+      "answer": "find",
+      "distractors": [
+        "look",
+        "pick",
+        "run"
+      ]
+    }
+  },
+  {
+    "id": "yl_2024_7b_unit8_grammar_一般过去时_二__疑问句与_be_do_区分",
+    "pack": "yl_2024_7b",
+    "unit": "Unit 8",
+    "unitTitle": "Wonderland",
+    "entryType": "grammar",
+    "word": "一般过去时（二）：疑问句与 be/do 区分",
+    "phonetic": "",
+    "pos": "grammar",
+    "meaning": "Did + 主语 + 动词原形...? vs Was/Were + 主语 + 表语...?",
+    "example": "Did Alice go through the small door? — No, she was too big.",
+    "translation": "爱丽丝穿过那扇小门了吗？—— 没有，她太大了。",
+    "collocations": [
+      "有实义动词用 Did... + 动词原形",
+      "无实义动词（形容词/名词/介词短语）用 Was/Were"
+    ],
+    "wordForms": [],
+    "confusables": [
+      "高频错误：Did you tired yesterday?（tired 是形容词，必须用 Were you tired?）"
+    ],
+    "grammarNote": "判断用 Did 还是 Was/Were：看句中有没有“实义动作动词”！",
+    "examTip": "江苏七下期末必考对话题！",
+    "quiz": {
+      "question": "— ___ you excited when you read the story?\n— Yes, I ___ it twice last night.",
+      "options": [
+        "Were; read",
+        "Did; read",
+        "Were; readed",
+        "Did; reads"
+      ],
+      "answer": "Were; read",
+      "explanation": "excited 是形容词，一般过去时疑问句用 Were；read 的过去式拼写不变仍为 read（读作 /red/）！"
+    }
+  }
+]

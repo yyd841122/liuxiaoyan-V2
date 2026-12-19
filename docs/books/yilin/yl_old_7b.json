@@ -1,0 +1,60 @@
+[
+  {
+    "id": "yl_old_7b_unit1_word_palace",
+    "pack": "yl_old_7b",
+    "unit": "Unit 1",
+    "unitTitle": "Dream homes",
+    "entryType": "word",
+    "word": "palace",
+    "phonetic": "/ˈpæləs/",
+    "pos": "n./adj.",
+    "meaning": "n. 宫殿，皇宫",
+    "example": "Yilin Oxford Old Edition Unit 1 key word.",
+    "translation": "译林牛津旧版 Unit 1（Dream homes）核心词条。",
+    "collocations": [
+      "next to a restaurant"
+    ],
+    "wordForms": [],
+    "confusables": [],
+    "grammarNote": "译林旧版 Unit 1 重点词条与搭配。",
+    "examTip": "可按数据管线继续扩充旧版完整词表。",
+    "cloze": {
+      "sentence": "Would you like to live in a ___?",
+      "answer": "palace",
+      "distractors": [
+        "flat",
+        "town",
+        "country"
+      ]
+    }
+  },
+  {
+    "id": "yl_old_7b_unit2_word_helpful",
+    "pack": "yl_old_7b",
+    "unit": "Unit 2",
+    "unitTitle": "Neighbours",
+    "entryType": "word",
+    "word": "helpful",
+    "phonetic": "/ˈhelpfl/",
+    "pos": "n./adj.",
+    "meaning": "adj. 乐于助人的",
+    "example": "Yilin Oxford Old Edition Unit 2 key word.",
+    "translation": "译林牛津旧版 Unit 2（Neighbours）核心词条。",
+    "collocations": [
+      "be helpful to sb."
+    ],
+    "wordForms": [],
+    "confusables": [],
+    "grammarNote": "译林旧版 Unit 2 重点词条与搭配。",
+    "examTip": "可按数据管线继续扩充旧版完整词表。",
+    "cloze": {
+      "sentence": "Volunteers in our neighbourhood are always kind and ___.",
+      "answer": "helpful",
+      "distractors": [
+        "careful",
+        "wonderful",
+        "useful"
+      ]
+    }
+  }
+]

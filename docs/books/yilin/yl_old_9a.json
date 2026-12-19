@@ -1,0 +1,31 @@
+[
+  {
+    "id": "yl_old_9a_unit1_word_curious",
+    "pack": "yl_old_9a",
+    "unit": "Unit 1",
+    "unitTitle": "Know yourself",
+    "entryType": "word",
+    "word": "curious",
+    "phonetic": "/ˈkjʊəriəs/",
+    "pos": "n./adj.",
+    "meaning": "adj. 好奇的",
+    "example": "Yilin Oxford Old Edition Unit 1 key word.",
+    "translation": "译林牛津旧版 Unit 1（Know yourself）核心词条。",
+    "collocations": [
+      "be curious about 对……好奇"
+    ],
+    "wordForms": [],
+    "confusables": [],
+    "grammarNote": "译林旧版 Unit 1 重点词条与搭配。",
+    "examTip": "可按数据管线继续扩充旧版完整词表。",
+    "cloze": {
+      "sentence": "Billy is ___ about everything and likes asking questions.",
+      "answer": "curious",
+      "distractors": [
+        "modest",
+        "careless",
+        "creative"
+      ]
+    }
+  }
+]

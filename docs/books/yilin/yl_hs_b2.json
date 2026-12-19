@@ -1,0 +1,816 @@
+[
+  {
+    "id": "yl_hs_b2_unit1_word_approach",
+    "pack": "yl_hs_b2",
+    "unit": "Unit 1",
+    "unitTitle": "Lights, camera, action!",
+    "entryType": "word",
+    "word": "approach",
+    "phonetic": "/əˈprəʊtʃ/",
+    "pos": "n./v.",
+    "meaning": "n. 方法，接近 vt. 接近，处理",
+    "example": "A good film director takes a creative approach to storytelling.",
+    "translation": "一位优秀的电影导演会采用富有创意的叙事方法。",
+    "collocations": [
+      "an approach to (doing) sth. 做某事的方法（to 是介词！）",
+      "with the approach of 随着……临近"
+    ],
+    "wordForms": [
+      "approaching (现在分词)"
+    ],
+    "confusables": [
+      "approach to doing（配介词 to！）vs way to do / of doing vs method of doing"
+    ],
+    "grammarNote": "超级高频考点：approach 作“方法”讲时，后面搭配介词 to，接动词必须用 doing！",
+    "examTip": "江苏新高考语法填空与完形高频词。",
+    "cloze": {
+      "sentence": "The film offers a fresh approach ___ telling traditional Chinese stories.",
+      "answer": "to",
+      "distractors": [
+        "of",
+        "for",
+        "with"
+      ]
+    }
+  },
+  {
+    "id": "yl_hs_b2_unit1_word_attach",
+    "pack": "yl_hs_b2",
+    "unit": "Unit 1",
+    "unitTitle": "Lights, camera, action!",
+    "entryType": "word",
+    "word": "attach",
+    "phonetic": "/əˈtætʃ/",
+    "pos": "v.",
+    "meaning": "vt. 认为有重要性，重视；把……固定，附上",
+    "example": "Great directors attach great importance to every visual detail.",
+    "translation": "伟大的导演非常重视每一个视觉细节。",
+    "collocations": [
+      "attach great importance/significance to (doing) sth. 高度重视……",
+      "be attached to 附属于；依恋于"
+    ],
+    "wordForms": [
+      "attachment n. 附件，依恋"
+    ],
+    "confusables": [],
+    "grammarNote": "写作核武器级短语：attach great importance to（替代简单的 think ... is very important）！",
+    "examTip": "必修二 Unit 1 必背高频词，注意 to 是介词！",
+    "cloze": {
+      "sentence": "Our school attaches great importance ___ developing students' creativity.",
+      "answer": "to",
+      "distractors": [
+        "on",
+        "for",
+        "with"
+      ]
+    }
+  },
+  {
+    "id": "yl_hs_b2_unit1_word_prefer",
+    "pack": "yl_hs_b2",
+    "unit": "Unit 1",
+    "unitTitle": "Lights, camera, action!",
+    "entryType": "word",
+    "word": "prefer",
+    "phonetic": "/prɪˈfɜː(r)/",
+    "pos": "v.",
+    "meaning": "vt. 更喜欢，宁愿",
+    "example": "Many viewers prefer watching films in the cinema to streaming them at home.",
+    "translation": "许多观众比起在家看流媒体，更喜欢在电影院看电影。",
+    "collocations": [
+      "prefer A to B",
+      "prefer doing A to doing B",
+      "prefer to do A rather than do B"
+    ],
+    "wordForms": [
+      "preferred (双写 r！)",
+      "preference n. 偏爱"
+    ],
+    "confusables": [
+      "双写陷阱：preferred / preferring 必须双写 r！"
+    ],
+    "grammarNote": "记住两个平行结构：prefer doing A to doing B（to 是介词），prefer to do A rather than do B（rather than 后省略 to）。",
+    "examTip": "江苏高一语法填空高频动词变化与搭配。",
+    "cloze": {
+      "sentence": "She prefers reading original novels ___ watching adapted movies.",
+      "answer": "to",
+      "distractors": [
+        "than",
+        "over",
+        "for"
+      ]
+    }
+  },
+  {
+    "id": "yl_hs_b2_unit1_phrase_behind_the_scenes",
+    "pack": "yl_hs_b2",
+    "unit": "Unit 1",
+    "unitTitle": "Lights, camera, action!",
+    "entryType": "phrase",
+    "word": "behind the scenes",
+    "phonetic": "",
+    "pos": "phrase",
+    "meaning": "在后台，在幕后",
+    "example": "Huge amounts of hard work happen behind the scenes to create a two-hour film.",
+    "translation": "为了打造一部两小时的电影，幕后倾注了大量艰苦的努力。",
+    "collocations": [
+      "behind the scenes 在幕后",
+      "on the scene 在现场"
+    ],
+    "wordForms": [],
+    "confusables": [],
+    "grammarNote": "译林必修二 Unit 1 Reading 标题核心短语《Behind the scenes》！",
+    "examTip": "常考复数 scenes，不能漏掉 s。",
+    "cloze": {
+      "sentence": "Hundreds of artists work quietly behind the ___ to make special effects.",
+      "answer": "scenes",
+      "distractors": [
+        "scene",
+        "screens",
+        "stages"
+      ]
+    }
+  },
+  {
+    "id": "yl_hs_b2_unit1_phrase_do_justice_to",
+    "pack": "yl_hs_b2",
+    "unit": "Unit 1",
+    "unitTitle": "Lights, camera, action!",
+    "entryType": "phrase",
+    "word": "do justice to",
+    "phonetic": "",
+    "pos": "phrase",
+    "meaning": "恰当处理，公平对待，充分展现",
+    "example": "A short review can hardly do justice to such a masterpiece.",
+    "translation": "一篇简短的影评很难充分展现这样一部杰作的魅力。",
+    "collocations": [
+      "do justice to 充分展现，公正对待"
+    ],
+    "wordForms": [],
+    "confusables": [],
+    "grammarNote": "必修二 Unit 1 课文亮点高阶短语。",
+    "examTip": "高分影评/书评写作绝佳地道表达。",
+    "cloze": {
+      "sentence": "Words can hardly do ___ to the breathtaking beauty of the film.",
+      "answer": "justice",
+      "distractors": [
+        "favour",
+        "honour",
+        "effort"
+      ]
+    }
+  },
+  {
+    "id": "yl_hs_b2_unit1_grammar_主谓一致__subject_verb_agreement",
+    "pack": "yl_hs_b2",
+    "unit": "Unit 1",
+    "unitTitle": "Lights, camera, action!",
+    "entryType": "grammar",
+    "word": "主谓一致 (Subject-Verb Agreement)",
+    "phonetic": "",
+    "pos": "grammar",
+    "meaning": "语法一致、意义一致与就近一致三大原则",
+    "example": "Not only the director but also the actors are proud of the film.",
+    "translation": "不仅导演，演员们也为这部电影感到自豪。",
+    "collocations": [
+      "A as well as / with / together with B -> 看 A（就远原则！）",
+      "not only A but also B / either A or B / neither A nor B -> 看 B（就近原则！）"
+    ],
+    "wordForms": [
+      "a large number of + 复数 -> 复数谓语",
+      "the number of + 复数 -> 单数谓语"
+    ],
+    "confusables": [
+      "高一必考双坑：with/as well as 随前（就远），not only...but also 随后（就近）！"
+    ],
+    "grammarNote": "主语是动名词/不定式短语或 the number of 时，谓语一律用单数。",
+    "examTip": "译林必修二 Unit 1 Grammar 核心必考语法！",
+    "quiz": {
+      "question": "The film director, together with two famous actors, ___ going to attend the premiere tonight.",
+      "options": [
+        "is",
+        "are",
+        "were",
+        "have"
+      ],
+      "answer": "is",
+      "explanation": "together with 连接两个成分时遵循“就远原则”，谓语单复数由真正主语 The film director（单数）决定，故用 is！"
+    }
+  },
+  {
+    "id": "yl_hs_b2_unit2_word_congratulation",
+    "pack": "yl_hs_b2",
+    "unit": "Unit 2",
+    "unitTitle": "Be sporty, be healthy",
+    "entryType": "word",
+    "word": "congratulation",
+    "phonetic": "/kənˌɡrætʃuˈleɪʃn/",
+    "pos": "n.",
+    "meaning": "n. 祝贺，恭喜（常用复数）",
+    "example": "Congratulations on taking your first step toward a healthier life!",
+    "translation": "祝贺你迈出了走向更健康生活的第一步！",
+    "collocations": [
+      "congratulations on (doing) sth.",
+      "congratulate sb. on (doing) sth."
+    ],
+    "wordForms": [
+      "congratulate v. 祝贺"
+    ],
+    "confusables": [
+      "celebrate（庆祝节日/事件，不接人）vs congratulate（祝贺某人，接 sb. on sth.）！"
+    ],
+    "grammarNote": "名词表示“祝贺”时通常用复数 congratulations，搭配介词 on。",
+    "examTip": "江苏高一应用文（祝贺信）必考核心词！",
+    "cloze": {
+      "sentence": "We all congratulated him ___ winning first place in the marathon.",
+      "answer": "on",
+      "distractors": [
+        "for",
+        "to",
+        "with"
+      ]
+    }
+  },
+  {
+    "id": "yl_hs_b2_unit2_word_tend",
+    "pack": "yl_hs_b2",
+    "unit": "Unit 2",
+    "unitTitle": "Be sporty, be healthy",
+    "entryType": "word",
+    "word": "tend",
+    "phonetic": "/tend/",
+    "pos": "v.",
+    "meaning": "vi. 往往会，趋向 vt. 照看，护理",
+    "example": "People who exercise regularly tend to have better sleep and lower stress.",
+    "translation": "规律运动的人往往睡眠更好、压力更小。",
+    "collocations": [
+      "tend to do sth. 往往会做某事，倾向于",
+      "have a tendency to do sth."
+    ],
+    "wordForms": [
+      "tendency n. 趋势，倾向"
+    ],
+    "confusables": [],
+    "grammarNote": "写作高频替换词：用 tend to 替代生硬的 often/always，语言立刻变地道！",
+    "examTip": "必修二 Unit 2 Reading 核心动词。",
+    "cloze": {
+      "sentence": "Without proper warm-up, beginners ___ to get injured easily.",
+      "answer": "tend",
+      "distractors": [
+        "intend",
+        "pretend",
+        "attend"
+      ]
+    }
+  },
+  {
+    "id": "yl_hs_b2_unit2_word_prevent",
+    "pack": "yl_hs_b2",
+    "unit": "Unit 2",
+    "unitTitle": "Be sporty, be healthy",
+    "entryType": "word",
+    "word": "prevent",
+    "phonetic": "/prɪˈvent/",
+    "pos": "v.",
+    "meaning": "vt. 阻止，阻碍",
+    "example": "Stretching after exercise helps prevent muscle pain and injury.",
+    "translation": "运动后拉伸有助于防止肌肉酸痛和受伤。",
+    "collocations": [
+      "prevent/stop sb. (from) doing sth.",
+      "keep sb. from doing sth.（keep 中的 from 不可省略！）"
+    ],
+    "wordForms": [
+      "prevention n. 预防"
+    ],
+    "confusables": [
+      "prevent/stop 的 from 主动语态可省，但被动语态与 keep...from 中的 from 绝不能省！"
+    ],
+    "grammarNote": "高频固定搭配，表达“阻止某人做某事”。",
+    "examTip": "江苏新高考语法填空高频搭配。",
+    "cloze": {
+      "sentence": "Proper warm-up exercises can prevent athletes ___ getting hurt.",
+      "answer": "from",
+      "distractors": [
+        "to",
+        "of",
+        "off"
+      ]
+    }
+  },
+  {
+    "id": "yl_hs_b2_unit2_phrase_work_out",
+    "pack": "yl_hs_b2",
+    "unit": "Unit 2",
+    "unitTitle": "Be sporty, be healthy",
+    "entryType": "phrase",
+    "word": "work out",
+    "phonetic": "",
+    "pos": "phrase",
+    "meaning": "锻炼；计算出；解决；结果良好",
+    "example": "Working out for 30 minutes a day keeps both your body and mind energetic.",
+    "translation": "每天锻炼 30 分钟能让你的身心保持充沛活力。",
+    "collocations": [
+      "work out 锻炼/算出/想出办法/奏效"
+    ],
+    "wordForms": [],
+    "confusables": [],
+    "grammarNote": "高考最高频一词多义动词短语之一，四个义项在阅读中轮流考！",
+    "examTip": "必修二 Unit 2 核心高频短语。",
+    "cloze": {
+      "sentence": "She goes to the gym three times a week to work ___.",
+      "answer": "out",
+      "distractors": [
+        "up",
+        "on",
+        "in"
+      ]
+    }
+  },
+  {
+    "id": "yl_hs_b2_unit2_phrase_do_wonders",
+    "pack": "yl_hs_b2",
+    "unit": "Unit 2",
+    "unitTitle": "Be sporty, be healthy",
+    "entryType": "phrase",
+    "word": "do wonders",
+    "phonetic": "",
+    "pos": "phrase",
+    "meaning": "创造奇迹，产生神奇作用",
+    "example": "Regular physical activity can do wonders for your mental health.",
+    "translation": "规律的体育活动能对你的心理健康产生神奇的作用。",
+    "collocations": [
+      "do wonders (for sb./sth.) 对……产生神奇效果"
+    ],
+    "wordForms": [],
+    "confusables": [],
+    "grammarNote": "译林必修二 Unit 2 Reading 原文金句短语！",
+    "examTip": "高分作文亮眼表达，直接替换 help a lot。",
+    "cloze": {
+      "sentence": "A short walk in nature can do ___ for your tired mind.",
+      "answer": "wonders",
+      "distractors": [
+        "efforts",
+        "effects",
+        "habits"
+      ]
+    }
+  },
+  {
+    "id": "yl_hs_b2_unit2_grammar_现在进行时和现在完成时的被动语态",
+    "pack": "yl_hs_b2",
+    "unit": "Unit 2",
+    "unitTitle": "Be sporty, be healthy",
+    "entryType": "grammar",
+    "word": "现在进行时和现在完成时的被动语态",
+    "phonetic": "",
+    "pos": "grammar",
+    "meaning": "is/are being done（正在被做）& has/have been done（已经被做）",
+    "example": "A new sports centre is being built in our school, and two gyms have already been opened.",
+    "translation": "我们学校正在建一座新体育中心，已有两座体育馆投入使用。",
+    "collocations": [
+      "现在进行被动：am/is/are + being + done",
+      "现在完成被动：has/have + been + done"
+    ],
+    "wordForms": [],
+    "confusables": [
+      "易漏词陷阱：现在进行被动千万别漏掉 being！现在完成被动别漏掉 been！"
+    ],
+    "grammarNote": "先判断主语与动词是主动还是被动，再结合时间状语（at present / so far / already）确定时态。",
+    "examTip": "译林必修二 Unit 2 Grammar 必考语态题！",
+    "quiz": {
+      "question": "Look! The playground ___ right now for next week's school sports meeting.",
+      "options": [
+        "is being repaired",
+        "is repairing",
+        "has repaired",
+        "repairs"
+      ],
+      "answer": "is being repaired",
+      "explanation": "playground 与 repair 是被动关系，且 Look! 和 right now 提示正在进行，故用现在进行时的被动语态 is being repaired！"
+    }
+  },
+  {
+    "id": "yl_hs_b2_unit3_word_occasion",
+    "pack": "yl_hs_b2",
+    "unit": "Unit 3",
+    "unitTitle": "Festivals and customs",
+    "entryType": "word",
+    "word": "occasion",
+    "phonetic": "/əˈkeɪʒn/",
+    "pos": "n.",
+    "meaning": "n. 特殊场合，盛会；时机",
+    "example": "The Spring Festival is a joyful occasion for family reunions.",
+    "translation": "春节是家庭团聚的欢乐时刻。",
+    "collocations": [
+      "on this occasion 在这个场合",
+      "on occasion 有时，偶尔"
+    ],
+    "wordForms": [
+      "occasional adj. 偶尔的",
+      "occasionally adv. 偶尔"
+    ],
+    "confusables": [
+      "定语从句易考：occasion 作先行词表“场合/时候”时，从句常考关系副词 when/where！"
+    ],
+    "grammarNote": "介词搭配用 on（on special occasions）。",
+    "examTip": "必修二 Unit 3 节日文化高频词。",
+    "cloze": {
+      "sentence": "People usually wear traditional clothes on special ___.",
+      "answer": "occasions",
+      "distractors": [
+        "customs",
+        "traditions",
+        "celebrations"
+      ]
+    }
+  },
+  {
+    "id": "yl_hs_b2_unit3_word_honour",
+    "pack": "yl_hs_b2",
+    "unit": "Unit 3",
+    "unitTitle": "Festivals and customs",
+    "entryType": "word",
+    "word": "honour",
+    "phonetic": "/ˈɒnə(r)/",
+    "pos": "n./v.",
+    "meaning": "n. 尊敬，荣幸 vt. 尊重，给予表扬",
+    "example": "We celebrate this festival in honour of our ancestors.",
+    "translation": "我们庆祝这个节日是为了纪念我们的祖先。",
+    "collocations": [
+      "in honour of 为了向……表示敬意/纪念",
+      "feel honoured to do sth. 做某事感到荣幸",
+      "It's an honour to do sth."
+    ],
+    "wordForms": [
+      "honoured adj. 荣幸的",
+      "honourable adj. 光荣的"
+    ],
+    "confusables": [
+      "冠词坑：honour 首字母 h 不发音，必须用 an honour！"
+    ],
+    "grammarNote": "高一演讲稿开场白必备：It is my great honour to stand here and share...",
+    "examTip": "江苏高考高频固定短语：in honour of / an honour。",
+    "cloze": {
+      "sentence": "It is ___ great honour for me to introduce Chinese New Year customs.",
+      "answer": "a",
+      "distractors": [
+        "an",
+        "the",
+        "/"
+      ]
+    }
+  },
+  {
+    "id": "yl_hs_b2_unit3_word_observe",
+    "pack": "yl_hs_b2",
+    "unit": "Unit 3",
+    "unitTitle": "Festivals and customs",
+    "entryType": "word",
+    "word": "observe",
+    "phonetic": "/əbˈzɜːv/",
+    "pos": "v.",
+    "meaning": "vt. 遵守；庆祝（节日）；观察到",
+    "example": "Chinese people observe the Mid-Autumn Festival by admiring the full moon.",
+    "translation": "中国人通过赏满月来庆祝中秋节。",
+    "collocations": [
+      "observe a festival 庆祝节日",
+      "observe the rules 遵守规则",
+      "observe sb. doing 观察到某人正在做"
+    ],
+    "wordForms": [
+      "observation n. 观察"
+    ],
+    "confusables": [
+      "高中必考熟词生义：observe 不止是“观察”，还有“庆祝节日”和“遵守法律”！"
+    ],
+    "grammarNote": "一词三义高频词，完形与阅读极易考“庆祝/遵守”。",
+    "examTip": "必修二 Unit 3 核心熟词生义动词。",
+    "cloze": {
+      "sentence": "In China, families ___ the Spring Festival with a reunion dinner.",
+      "answer": "observe",
+      "distractors": [
+        "preserve",
+        "deserve",
+        "reserve"
+      ]
+    }
+  },
+  {
+    "id": "yl_hs_b2_unit3_phrase_pass_down",
+    "pack": "yl_hs_b2",
+    "unit": "Unit 3",
+    "unitTitle": "Festivals and customs",
+    "entryType": "phrase",
+    "word": "pass down",
+    "phonetic": "",
+    "pos": "phrase",
+    "meaning": "使世代相传，流传",
+    "example": "Traditional festival customs have been passed down from generation to generation.",
+    "translation": "传统节日习俗代代相传。",
+    "collocations": [
+      "pass down 流传下来",
+      "from generation to generation 一代代"
+    ],
+    "wordForms": [],
+    "confusables": [],
+    "grammarNote": "描写非遗文化、家风与节日传承的必背高分短语！",
+    "examTip": "常与现在完成时被动语态 have been passed down 连用。",
+    "cloze": {
+      "sentence": "These precious folk skills have been passed ___ for over 500 years.",
+      "answer": "down",
+      "distractors": [
+        "away",
+        "by",
+        "off"
+      ]
+    }
+  },
+  {
+    "id": "yl_hs_b2_unit3_phrase_anything_but",
+    "pack": "yl_hs_b2",
+    "unit": "Unit 3",
+    "unitTitle": "Festivals and customs",
+    "entryType": "phrase",
+    "word": "anything but",
+    "phonetic": "",
+    "pos": "phrase",
+    "meaning": "决不，根本不",
+    "example": "The carnival was anything but boring—the whole street was full of music and dance.",
+    "translation": "狂欢节一点也不无聊——整条街充满了音乐和舞蹈。",
+    "collocations": [
+      "anything but 决不，绝非",
+      "nothing but 仅仅，只不过"
+    ],
+    "wordForms": [],
+    "confusables": [
+      "高频反义双胞胎：anything but（绝不是）vs nothing but（只不过是）！"
+    ],
+    "grammarNote": "必修二 Unit 3 课文原句亮点表达。",
+    "examTip": "阅读理解态度推断题超级陷阱短语！",
+    "cloze": {
+      "sentence": "The journey was ___ but easy; we met heavy rain along the way.",
+      "answer": "anything",
+      "distractors": [
+        "nothing",
+        "something",
+        "everything"
+      ]
+    }
+  },
+  {
+    "id": "yl_hs_b2_unit3_grammar_过去将来时___动词_ing__ed_非谓语初步",
+    "pack": "yl_hs_b2",
+    "unit": "Unit 3",
+    "unitTitle": "Festivals and customs",
+    "entryType": "grammar",
+    "word": "过去将来时 & 动词-ing/-ed 非谓语初步",
+    "phonetic": "",
+    "pos": "grammar",
+    "meaning": "would do / was going to do 表从过去看将来；分词作定表补语",
+    "example": "She said the fireworks would light up the sky, and we watched the lanterns shining brightly.",
+    "translation": "她说烟花将照亮夜空，我们看着灯笼明亮地闪耀着。",
+    "collocations": [
+      "过去将来：would + do / was(were) going to + do",
+      "watch/see/find + sb./sth. + doing（宾补表正在进行）"
+    ],
+    "wordForms": [],
+    "confusables": [
+      "宾句时态呼应：主句是过去时（said/knew/hoped），从句表将来必须用 would 而非 will！"
+    ],
+    "grammarNote": "同时熟练掌握动词-ing（主动/进行）与动词-ed（被动/完成）的核心区别。",
+    "examTip": "译林必修二核心进阶语法。",
+    "quiz": {
+      "question": "Walking along the street during the lantern festival, we saw colorful lanterns ___ in front of every shop.",
+      "options": [
+        "hanging",
+        "to hang",
+        "hunged",
+        "hangs"
+      ],
+      "answer": "hanging",
+      "explanation": "see + 宾语 + doing 表示看到动作正在持续/处于某种状态；hang 表“悬挂”是不及物主动含义，故用 hanging。"
+    }
+  },
+  {
+    "id": "yl_hs_b2_unit4_word_appeal",
+    "pack": "yl_hs_b2",
+    "unit": "Unit 4",
+    "unitTitle": "Exploring literature",
+    "entryType": "word",
+    "word": "appeal",
+    "phonetic": "/əˈpiːl/",
+    "pos": "v./n.",
+    "meaning": "vi. 有吸引力；呼吁；申诉 n. 吸引力，呼吁",
+    "example": "Great works of literature appeal to readers of all ages and cultures.",
+    "translation": "伟大的文学作品吸引着不同年龄和文化背景的读者。",
+    "collocations": [
+      "appeal to sb. 吸引某人",
+      "appeal to sb. to do sth. 呼吁某人做某事"
+    ],
+    "wordForms": [
+      "appealing adj. 有吸引力的，迷人的"
+    ],
+    "confusables": [],
+    "grammarNote": "高中高频高分词，比 attract/interesting 更有文学高级感！",
+    "examTip": "必修二 Unit 4 Reading《The wonder of literature》核心词。",
+    "cloze": {
+      "sentence": "Classic novels continue to ___ to young readers across the world.",
+      "answer": "appeal",
+      "distractors": [
+        "appear",
+        "apply",
+        "approach"
+      ]
+    }
+  },
+  {
+    "id": "yl_hs_b2_unit4_word_significant",
+    "pack": "yl_hs_b2",
+    "unit": "Unit 4",
+    "unitTitle": "Exploring literature",
+    "entryType": "word",
+    "word": "significant",
+    "phonetic": "/sɪɡˈnɪfɪkənt/",
+    "pos": "adj.",
+    "meaning": "adj. 有重要意义的，显著的",
+    "example": "Reading classics plays a significant role in shaping our values.",
+    "translation": "阅读经典在塑造我们的价值观方面起着重要作用。",
+    "collocations": [
+      "play a significant role in 在……中起重要作用",
+      "be of great significance = be very significant"
+    ],
+    "wordForms": [
+      "significance n. 重要性，意义",
+      "significantly adv. 显著地"
+    ],
+    "confusables": [],
+    "grammarNote": "替代 important 的王牌高分词！",
+    "examTip": "江苏新高考语法填空与写作高频词族。",
+    "cloze": {
+      "sentence": "Good books are of great ___ to a teenager's spiritual growth.",
+      "answer": "significance",
+      "distractors": [
+        "significant",
+        "significantly",
+        "sensitive"
+      ]
+    }
+  },
+  {
+    "id": "yl_hs_b2_unit4_word_determine",
+    "pack": "yl_hs_b2",
+    "unit": "Unit 4",
+    "unitTitle": "Exploring literature",
+    "entryType": "word",
+    "word": "determine",
+    "phonetic": "/dɪˈtɜːmɪn/",
+    "pos": "v.",
+    "meaning": "vt. 确定，决定，支配",
+    "example": "Determined to catch the huge fish, the old man refused to give up.",
+    "translation": "老人决心抓住那条大鱼，拒绝放弃。",
+    "collocations": [
+      "be determined to do sth. 决心做某事",
+      "determine to do sth."
+    ],
+    "wordForms": [
+      "determined adj. 坚决的，有决心的",
+      "determination n. 决心"
+    ],
+    "confusables": [],
+    "grammarNote": "高分状语写法：Determined to do sth., 主语 + 谓语...（省略 being 的形容词化过去分词作状语！）。",
+    "examTip": "必修二 Unit 4《The Old Man and the Sea》必考结构！",
+    "cloze": {
+      "sentence": "___ to finish the masterpiece, the author wrote day and night.",
+      "answer": "Determined",
+      "distractors": [
+        "Determining",
+        "Determine",
+        "Determination"
+      ]
+    }
+  },
+  {
+    "id": "yl_hs_b2_unit4_phrase_in_store__for_sb",
+    "pack": "yl_hs_b2",
+    "unit": "Unit 4",
+    "unitTitle": "Exploring literature",
+    "entryType": "phrase",
+    "word": "in store (for sb.)",
+    "phonetic": "",
+    "pos": "phrase",
+    "meaning": "即将发生（在某人身上），等待着",
+    "example": "Open a good book and you will discover a wonderful world in store for you.",
+    "translation": "翻开一本好书，你会发现一个精彩的世界正等待着你。",
+    "collocations": [
+      "have sth. in store for sb. 为某人准备了……"
+    ],
+    "wordForms": [],
+    "confusables": [],
+    "grammarNote": "必修二 Unit 4 Reading 必背经典表达。",
+    "examTip": "完形填空与读后续写地道短语。",
+    "cloze": {
+      "sentence": "We never know what surprises life has in ___ for us.",
+      "answer": "store",
+      "distractors": [
+        "stock",
+        "stage",
+        "state"
+      ]
+    }
+  },
+  {
+    "id": "yl_hs_b2_unit4_phrase_draw_on",
+    "pack": "yl_hs_b2",
+    "unit": "Unit 4",
+    "unitTitle": "Exploring literature",
+    "entryType": "phrase",
+    "word": "draw on",
+    "phonetic": "",
+    "pos": "phrase",
+    "meaning": "凭借，利用（经验/想象力等）",
+    "example": "Great writers draw on their own life experiences to create vivid characters.",
+    "translation": "伟大的作家凭借自身的生活经历来塑造生动的角色。",
+    "collocations": [
+      "draw on = make use of 凭借，利用"
+    ],
+    "wordForms": [
+      "drew on (过去式)",
+      "drawn on (过去分词)"
+    ],
+    "confusables": [],
+    "grammarNote": "必修二 Unit 4 重点动词短语，区别于 draw up（起草）。",
+    "examTip": "高考阅读高频短语。",
+    "cloze": {
+      "sentence": "In writing the novel, she drew ___ her childhood memories in Suzhou.",
+      "answer": "on",
+      "distractors": [
+        "in",
+        "off",
+        "out"
+      ]
+    }
+  },
+  {
+    "id": "yl_hs_b2_unit4_pattern_behind_every_book_is_a_man__behind_the_m",
+    "pack": "yl_hs_b2",
+    "unit": "Unit 4",
+    "unitTitle": "Exploring literature",
+    "entryType": "pattern",
+    "word": "Behind every book is a man, behind the man is the race.",
+    "phonetic": "",
+    "pos": "pattern",
+    "meaning": "每本书背后都有一个人，这个人背后是一个民族。",
+    "example": "In summary, literature is the expression of life in forms of truth and beauty.",
+    "translation": "总之，文学是以真与美的形式对生活的表达。",
+    "collocations": [
+      "介词短语置于句首引发完全倒装：Behind every book is a man."
+    ],
+    "wordForms": [],
+    "confusables": [],
+    "grammarNote": "译林必修二 Unit 4 原文经典完全倒装句，极富文学感染力。",
+    "examTip": "高中英语文学类写作高级引用句。",
+    "chunks": [
+      "Behind",
+      "every",
+      "book",
+      "is",
+      "a",
+      "man."
+    ]
+  },
+  {
+    "id": "yl_hs_b2_unit4_grammar_情态动词进阶___动词不定式综合",
+    "pack": "yl_hs_b2",
+    "unit": "Unit 4",
+    "unitTitle": "Exploring literature",
+    "entryType": "grammar",
+    "word": "情态动词进阶 & 动词不定式综合",
+    "phonetic": "",
+    "pos": "grammar",
+    "meaning": "must/can't/may 表推测；should have done 本该做而未做；to do 作定状补",
+    "example": "He must have read the novel many times, because he remembers every detail.",
+    "translation": "他肯定把这本小说读了很多遍，因为他记得每一个细节。",
+    "collocations": [
+      "对过去肯定推测：must have done",
+      "对过去否定推测：can't/couldn't have done",
+      "本该做却没做：should/ought to have done"
+    ],
+    "wordForms": [],
+    "confusables": [
+      "绝对陷阱：对过去否定推测绝不能用 mustn't have done！必须用 can't have done！"
+    ],
+    "grammarNote": "译林必修二 Unit 4 Grammar 重点：情态动词（表推测/虚拟遗憾）+ 不定式用法。",
+    "examTip": "江苏新高考高频语法点！",
+    "quiz": {
+      "question": "You ___ so late last night; you look completely exhausted in class today.",
+      "options": [
+        "shouldn't have stayed up",
+        "mustn't stay up",
+        "needn't stay up",
+        "couldn't stay up"
+      ],
+      "answer": "shouldn't have stayed up",
+      "explanation": "last night 表示过去，句意为“昨晚本不该熬夜那么晚（但实际上熬夜了）”，表达对过去行为的责备或遗憾，必须用 shouldn't have done！"
+    }
+  }
+]

@@ -1,0 +1,60 @@
+[
+  {
+    "id": "yl_old_8a_unit1_word_honest",
+    "pack": "yl_old_8a",
+    "unit": "Unit 1",
+    "unitTitle": "Friends",
+    "entryType": "word",
+    "word": "honest",
+    "phonetic": "/ˈɒnɪst/",
+    "pos": "n./adj.",
+    "meaning": "adj. 诚实的",
+    "example": "Yilin Oxford Old Edition Unit 1 key word.",
+    "translation": "译林牛津旧版 Unit 1（Friends）核心词条。",
+    "collocations": [
+      "an honest boy (冠词用 an!)"
+    ],
+    "wordForms": [],
+    "confusables": [],
+    "grammarNote": "译林旧版 Unit 1 重点词条与搭配。",
+    "examTip": "可按数据管线继续扩充旧版完整词表。",
+    "cloze": {
+      "sentence": "Max is an ___ boy and he never tells lies.",
+      "answer": "honest",
+      "distractors": [
+        "humorous",
+        "generous",
+        "patient"
+      ]
+    }
+  },
+  {
+    "id": "yl_old_8a_unit2_word_mixed",
+    "pack": "yl_old_8a",
+    "unit": "Unit 2",
+    "unitTitle": "School life",
+    "entryType": "word",
+    "word": "mixed",
+    "phonetic": "/mɪkst/",
+    "pos": "n./adj.",
+    "meaning": "adj. 男女混合的",
+    "example": "Yilin Oxford Old Edition Unit 2 key word.",
+    "translation": "译林牛津旧版 Unit 2（School life）核心词条。",
+    "collocations": [
+      "a mixed school 混合学校"
+    ],
+    "wordForms": [],
+    "confusables": [],
+    "grammarNote": "译林旧版 Unit 2 重点词条与搭配。",
+    "examTip": "可按数据管线继续扩充旧版完整词表。",
+    "cloze": {
+      "sentence": "Woodland School is a ___ school near London.",
+      "answer": "mixed",
+      "distractors": [
+        "foreign",
+        "British",
+        "daily"
+      ]
+    }
+  }
+]

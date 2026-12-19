@@ -1,0 +1,118 @@
+[
+  {
+    "id": "yl_hs_xb1_unit1_word_combination",
+    "pack": "yl_hs_xb1",
+    "unit": "Unit 1",
+    "unitTitle": "Food matters",
+    "entryType": "word",
+    "word": "combination",
+    "phonetic": "/ˌkɒmbɪˈneɪʃn/",
+    "pos": "n./v./adj.",
+    "meaning": "n. 结合体，联合体",
+    "example": "Key Gaokao vocabulary from Unit 1: Food matters.",
+    "translation": "Unit 1（Food matters）高考核心同步词汇。",
+    "collocations": [
+      "in combination with 与……结合"
+    ],
+    "wordForms": [],
+    "confusables": [],
+    "grammarNote": "译林高中 Unit 1 核心高频词汇与搭配。",
+    "examTip": "可通过数据导入管线继续扩充本册完整词表。",
+    "cloze": {
+      "sentence": "Comfort food is often a ___ of delicious flavours and warm memories.",
+      "answer": "combination",
+      "distractors": [
+        "association",
+        "generation",
+        "imagination"
+      ]
+    }
+  },
+  {
+    "id": "yl_hs_xb1_unit2_word_compose",
+    "pack": "yl_hs_xb1",
+    "unit": "Unit 2",
+    "unitTitle": "The universal language",
+    "entryType": "word",
+    "word": "compose",
+    "phonetic": "/kəmˈpəʊz/",
+    "pos": "n./v./adj.",
+    "meaning": "vt. & vi. 作曲，撰写，组成",
+    "example": "Key Gaokao vocabulary from Unit 2: The universal language.",
+    "translation": "Unit 2（The universal language）高考核心同步词汇。",
+    "collocations": [
+      "be composed of 由……组成"
+    ],
+    "wordForms": [],
+    "confusables": [],
+    "grammarNote": "译林高中 Unit 2 核心高频词汇与搭配。",
+    "examTip": "可通过数据导入管线继续扩充本册完整词表。",
+    "cloze": {
+      "sentence": "Beethoven ___ his Ninth Symphony even after losing his hearing.",
+      "answer": "composed",
+      "distractors": [
+        "combined",
+        "compared",
+        "completed"
+      ]
+    }
+  },
+  {
+    "id": "yl_hs_xb1_unit3_word_vivid",
+    "pack": "yl_hs_xb1",
+    "unit": "Unit 3",
+    "unitTitle": "The art of painting",
+    "entryType": "word",
+    "word": "vivid",
+    "phonetic": "/ˈvɪvɪd/",
+    "pos": "n./v./adj.",
+    "meaning": "adj. 逼真的，生动的",
+    "example": "Key Gaokao vocabulary from Unit 3: The art of painting.",
+    "translation": "Unit 3（The art of painting）高考核心同步词汇。",
+    "collocations": [
+      "a vivid picture / memory 生动的画面/记忆"
+    ],
+    "wordForms": [],
+    "confusables": [],
+    "grammarNote": "译林高中 Unit 3 核心高频词汇与搭配。",
+    "examTip": "可通过数据导入管线继续扩充本册完整词表。",
+    "cloze": {
+      "sentence": "Qingming Scroll gives us a ___ glimpse into Song Dynasty life.",
+      "answer": "vivid",
+      "distractors": [
+        "valid",
+        "visual",
+        "vast"
+      ]
+    }
+  },
+  {
+    "id": "yl_hs_xb1_unit4_word_grasp",
+    "pack": "yl_hs_xb1",
+    "unit": "Unit 4",
+    "unitTitle": "Exploring poetry",
+    "entryType": "word",
+    "word": "grasp",
+    "phonetic": "/ɡrɑːsp/",
+    "pos": "n./v./adj.",
+    "meaning": "vt. 理解，领会；抓紧",
+    "example": "Key Gaokao vocabulary from Unit 4: Exploring poetry.",
+    "translation": "Unit 4（Exploring poetry）高考核心同步词汇。",
+    "collocations": [
+      "grasp the main idea 把握主旨"
+    ],
+    "wordForms": [],
+    "confusables": [],
+    "grammarNote": "译林高中 Unit 4 核心高频词汇与搭配。",
+    "examTip": "可通过数据导入管线继续扩充本册完整词表。",
+    "cloze": {
+      "sentence": "Read the poem aloud to ___ its rhythm and deep emotion.",
+      "answer": "grasp",
+      "distractors": [
+        "grant",
+        "greet",
+        "guard"
+      ]
+    }
+  }
+]

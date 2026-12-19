@@ -1,0 +1,118 @@
+[
+  {
+    "id": "yl_hs_xb2_unit1_word_accurate",
+    "pack": "yl_hs_xb2",
+    "unit": "Unit 1",
+    "unitTitle": "The mass media",
+    "entryType": "word",
+    "word": "accurate",
+    "phonetic": "/ˈækjərət/",
+    "pos": "n./v./adj.",
+    "meaning": "adj. 精确的，准确的",
+    "example": "Key Gaokao vocabulary from Unit 1: The mass media.",
+    "translation": "Unit 1（The mass media）高考核心同步词汇。",
+    "collocations": [
+      "accurate information 准确信息"
+    ],
+    "wordForms": [],
+    "confusables": [],
+    "grammarNote": "译林高中 Unit 1 核心高频词汇与搭配。",
+    "examTip": "可通过数据导入管线继续扩充本册完整词表。",
+    "cloze": {
+      "sentence": "Responsible journalists must make sure every fact is ___.",
+      "answer": "accurate",
+      "distractors": [
+        "adequate",
+        "apparent",
+        "automatic"
+      ]
+    }
+  },
+  {
+    "id": "yl_hs_xb2_unit2_word_demonstrate",
+    "pack": "yl_hs_xb2",
+    "unit": "Unit 2",
+    "unitTitle": "Sports culture",
+    "entryType": "word",
+    "word": "demonstrate",
+    "phonetic": "/ˈdemənstreɪt/",
+    "pos": "n./v./adj.",
+    "meaning": "vt. 表现，展示，论证",
+    "example": "Key Gaokao vocabulary from Unit 2: Sports culture.",
+    "translation": "Unit 2（Sports culture）高考核心同步词汇。",
+    "collocations": [
+      "demonstrate sportsmanship 展现体育精神"
+    ],
+    "wordForms": [],
+    "confusables": [],
+    "grammarNote": "译林高中 Unit 2 核心高频词汇与搭配。",
+    "examTip": "可通过数据导入管线继续扩充本册完整词表。",
+    "cloze": {
+      "sentence": "The athletes ___ remarkable determination throughout the Olympics.",
+      "answer": "demonstrated",
+      "distractors": [
+        "dominated",
+        "decorated",
+        "delivered"
+      ]
+    }
+  },
+  {
+    "id": "yl_hs_xb2_unit3_word_preventive",
+    "pack": "yl_hs_xb2",
+    "unit": "Unit 3",
+    "unitTitle": "Fit for life",
+    "entryType": "word",
+    "word": "preventive",
+    "phonetic": "/prɪˈventɪv/",
+    "pos": "n./v./adj.",
+    "meaning": "adj. 预防性的",
+    "example": "Key Gaokao vocabulary from Unit 3: Fit for life.",
+    "translation": "Unit 3（Fit for life）高考核心同步词汇。",
+    "collocations": [
+      "preventive medicine 预防医学"
+    ],
+    "wordForms": [],
+    "confusables": [],
+    "grammarNote": "译林高中 Unit 3 核心高频词汇与搭配。",
+    "examTip": "可通过数据导入管线继续扩充本册完整词表。",
+    "cloze": {
+      "sentence": "Regular check-ups are an important ___ measure for good health.",
+      "answer": "preventive",
+      "distractors": [
+        "primitive",
+        "protective",
+        "productive"
+      ]
+    }
+  },
+  {
+    "id": "yl_hs_xb2_unit4_word_artificial",
+    "pack": "yl_hs_xb2",
+    "unit": "Unit 4",
+    "unitTitle": "Living with technology",
+    "entryType": "word",
+    "word": "artificial",
+    "phonetic": "/ˌɑːtɪˈfɪʃl/",
+    "pos": "n./v./adj.",
+    "meaning": "adj. 人工的，人造的",
+    "example": "Key Gaokao vocabulary from Unit 4: Living with technology.",
+    "translation": "Unit 4（Living with technology）高考核心同步词汇。",
+    "collocations": [
+      "artificial intelligence (AI) 人工智能"
+    ],
+    "wordForms": [],
+    "confusables": [],
+    "grammarNote": "译林高中 Unit 4 核心高频词汇与搭配。",
+    "examTip": "可通过数据导入管线继续扩充本册完整词表。",
+    "cloze": {
+      "sentence": "___ intelligence is transforming education and healthcare.",
+      "answer": "Artificial",
+      "distractors": [
+        "Automatic",
+        "Academic",
+        "Authentic"
+      ]
+    }
+  }
+]

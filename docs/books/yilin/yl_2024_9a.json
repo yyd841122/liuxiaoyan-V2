@@ -1,0 +1,60 @@
+[
+  {
+    "id": "yl_2024_9a_unit1_word_organized",
+    "pack": "yl_2024_9a",
+    "unit": "Unit 1",
+    "unitTitle": "Know yourself",
+    "entryType": "word",
+    "word": "organized",
+    "phonetic": "/ˈɔːɡənaɪzd/",
+    "pos": "adj./v./n.",
+    "meaning": "adj. 有条理的",
+    "example": "Textbook key word in Unit 1 (Know yourself).",
+    "translation": "Unit 1（Know yourself）核心同步词条。",
+    "collocations": [
+      "keep everything in good order"
+    ],
+    "wordForms": [],
+    "confusables": [],
+    "grammarNote": "Unit 1 重点掌握词汇与固定搭配。",
+    "examTip": "可通过数据导入管线继续扩充本册完整词表。",
+    "cloze": {
+      "sentence": "Suzy is very ___ and never forgets things.",
+      "answer": "organized",
+      "distractors": [
+        "curious",
+        "modest",
+        "energetic"
+      ]
+    }
+  },
+  {
+    "id": "yl_2024_9a_unit2_word_influence",
+    "pack": "yl_2024_9a",
+    "unit": "Unit 2",
+    "unitTitle": "Colours",
+    "entryType": "word",
+    "word": "influence",
+    "phonetic": "/ˈɪnfluəns/",
+    "pos": "adj./v./n.",
+    "meaning": "vt. & n. 影响",
+    "example": "Textbook key word in Unit 2 (Colours).",
+    "translation": "Unit 2（Colours）核心同步词条。",
+    "collocations": [
+      "have an influence on 对……有影响"
+    ],
+    "wordForms": [],
+    "confusables": [],
+    "grammarNote": "Unit 2 重点掌握词汇与固定搭配。",
+    "examTip": "可通过数据导入管线继续扩充本册完整词表。",
+    "cloze": {
+      "sentence": "Colours can ___ our moods in daily life.",
+      "answer": "influence",
+      "distractors": [
+        "prefer",
+        "remind",
+        "require"
+      ]
+    }
+  }
+]

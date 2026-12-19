@@ -1,0 +1,1183 @@
+[
+  {
+    "id": "yl_hs_b1_unit1_word_potential",
+    "pack": "yl_hs_b1",
+    "unit": "Unit 1",
+    "unitTitle": "Back to school",
+    "entryType": "word",
+    "word": "potential",
+    "phonetic": "/pəˈtenʃl/",
+    "pos": "n./adj.",
+    "meaning": "n. 潜力，可能性 adj. 潜在的",
+    "example": "Senior high school is a time to realize your full potential.",
+    "translation": "高中是充分发挥你潜能的时期。",
+    "collocations": [
+      "realize one's potential 发挥潜能",
+      "have the potential to do sth. 有潜力做某事",
+      "potential danger 潜在危险"
+    ],
+    "wordForms": [
+      "potentially adv. 潜在地"
+    ],
+    "confusables": [
+      "熟词高阶用法：既可作不可数名词，也可作前置定语形容词"
+    ],
+    "grammarNote": "译林必修一 Unit 1 演讲原文核心主题词（Realizing your potential）。",
+    "examTip": "江苏新高考阅读与读后续写高频高分词：realize/tap one's potential。",
+    "cloze": {
+      "sentence": "Every student has the ___ to make a difference.",
+      "answer": "potential",
+      "distractors": [
+        "proposal",
+        "attitude",
+        "effort"
+      ]
+    }
+  },
+  {
+    "id": "yl_hs_b1_unit1_word_challenge",
+    "pack": "yl_hs_b1",
+    "unit": "Unit 1",
+    "unitTitle": "Back to school",
+    "entryType": "word",
+    "word": "challenge",
+    "phonetic": "/ˈtʃælɪndʒ/",
+    "pos": "n./v.",
+    "meaning": "n. 挑战，艰巨任务 vt. 向……挑战，质疑",
+    "example": "The path before you leads to a world full of challenges.",
+    "translation": "你们面前的道路通向一个充满挑战的世界。",
+    "collocations": [
+      "rise to the challenge 迎接挑战",
+      "face/meet a challenge 面对挑战",
+      "challenge sb. to do sth."
+    ],
+    "wordForms": [
+      "challenging adj. 具有挑战性的"
+    ],
+    "confusables": [
+      "challenging（令人有挑战性的）常考语法填空词形转换"
+    ],
+    "grammarNote": "名词常用复数 challenges；形容词 challenging 极常出现在语法填空。",
+    "examTip": "江苏高一第一次月考高频搭配：rise to the challenge（迎难而上）。",
+    "cloze": {
+      "sentence": "Learning a new subject at senior high can be very ___.",
+      "answer": "challenging",
+      "distractors": [
+        "challenge",
+        "challenged",
+        "challenges"
+      ]
+    }
+  },
+  {
+    "id": "yl_hs_b1_unit1_word_acquire",
+    "pack": "yl_hs_b1",
+    "unit": "Unit 1",
+    "unitTitle": "Back to school",
+    "entryType": "word",
+    "word": "acquire",
+    "phonetic": "/əˈkwaɪə(r)/",
+    "pos": "v.",
+    "meaning": "vt. 获得，得到（技能、知识、习惯等）",
+    "example": "To realize your potential, you must acquire great knowledge and skills.",
+    "translation": "为了发挥潜能，你必须获取丰富的知识和技能。",
+    "collocations": [
+      "acquire knowledge/skills 获取知识/技能",
+      "acquire a good habit 养成好习惯"
+    ],
+    "wordForms": [
+      "acquisition n. 获得，习得",
+      "acquired (过去式)"
+    ],
+    "confusables": [
+      "acquire（通过努力习得知识/技能）vs require（需要/要求）vs inquire（询问）！"
+    ],
+    "grammarNote": "高一极易混形近三兄弟：acquire(获得) / require(要求) / inquire(询问)。",
+    "examTip": "江苏新高考完形填空经典形近词辨析！",
+    "cloze": {
+      "sentence": "It takes continuous effort to ___ fluent spoken English.",
+      "answer": "acquire",
+      "distractors": [
+        "require",
+        "inquire",
+        "admire"
+      ]
+    }
+  },
+  {
+    "id": "yl_hs_b1_unit1_word_opportunity",
+    "pack": "yl_hs_b1",
+    "unit": "Unit 1",
+    "unitTitle": "Back to school",
+    "entryType": "word",
+    "word": "opportunity",
+    "phonetic": "/ˌɒpəˈtjuːnəti/",
+    "pos": "n.",
+    "meaning": "n. 机会，时机",
+    "example": "Senior high school will open the door to your potential and offer new opportunities.",
+    "translation": "高中将为你打开潜能之门，并提供新的机遇。",
+    "collocations": [
+      "seize/take an opportunity 抓住机会",
+      "have the opportunity to do sth. 有机会做某事"
+    ],
+    "wordForms": [
+      "opportunities (复数)"
+    ],
+    "confusables": [
+      "比 chance 更正式书面，高一作文优先用 opportunity！"
+    ],
+    "grammarNote": "opportunity 后接定语常用 to do 或 of doing。",
+    "examTip": "必修一 Unit 1 演讲稿核心词：When you rise to the challenges, you will have the opportunity to acquire great knowledge.",
+    "cloze": {
+      "sentence": "You should seize every ___ to practise speaking in class.",
+      "answer": "opportunity",
+      "distractors": [
+        "difficulty",
+        "responsibility",
+        "personality"
+      ]
+    }
+  },
+  {
+    "id": "yl_hs_b1_unit1_word_confidence",
+    "pack": "yl_hs_b1",
+    "unit": "Unit 1",
+    "unitTitle": "Back to school",
+    "entryType": "word",
+    "word": "confidence",
+    "phonetic": "/ˈkɒnfɪdəns/",
+    "pos": "n.",
+    "meaning": "n. 信心，信任，把握",
+    "example": "Setting clear goals will also build your confidence.",
+    "translation": "设定清晰的目标也能建立你的信心。",
+    "collocations": [
+      "build/gain confidence 建立信心",
+      "have confidence in 对……有信心",
+      "with confidence 满怀信心地"
+    ],
+    "wordForms": [
+      "confident adj. 自信的",
+      "confidently adv. 自信地"
+    ],
+    "confusables": [
+      "be confident in/about sth. / be confident of doing sth."
+    ],
+    "grammarNote": "词形转换三连：confidence (n.) -> confident (adj.) -> confidently (adv.)。",
+    "examTip": "江苏高考语法填空词性转换高频词族。",
+    "cloze": {
+      "sentence": "With enough preparation, she walked onto the stage ___.",
+      "answer": "confidently",
+      "distractors": [
+        "confidence",
+        "confident",
+        "confide"
+      ]
+    }
+  },
+  {
+    "id": "yl_hs_b1_unit1_word_responsible",
+    "pack": "yl_hs_b1",
+    "unit": "Unit 1",
+    "unitTitle": "Back to school",
+    "entryType": "word",
+    "word": "responsible",
+    "phonetic": "/rɪˈspɒnsəbl/",
+    "pos": "adj.",
+    "meaning": "adj. 有责任的，负责的，可靠的",
+    "example": "Senior high school students must learn to be responsible for their own learning.",
+    "translation": "高中生必须学会对自己的学习负责。",
+    "collocations": [
+      "be responsible for 对……负责",
+      "a sense of responsibility 责任感"
+    ],
+    "wordForms": [
+      "responsibility n. 责任",
+      "irresponsible adj. 不负责任的（否定前缀 ir-！）"
+    ],
+    "confusables": [
+      "否定前缀易错：responsible -> irresponsible（不是 unresponsible）"
+    ],
+    "grammarNote": "后接负责的对象用介词 for，且名词 responsibility 常与 take/shoulder 搭配。",
+    "examTip": "江苏新高考应用文与读后续写高频高分词。",
+    "cloze": {
+      "sentence": "Everyone should take ___ for protecting the campus environment.",
+      "answer": "responsibility",
+      "distractors": [
+        "responsible",
+        "irresponsible",
+        "response"
+      ]
+    }
+  },
+  {
+    "id": "yl_hs_b1_unit1_phrase_lie_in",
+    "pack": "yl_hs_b1",
+    "unit": "Unit 1",
+    "unitTitle": "Back to school",
+    "entryType": "phrase",
+    "word": "lie in",
+    "phonetic": "",
+    "pos": "phrase",
+    "meaning": "存在于，在于",
+    "example": "The secret to success lies in your daily effort and positive attitude.",
+    "translation": "成功的秘诀在于你每天的努力和积极的态度。",
+    "collocations": [
+      "lie in 在于……",
+      "lie in doing sth. 在于做某事"
+    ],
+    "wordForms": [
+      "lie(位于/在于)-lay-lain-lying",
+      "lie(撒谎)-lied-lied-lying",
+      "lay(放置/下蛋)-laid-laid-laying"
+    ],
+    "confusables": [
+      "高中头号不规则动词陷阱：lie(躺/位于)-lay-lain vs lie(撒谎)-lied-lied vs lay(放置)-laid-laid！"
+    ],
+    "grammarNote": "译林必修一 Unit 1 原文核心短语：Put simply, potential is your natural ability that can be developed when you try hard enough... Opportunity lies in each challenge.",
+    "examTip": "江苏高考语法填空高频陷阱动词 lie/lay！",
+    "cloze": {
+      "sentence": "True happiness does not ___ in how much money you have.",
+      "answer": "lie",
+      "distractors": [
+        "lay",
+        "lead",
+        "live"
+      ]
+    }
+  },
+  {
+    "id": "yl_hs_b1_unit1_phrase_make_the_most_of",
+    "pack": "yl_hs_b1",
+    "unit": "Unit 1",
+    "unitTitle": "Back to school",
+    "entryType": "phrase",
+    "word": "make the most of",
+    "phonetic": "",
+    "pos": "phrase",
+    "meaning": "充分利用，尽情享受",
+    "example": "To fully realize your potential, it is important for you to make the most of our school resources.",
+    "translation": "为了充分发挥你的潜能，充分利用学校资源对你来说非常重要。",
+    "collocations": [
+      "make the most of = make full use of = take full advantage of 充分利用"
+    ],
+    "wordForms": [],
+    "confusables": [
+      "三大“充分利用”写作高级替换短语，务必要能互换！"
+    ],
+    "grammarNote": "必修一 Unit 1 校长开学演讲核心必背短语。",
+    "examTip": "江苏高一作文高频提分词组，可直接替换简单的 use well。",
+    "cloze": {
+      "sentence": "We should make the ___ of every minute in senior high school.",
+      "answer": "most",
+      "distractors": [
+        "more",
+        "much",
+        "many"
+      ]
+    }
+  },
+  {
+    "id": "yl_hs_b1_unit1_phrase_take_advantage_of",
+    "pack": "yl_hs_b1",
+    "unit": "Unit 1",
+    "unitTitle": "Back to school",
+    "entryType": "phrase",
+    "word": "take advantage of",
+    "phonetic": "",
+    "pos": "phrase",
+    "meaning": "利用（机会、资源等）",
+    "example": "Take advantage of your classes, learn from your teachers and classmates.",
+    "translation": "利用好课堂，向老师和同学们学习。",
+    "collocations": [
+      "take (full) advantage of 充分利用",
+      "have an advantage over 比……有优势"
+    ],
+    "wordForms": [
+      "disadvantage n. 劣势"
+    ],
+    "confusables": [],
+    "grammarNote": "在中性/积极语境意为“充分利用”，对人使用时有时含“占……便宜”之意。",
+    "examTip": "必修一 Unit 1 原文原句，常考完形与翻译。",
+    "cloze": {
+      "sentence": "Students are encouraged to take ___ of the school library resources.",
+      "answer": "advantage",
+      "distractors": [
+        "attention",
+        "attitude",
+        "action"
+      ]
+    }
+  },
+  {
+    "id": "yl_hs_b1_unit1_phrase_make_a_difference",
+    "pack": "yl_hs_b1",
+    "unit": "Unit 1",
+    "unitTitle": "Back to school",
+    "entryType": "phrase",
+    "word": "make a difference",
+    "phonetic": "",
+    "pos": "phrase",
+    "meaning": "起作用，有影响",
+    "example": "Even small daily improvements can make a great difference to your future.",
+    "translation": "即使是每天微小的进步也能对你的未来产生巨大影响。",
+    "collocations": [
+      "make a (big/great) difference to 对……产生重大影响",
+      "make no difference 没有影响"
+    ],
+    "wordForms": [],
+    "confusables": [],
+    "grammarNote": "to 是介词，后接名词或动名词。",
+    "examTip": "新高考作文万能升华结尾短语！",
+    "cloze": {
+      "sentence": "A positive attitude makes a big ___ to how you face challenges.",
+      "answer": "difference",
+      "distractors": [
+        "difficulty",
+        "decision",
+        "distance"
+      ]
+    }
+  },
+  {
+    "id": "yl_hs_b1_unit1_pattern_of_equal_importance_are_good_study_habit",
+    "pack": "yl_hs_b1",
+    "unit": "Unit 1",
+    "unitTitle": "Back to school",
+    "entryType": "pattern",
+    "word": "Of equal importance are good study habits, useful skills and a positive attitude.",
+    "phonetic": "",
+    "pos": "pattern",
+    "meaning": "同样重要的是良好的学习习惯、实用的技能和积极的态度。",
+    "example": "Of equal importance are good study habits, useful skills and a positive attitude.",
+    "translation": "同样重要的是良好的学习习惯、实用的技能和积极的态度。",
+    "collocations": [
+      "表语前置完全倒装：Of equal importance + be + 主语"
+    ],
+    "wordForms": [],
+    "confusables": [],
+    "grammarNote": "译林必修一 Unit 1 经典完全倒装句！主语是后面的复数并列名词，故谓语用 are。",
+    "examTip": "江苏高一期中/高考写作降维打击高级倒装句型！",
+    "chunks": [
+      "Of",
+      "equal",
+      "importance",
+      "are",
+      "good",
+      "study",
+      "habits",
+      "and",
+      "a",
+      "positive",
+      "attitude."
+    ]
+  },
+  {
+    "id": "yl_hs_b1_unit1_grammar_句子成分与五种基本句型",
+    "pack": "yl_hs_b1",
+    "unit": "Unit 1",
+    "unitTitle": "Back to school",
+    "entryType": "grammar",
+    "word": "句子成分与五种基本句型",
+    "phonetic": "",
+    "pos": "grammar",
+    "meaning": "区分主谓宾/主系表/双宾语/宾语补足语",
+    "example": "Setting goals makes you more confident. (S+V+O+OC)",
+    "translation": "设定目标让你更加自信。（主+谓+宾+宾补）",
+    "collocations": [
+      "S+V / S+V+O / S+V+P / S+V+IO+DO / S+V+O+OC"
+    ],
+    "wordForms": [],
+    "confusables": [
+      "区分双宾语(IO+DO)和宾补(O+OC)：在两成分间加 is/are，语义通顺则是宾补（you are confident -> 宾补；I gave him a book 中 he is a book 不通 -> 双宾语）！"
+    ],
+    "grammarNote": "高一语法的基石：只有分清句子成分，后续定语从句和非谓语动词才不会晕！",
+    "examTip": "江苏高一第一次月考句型结构分析必考题。",
+    "quiz": {
+      "question": "In the sentence 'The teacher found the boy very smart', what is the function of 'very smart'?",
+      "options": [
+        "Object Complement (宾语补足语)",
+        "Direct Object (直接宾语)",
+        "Predicative (表语)",
+        "Adverbial (状语)"
+      ],
+      "answer": "Object Complement (宾语补足语)",
+      "explanation": "在 the boy 和 very smart 之间加上 is（the boy is very smart）逻辑完全成立，说明 very smart 是补充说明宾语 the boy 的状态，即宾语补足语 (OC)！"
+    }
+  },
+  {
+    "id": "yl_hs_b1_unit2_word_tension",
+    "pack": "yl_hs_b1",
+    "unit": "Unit 2",
+    "unitTitle": "Let's talk teens",
+    "entryType": "word",
+    "word": "tension",
+    "phonetic": "/ˈtenʃn/",
+    "pos": "n.",
+    "meaning": "n. 紧张关系，紧张情绪，拉力",
+    "example": "Heated arguments and cold silences are common between teenagers and their parents, causing family tension.",
+    "translation": "激烈的争吵和冷战在青少年与父母之间很常见，导致家庭关系紧张。",
+    "collocations": [
+      "family tension 家庭紧张关系",
+      "ease/relieve tension 缓解紧张"
+    ],
+    "wordForms": [
+      "tense adj. 紧张的"
+    ],
+    "confusables": [],
+    "grammarNote": "必修一 Unit 2 Reading《Strangers under the same roof?》核心主题词。",
+    "examTip": "常考搭配：ease/reduce tension（缓解紧张情绪）。",
+    "cloze": {
+      "sentence": "Open communication is the best way to reduce family ___.",
+      "answer": "tension",
+      "distractors": [
+        "attention",
+        "concern",
+        "target"
+      ]
+    }
+  },
+  {
+    "id": "yl_hs_b1_unit2_word_anxious",
+    "pack": "yl_hs_b1",
+    "unit": "Unit 2",
+    "unitTitle": "Let's talk teens",
+    "entryType": "word",
+    "word": "anxious",
+    "phonetic": "/ˈæŋkʃəs/",
+    "pos": "adj.",
+    "meaning": "adj. 忧虑的，担心的，渴望的",
+    "example": "Parents are often anxious about their children's safety and grades.",
+    "translation": "父母常常为孩子的安全和成绩感到焦虑。",
+    "collocations": [
+      "be anxious about 为……担忧",
+      "be anxious to do sth. 渴望做某事"
+    ],
+    "wordForms": [
+      "anxiety n. 焦虑，担忧",
+      "anxiously adv. 焦虑地"
+    ],
+    "confusables": [
+      "anxious（既表担忧也表渴望）vs eager（只表热切渴望）"
+    ],
+    "grammarNote": "名词 anxiety 拼写极易错，务必牢记 a-n-x-i-e-t-y！",
+    "examTip": "江苏新高考读后续写心理描写核心高频词族。",
+    "cloze": {
+      "sentence": "Waiting for the exam results filled him with great ___.",
+      "answer": "anxiety",
+      "distractors": [
+        "anxious",
+        "anxiously",
+        "anger"
+      ]
+    }
+  },
+  {
+    "id": "yl_hs_b1_unit2_word_desire",
+    "pack": "yl_hs_b1",
+    "unit": "Unit 2",
+    "unitTitle": "Let's talk teens",
+    "entryType": "word",
+    "word": "desire",
+    "phonetic": "/dɪˈzaɪə(r)/",
+    "pos": "n./v.",
+    "meaning": "n. & vt. 渴望，愿望",
+    "example": "Teenagers have a strong desire for independence.",
+    "translation": "青少年对独立有着强烈的渴望。",
+    "collocations": [
+      "have a strong desire for sth. / to do sth.",
+      "desire to do sth."
+    ],
+    "wordForms": [
+      "desired (过去式)"
+    ],
+    "confusables": [],
+    "grammarNote": "名词 desire 后接 for + 名词，或接 to do sth.。",
+    "examTip": "必修一 Unit 2 原文核心表达：a new desire for independence。",
+    "cloze": {
+      "sentence": "She has a strong ___ for independence and self-growth.",
+      "answer": "desire",
+      "distractors": [
+        "design",
+        "detail",
+        "diet"
+      ]
+    }
+  },
+  {
+    "id": "yl_hs_b1_unit2_word_struggle",
+    "pack": "yl_hs_b1",
+    "unit": "Unit 2",
+    "unitTitle": "Let's talk teens",
+    "entryType": "word",
+    "word": "struggle",
+    "phonetic": "/ˈstrʌɡl/",
+    "pos": "v./n.",
+    "meaning": "vi. & n. 奋斗，斗争，搏斗",
+    "example": "It can be a big headache to balance your developing mental needs; you may struggle to control your feelings.",
+    "translation": "平衡发展中的心理需求很令人头疼，你可能很难控制自己的情绪。",
+    "collocations": [
+      "struggle to do sth. 努力/挣扎着做某事",
+      "struggle with/against 与……作斗争"
+    ],
+    "wordForms": [
+      "struggled (过去式)",
+      "struggling (现在分词)"
+    ],
+    "confusables": [],
+    "grammarNote": "在高中阅读和续写中极高频，表达“艰难地做某事”。",
+    "examTip": "核心搭配：struggle to keep calm / struggle against difficulties。",
+    "cloze": {
+      "sentence": "He ___ to explain his feelings calmly to his parents.",
+      "answer": "struggled",
+      "distractors": [
+        "stressed",
+        "shot",
+        "spotted"
+      ]
+    }
+  },
+  {
+    "id": "yl_hs_b1_unit2_phrase_see_eye_to_eye_with_sb___on_sth",
+    "pack": "yl_hs_b1",
+    "unit": "Unit 2",
+    "unitTitle": "Let's talk teens",
+    "entryType": "phrase",
+    "word": "see eye to eye with sb. (on sth.)",
+    "phonetic": "",
+    "pos": "phrase",
+    "meaning": "在某事上与某人看法一致",
+    "example": "You and your parents may not always see eye to eye on everything.",
+    "translation": "你和父母可能并不会在所有事情上都看法一致。",
+    "collocations": [
+      "see eye to eye with sb. on sth. = agree with sb. on sth."
+    ],
+    "wordForms": [],
+    "confusables": [],
+    "grammarNote": "译林必修一 Unit 2 Reading 必背高级习语！",
+    "examTip": "江苏高一期中完形/单选超高频考点，介词搭配 with sb. + on sth.。",
+    "cloze": {
+      "sentence": "Teenagers and parents don't always see eye to ___ on mobile phone use.",
+      "answer": "eye",
+      "distractors": [
+        "face",
+        "mind",
+        "heart"
+      ]
+    }
+  },
+  {
+    "id": "yl_hs_b1_unit2_phrase_calm_down",
+    "pack": "yl_hs_b1",
+    "unit": "Unit 2",
+    "unitTitle": "Let's talk teens",
+    "entryType": "phrase",
+    "word": "calm down",
+    "phonetic": "",
+    "pos": "phrase",
+    "meaning": "平静，镇静，冷静下来",
+    "example": "When you disagree with your parents, take a minute to calm down first.",
+    "translation": "当你和父母意见不合时，先花一分钟冷静下来。",
+    "collocations": [
+      "calm down 冷静下来",
+      "calm sb. down 使某人平静"
+    ],
+    "wordForms": [
+      "calm adj. 平静的；v. 使平静",
+      "calmly adv. 冷静地"
+    ],
+    "confusables": [
+      "calm（情绪/海面平静）vs quiet（无噪音安静）vs silent（不出声沉默）vs still（静止不动）"
+    ],
+    "grammarNote": "高考读后续写高频动作短语。",
+    "examTip": "四大“安静”形容词辨析必考！",
+    "cloze": {
+      "sentence": "Take a deep breath and try to ___ down before speaking.",
+      "answer": "calm",
+      "distractors": [
+        "quiet",
+        "silent",
+        "still"
+      ]
+    }
+  },
+  {
+    "id": "yl_hs_b1_unit2_phrase_think_sth__through",
+    "pack": "yl_hs_b1",
+    "unit": "Unit 2",
+    "unitTitle": "Let's talk teens",
+    "entryType": "phrase",
+    "word": "think sth. through",
+    "phonetic": "",
+    "pos": "phrase",
+    "meaning": "充分考虑，全盘考虑，想透",
+    "example": "Try to understand the situation from their point of view and think things through.",
+    "translation": "试着从他们的角度理解情况，把事情想透彻。",
+    "collocations": [
+      "think sth. through 彻底想清楚",
+      "from one's point of view 从某人角度看"
+    ],
+    "wordForms": [],
+    "confusables": [],
+    "grammarNote": "译林必修一 Unit 2 重点动副短语，through 表示“从头到尾彻底地”。",
+    "examTip": "常与 back down（让步/认输）一起出现在高一期中卷。",
+    "cloze": {
+      "sentence": "Before making a final decision, you need to think it ___.",
+      "answer": "through",
+      "distractors": [
+        "about",
+        "over",
+        "out"
+      ]
+    }
+  },
+  {
+    "id": "yl_hs_b1_unit2_pattern_everything_will_turn_out_all_right_in_th",
+    "pack": "yl_hs_b1",
+    "unit": "Unit 2",
+    "unitTitle": "Let's talk teens",
+    "entryType": "pattern",
+    "word": "Everything will turn out all right in the end.",
+    "phonetic": "",
+    "pos": "pattern",
+    "meaning": "最终一切都会好起来的。",
+    "example": "Everything will turn out all right in the end, and the changes and challenges will prepare you for adulthood.",
+    "translation": "最终一切都会好起来的，这些变化和挑战会让你为成年做好准备。",
+    "collocations": [
+      "turn out (to be) + adj./n. 结果证明是……（无被动！）"
+    ],
+    "wordForms": [],
+    "confusables": [],
+    "grammarNote": "turn out 是系动词短语，主动表被动，绝不能写成 be turned out！",
+    "examTip": "必修一 Unit 2 原文金句，读后续写绝佳治愈结尾！",
+    "chunks": [
+      "Everything",
+      "will",
+      "turn",
+      "out",
+      "all",
+      "right",
+      "in",
+      "the",
+      "end."
+    ]
+  },
+  {
+    "id": "yl_hs_b1_unit2_grammar_简单句_并列句与复合句",
+    "pack": "yl_hs_b1",
+    "unit": "Unit 2",
+    "unitTitle": "Let's talk teens",
+    "entryType": "grammar",
+    "word": "简单句、并列句与复合句",
+    "phonetic": "",
+    "pos": "grammar",
+    "meaning": "辨析并列连词 (and/but/so/yet/for) 与主从复合句引导词",
+    "example": "Although we sometimes argue, we still love and support each other.",
+    "translation": "虽然我们有时会争吵，但我们依然彼此相爱和支持。",
+    "collocations": [
+      "并列句：FANBOYS (for, and, nor, but, or, yet, so)",
+      "复合句：although/because/when/that/which 等引导从句"
+    ],
+    "wordForms": [],
+    "confusables": [
+      "中文母语头号语法错：although/though 绝不能与 but 连用；because 绝不能与 so 连用！"
+    ],
+    "grammarNote": "高一写作改错重灾区：逗号不能直接连接两个独立句子（必须加连词或改用从句/非谓语）。",
+    "examTip": "江苏高一语法填空高频连词判断。",
+    "quiz": {
+      "question": "___ teenagers desire more independence, they still need their parents' love and support.",
+      "options": [
+        "Although",
+        "Because",
+        "Unless",
+        "Since"
+      ],
+      "answer": "Although",
+      "explanation": "前后句为转折让步关系（渴望独立 vs 仍需父母关爱），故用从属连词 Although 引导让步状语从句（且句中不能再出现 but）。"
+    }
+  },
+  {
+    "id": "yl_hs_b1_unit3_word_recover",
+    "pack": "yl_hs_b1",
+    "unit": "Unit 3",
+    "unitTitle": "Getting along with others",
+    "entryType": "word",
+    "word": "recover",
+    "phonetic": "/rɪˈkʌvə(r)/",
+    "pos": "v.",
+    "meaning": "vi. 恢复健康，复原 vt. 全额收回，寻回",
+    "example": "It took Amy several days to recover from the shock of her friend's lie.",
+    "translation": "艾米花了好几天才从朋友撒谎的震惊中缓过来。",
+    "collocations": [
+      "recover from 从……中恢复",
+      "make a full recovery 完全康复"
+    ],
+    "wordForms": [
+      "recovery n. 恢复，痊愈"
+    ],
+    "confusables": [],
+    "grammarNote": "recover from 不仅指生病康复，更常考从“打击/震惊/失败”中走出。",
+    "examTip": "必修一 Unit 3 高频动词，注意名词 recovery。",
+    "cloze": {
+      "sentence": "She is slowly ___ from the disappointment of losing the game.",
+      "answer": "recovering",
+      "distractors": [
+        "responding",
+        "respecting",
+        "recognizing"
+      ]
+    }
+  },
+  {
+    "id": "yl_hs_b1_unit3_word_apologize",
+    "pack": "yl_hs_b1",
+    "unit": "Unit 3",
+    "unitTitle": "Getting along with others",
+    "entryType": "word",
+    "word": "apologize",
+    "phonetic": "/əˈpɒlədʒaɪz/",
+    "pos": "v.",
+    "meaning": "vi. 道歉，谢罪",
+    "example": "You should apologize to your friend for misunderstanding her.",
+    "translation": "你应该因为误解了你的朋友而向她道歉。",
+    "collocations": [
+      "apologize to sb. for (doing) sth.",
+      "make an apology to sb. for sth."
+    ],
+    "wordForms": [
+      "apology n. 道歉",
+      "apologies (复数)"
+    ],
+    "confusables": [
+      "apologize 是不及物动词！不能说 apologize sb.，必须加 to sb.！"
+    ],
+    "grammarNote": "向某人道歉：apologize to sb. for sth. = say sorry to sb. for sth.。",
+    "examTip": "江苏高一应用文（道歉信）必考核心词族！",
+    "cloze": {
+      "sentence": "He made a sincere ___ to his classmate for breaking the promise.",
+      "answer": "apology",
+      "distractors": [
+        "apologize",
+        "apologized",
+        "argument"
+      ]
+    }
+  },
+  {
+    "id": "yl_hs_b1_unit3_word_ignore",
+    "pack": "yl_hs_b1",
+    "unit": "Unit 3",
+    "unitTitle": "Getting along with others",
+    "entryType": "word",
+    "word": "ignore",
+    "phonetic": "/ɪɡˈnɔː(r)/",
+    "pos": "v.",
+    "meaning": "vt. 忽视，对……不予理会",
+    "example": "Don't ignore your friend's feelings when you are angry.",
+    "translation": "生气时不要忽视朋友的感受。",
+    "collocations": [
+      "ignore one's advice 忽视建议",
+      "be ignorant of 对……无知"
+    ],
+    "wordForms": [
+      "ignorance n. 无知",
+      "ignorant adj. 无知的"
+    ],
+    "confusables": [],
+    "grammarNote": "译林必修一 Unit 3 原文核心词：She ignored me all day。",
+    "examTip": "常考派生词 ignorance / ignorant。",
+    "cloze": {
+      "sentence": "Instead of ___ the problem, we should talk it out honestly.",
+      "answer": "ignoring",
+      "distractors": [
+        "judging",
+        "escaping",
+        "exploding"
+      ]
+    }
+  },
+  {
+    "id": "yl_hs_b1_unit3_word_benefit",
+    "pack": "yl_hs_b1",
+    "unit": "Unit 3",
+    "unitTitle": "Getting along with others",
+    "entryType": "word",
+    "word": "benefit",
+    "phonetic": "/ˈbenɪfɪt/",
+    "pos": "n./v.",
+    "meaning": "n. 优势，益处 vt. 使受益 vi. 得益于",
+    "example": "True friendship benefits both our mind and our heart.",
+    "translation": "真正的友谊让我们的头脑和心灵都受益。",
+    "collocations": [
+      "benefit from 从……中受益",
+      "be of great benefit to = be very beneficial to 对……大有益处"
+    ],
+    "wordForms": [
+      "beneficial adj. 有益的",
+      "benefited / benefitting"
+    ],
+    "confusables": [],
+    "grammarNote": "高分写作结构：be of great benefit to = be very beneficial to。",
+    "examTip": "江苏新高考阅读与写作超级高频词族！",
+    "cloze": {
+      "sentence": "Regular outdoor exercise is greatly ___ to teenagers' mental health.",
+      "answer": "beneficial",
+      "distractors": [
+        "benefit",
+        "benefits",
+        "benefiting"
+      ]
+    }
+  },
+  {
+    "id": "yl_hs_b1_unit3_phrase_let_go_of",
+    "pack": "yl_hs_b1",
+    "unit": "Unit 3",
+    "unitTitle": "Getting along with others",
+    "entryType": "phrase",
+    "word": "let go of",
+    "phonetic": "",
+    "pos": "phrase",
+    "meaning": "放弃，摒弃，松手放开",
+    "example": "If your friendship is worth saving, let go of your anger and have an honest talk.",
+    "translation": "如果这段友谊值得挽救，就放下愤怒，坦诚谈一谈。",
+    "collocations": [
+      "let go of 放手，放下（愤怒/执念）",
+      "let sb. down 让某人失望"
+    ],
+    "wordForms": [],
+    "confusables": [],
+    "grammarNote": "必修一 Unit 3 Reading 核心情感短语。",
+    "examTip": "高一读后续写心理成长金句高频短语。",
+    "cloze": {
+      "sentence": "Sometimes we need to let ___ of small mistakes to keep a true friendship.",
+      "answer": "go",
+      "distractors": [
+        "out",
+        "down",
+        "off"
+      ]
+    }
+  },
+  {
+    "id": "yl_hs_b1_unit3_phrase_in_the_wrong",
+    "pack": "yl_hs_b1",
+    "unit": "Unit 3",
+    "unitTitle": "Getting along with others",
+    "entryType": "phrase",
+    "word": "in the wrong",
+    "phonetic": "",
+    "pos": "phrase",
+    "meaning": "有错，应承担责任",
+    "example": "If you are in the wrong, be brave enough to say sorry first.",
+    "translation": "如果是你的错，要勇敢先说对不起。",
+    "collocations": [
+      "be in the wrong 有错，理亏",
+      "be at a loss 不知所措",
+      "in any case 无论如何"
+    ],
+    "wordForms": [],
+    "confusables": [],
+    "grammarNote": "Unit 3 高频介词短语三连：at a loss / in the wrong / in any case。",
+    "examTip": "完形填空高频地道习语。",
+    "cloze": {
+      "sentence": "Even when he is in the ___, he seldom admits his mistake.",
+      "answer": "wrong",
+      "distractors": [
+        "loss",
+        "case",
+        "way"
+      ]
+    }
+  },
+  {
+    "id": "yl_hs_b1_unit3_phrase_count_on",
+    "pack": "yl_hs_b1",
+    "unit": "Unit 3",
+    "unitTitle": "Getting along with others",
+    "entryType": "phrase",
+    "word": "count on",
+    "phonetic": "",
+    "pos": "phrase",
+    "meaning": "依赖，依靠，指望",
+    "example": "A real friend is someone you can always count on in difficult times.",
+    "translation": "真正的朋友是在困难时期你永远可以信赖的人。",
+    "collocations": [
+      "count on = depend on = rely on 依靠，指望",
+      "count on sb. to do sth."
+    ],
+    "wordForms": [],
+    "confusables": [],
+    "grammarNote": "比 depend on 更地道的高中同义短语。",
+    "examTip": "江苏高考完形高频词组！",
+    "cloze": {
+      "sentence": "You can always ___ on me whenever you are in trouble.",
+      "answer": "count",
+      "distractors": [
+        "call",
+        "carry",
+        "come"
+      ]
+    }
+  },
+  {
+    "id": "yl_hs_b1_unit3_grammar_限制性定语从句_关系代词_who_whom_whose_which_that",
+    "pack": "yl_hs_b1",
+    "unit": "Unit 3",
+    "unitTitle": "Getting along with others",
+    "entryType": "grammar",
+    "word": "限制性定语从句（关系代词 who/whom/whose/which/that）",
+    "phonetic": "",
+    "pos": "grammar",
+    "meaning": "判断先行词指人还是指物，以及关系代词在从句中充当的成分",
+    "example": "A real friend is someone whose company makes you a better person.",
+    "translation": "真正的朋友是其陪伴能让你成为更好的人。",
+    "collocations": [
+      "缺主/宾：指人 who/that，指物 which/that",
+      "表所属“……的”：whose（人/物皆可！）"
+    ],
+    "wordForms": [],
+    "confusables": [
+      "只用 that 不用 which 的经典情况：先行词是不定代词(all/everything/nothing)、被最高级或序数词修饰、既有人又有物！"
+    ],
+    "grammarNote": "黄金解题两步法：① 找先行词（人/物）；② 把先行词代入从句看缺什么成分（缺主宾用关系代词，缺定语表“的”用 whose）！",
+    "examTip": "江苏高一期末与高考语法填空绝对必考压轴语法！",
+    "quiz": {
+      "question": "I will never forget the friend ___ advice helped me get through the hardest time.",
+      "options": [
+        "whose",
+        "who",
+        "which",
+        "whom"
+      ],
+      "answer": "whose",
+      "explanation": "先行词是 the friend，代入从句是 the friend's advice helped me（朋友的建议），在从句中作定语表所属关系，必须用 whose！"
+    }
+  },
+  {
+    "id": "yl_hs_b1_unit4_word_concentrate",
+    "pack": "yl_hs_b1",
+    "unit": "Unit 4",
+    "unitTitle": "Looking good, feeling good",
+    "entryType": "word",
+    "word": "concentrate",
+    "phonetic": "/ˈkɒnsntreɪt/",
+    "pos": "v.",
+    "meaning": "vi. & vt. 集中（注意力），全神贯注",
+    "example": "Skipping meals makes it hard to concentrate in class.",
+    "translation": "不吃饭会让人很难在课堂上集中注意力。",
+    "collocations": [
+      "concentrate on (doing) sth. 专注于……（= focus on）"
+    ],
+    "wordForms": [
+      "concentration n. 专注，专心"
+    ],
+    "confusables": [],
+    "grammarNote": "常考介词搭配 concentrate on，以及名词 concentration。",
+    "examTip": "必修一 Unit 4 健康生活核心词。",
+    "cloze": {
+      "sentence": "Turn off your phone so that you can ___ on your study.",
+      "answer": "concentrate",
+      "distractors": [
+        "contribute",
+        "concern",
+        "consider"
+      ]
+    }
+  },
+  {
+    "id": "yl_hs_b1_unit4_word_concern",
+    "pack": "yl_hs_b1",
+    "unit": "Unit 4",
+    "unitTitle": "Looking good, feeling good",
+    "entryType": "word",
+    "word": "concern",
+    "phonetic": "/kənˈsɜːn/",
+    "pos": "n./v.",
+    "meaning": "n. 担心，忧虑；关心的事 vt. 涉及，让……担忧",
+    "example": "There is growing concern about extreme weight-loss methods among teens.",
+    "translation": "人们对青少年极端减肥方式的担忧日益增加。",
+    "collocations": [
+      "be concerned about 担心……",
+      "as far as I am concerned 就我而言"
+    ],
+    "wordForms": [
+      "concerned adj. 担心的，相关的",
+      "concerning prep. 关于"
+    ],
+    "confusables": [],
+    "grammarNote": "写作超高分过渡短语：As far as I am concerned, ...（就我而言）。",
+    "examTip": "江苏新高考必背写作加分句首短语！",
+    "cloze": {
+      "sentence": "As far as I am ___, inner beauty matters much more than appearance.",
+      "answer": "concerned",
+      "distractors": [
+        "concerning",
+        "concern",
+        "concerns"
+      ]
+    }
+  },
+  {
+    "id": "yl_hs_b1_unit4_word_effect",
+    "pack": "yl_hs_b1",
+    "unit": "Unit 4",
+    "unitTitle": "Looking good, feeling good",
+    "entryType": "word",
+    "word": "effect",
+    "phonetic": "/ɪˈfekt/",
+    "pos": "n.",
+    "meaning": "n. 效果，作用，影响",
+    "example": "Unhealthy weight-loss pills can have serious side effects on your body.",
+    "translation": "不健康的减肥药会对你的身体产生严重的副作用。",
+    "collocations": [
+      "side effect 副作用",
+      "have an effect on 对……有影响",
+      "take effect 生效"
+    ],
+    "wordForms": [
+      "effective adj. 有效的",
+      "effectively adv. 有效地"
+    ],
+    "confusables": [
+      "effect (n. 影响/效果) vs affect (v. 影响)！"
+    ],
+    "grammarNote": "高考经典词性混用陷阱：affect 是动词，effect 是名词！",
+    "examTip": "必背搭配：side effects / have a positive effect on。",
+    "cloze": {
+      "sentence": "Lack of sleep has a negative ___ on students' memory.",
+      "answer": "effect",
+      "distractors": [
+        "affect",
+        "effort",
+        "energy"
+      ]
+    }
+  },
+  {
+    "id": "yl_hs_b1_unit4_phrase_get_into_shape",
+    "pack": "yl_hs_b1",
+    "unit": "Unit 4",
+    "unitTitle": "Looking good, feeling good",
+    "entryType": "phrase",
+    "word": "get into shape",
+    "phonetic": "",
+    "pos": "phrase",
+    "meaning": "强身健体，保持好身材",
+    "example": "The best way to get into shape is eating healthily and exercising regularly.",
+    "translation": "强身健体的最好方式是健康饮食和规律运动。",
+    "collocations": [
+      "get into shape 强身健体",
+      "in shape 状态良好",
+      "out of shape 走样，状态不佳"
+    ],
+    "wordForms": [],
+    "confusables": [],
+    "grammarNote": "译林必修一 Unit 4 核心主题短语。",
+    "examTip": "常考反义对：in shape vs out of shape。",
+    "cloze": {
+      "sentence": "He jogs every morning in order to get into ___.",
+      "answer": "shape",
+      "distractors": [
+        "style",
+        "sight",
+        "strength"
+      ]
+    }
+  },
+  {
+    "id": "yl_hs_b1_unit4_phrase_take_in",
+    "pack": "yl_hs_b1",
+    "unit": "Unit 4",
+    "unitTitle": "Looking good, feeling good",
+    "entryType": "phrase",
+    "word": "take in",
+    "phonetic": "",
+    "pos": "phrase",
+    "meaning": "摄入，吸收；理解；欺骗；收留",
+    "example": "Teenagers should take in enough nutrients instead of skipping meals.",
+    "translation": "青少年应该摄入足够的营养，而不是节食不吃饭。",
+    "collocations": [
+      "take in 吸收/摄入/理解/欺骗"
+    ],
+    "wordForms": [],
+    "confusables": [
+      "高中一词多义王牌短语：Unit 4 考“摄入营养”，阅读常考“理解/被骗(be taken in)”！"
+    ],
+    "grammarNote": "take 家族短语：take in / take off / take up / take over。",
+    "examTip": "江苏高考阅读高频熟词生义短语！",
+    "cloze": {
+      "sentence": "Our bodies need to take ___ enough protein and vitamins every day.",
+      "answer": "in",
+      "distractors": [
+        "off",
+        "up",
+        "over"
+      ]
+    }
+  },
+  {
+    "id": "yl_hs_b1_unit4_phrase_live_up_to",
+    "pack": "yl_hs_b1",
+    "unit": "Unit 4",
+    "unitTitle": "Looking good, feeling good",
+    "entryType": "phrase",
+    "word": "live up to",
+    "phonetic": "",
+    "pos": "phrase",
+    "meaning": "达到，符合，不辜负",
+    "example": "Don't feel pressured to live up to unrealistic beauty standards online.",
+    "translation": "不要因为要迎合网上不切实际的审美标准而感到压力。",
+    "collocations": [
+      "live up to one's expectations 不辜负某人的期望",
+      "live up to standards 达到标准"
+    ],
+    "wordForms": [],
+    "confusables": [],
+    "grammarNote": "必修一 Unit 4 Extended Reading《Don't judge a book by its cover》核心高分短语！",
+    "examTip": "江苏高考读后续写与演讲稿高频亮眼短语。",
+    "cloze": {
+      "sentence": "She worked hard to live ___ to her parents' expectations.",
+      "answer": "up",
+      "distractors": [
+        "on",
+        "down",
+        "in"
+      ]
+    }
+  },
+  {
+    "id": "yl_hs_b1_unit4_grammar_限制性定语从句_关系副词_when___where___why",
+    "pack": "yl_hs_b1",
+    "unit": "Unit 4",
+    "unitTitle": "Looking good, feeling good",
+    "entryType": "grammar",
+    "word": "限制性定语从句（关系副词 when / where / why）",
+    "phonetic": "",
+    "pos": "grammar",
+    "meaning": "从句不缺主宾、缺状语时用 when/where/why，可与“介词+which”互换",
+    "example": "I still remember the day when I realized inner beauty matters most.",
+    "translation": "我依然记得我意识到内在美最重要的那一天。",
+    "collocations": [
+      "when = on/in/at + which",
+      "where = in/at/on + which",
+      "why = for + which（先行词为 reason）"
+    ],
+    "wordForms": [],
+    "confusables": [
+      "核心防坑：先行词是时间/地点，不一定就选 when/where！若从句缺主语或宾语（如 This is the school ___ we visited），必须选 which/that！"
+    ],
+    "grammarNote": "检验铁律：看定语从句里的动词缺不缺宾语！visit 是及物动词缺宾语用 which/that；study 是不及物动词不缺宾语用 where！",
+    "examTip": "江苏新高考语法填空 & 改错头号必考题！",
+    "quiz": {
+      "question": "This is the fitness centre ___ I work out every weekend, and it's also the one ___ my brother recommended.",
+      "options": [
+        "where; that",
+        "which; where",
+        "where; where",
+        "that; which"
+      ],
+      "answer": "where; that",
+      "explanation": "第一空从句 work out（锻炼）不缺宾语，缺地点状语故用 where；第二空从句 recommended 是及物动词缺宾语，故用关系代词 that/which！"
+    }
+  }
+]

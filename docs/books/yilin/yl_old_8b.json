@@ -1,0 +1,31 @@
+[
+  {
+    "id": "yl_old_8b_unit1_word_married",
+    "pack": "yl_old_8b",
+    "unit": "Unit 1",
+    "unitTitle": "Past and present",
+    "entryType": "word",
+    "word": "married",
+    "phonetic": "/ˈmærid/",
+    "pos": "n./adj.",
+    "meaning": "adj. 已婚的",
+    "example": "Yilin Oxford Old Edition Unit 1 key word.",
+    "translation": "译林牛津旧版 Unit 1（Past and present）核心词条。",
+    "collocations": [
+      "get married 结婚"
+    ],
+    "wordForms": [],
+    "confusables": [],
+    "grammarNote": "译林旧版 Unit 1 重点词条与搭配。",
+    "examTip": "可按数据管线继续扩充旧版完整词表。",
+    "cloze": {
+      "sentence": "Mr Chen got ___ in 1965 and moved two blocks away.",
+      "answer": "married",
+      "distractors": [
+        "lonely",
+        "primary",
+        "narrow"
+      ]
+    }
+  }
+]
